@@ -8,6 +8,8 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
     [Required, SerializeField]
     private CinemachineCamera _playerCam;
 
+    private GameObject _player;
+    
     private void Start()
     {
         InitializeGameRoom();
@@ -15,31 +17,38 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
 
     public void InitializeGameRoom()
     {
-        AssignPlayerCam();
-    }
+        _player = GameObject.FindWithTag("Player");
 
-    private void AssignPlayerCam()
-    {
-        GameObject player = GameObject.FindWithTag("Player");
-
-        if (player == null)
+        if (_player == null)
         {
             DebugLoggerManager.DebugLog("No GameObject found with the 'Player' tag!", this, DebuggerType.Systems, DebuggerMessageType.Warning);
             return;
         }
         
-        _playerCam.Follow = player.transform;
-        _playerCam.LookAt = player.transform;
+        _player.TryGetComponent(out PlayerMovementController playerMovementController);
+        playerMovementController?.SetCanMove(true);
+        
+        AssignPlayerCam();
+    }
+
+    private void AssignPlayerCam()
+    {
+        _playerCam.Follow = _player.transform;
+        _playerCam.LookAt = _player.transform;
     }
     
     //Game State 
     public void WinGame()
     {
+        _player.TryGetComponent(out PlayerMovementController playerMovementController);
+        playerMovementController?.SetCanMove(false);
         WinLoseUIManager.Instance.SetWinScreen();   
     }
 
     public void LoseGame()
     {
+        _player.TryGetComponent(out PlayerMovementController playerMovementController);
+        playerMovementController?.SetCanMove(false);
         WinLoseUIManager.Instance.SetLoseScreen();   
     }
     
