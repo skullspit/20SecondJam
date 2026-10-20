@@ -449,6 +449,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelButton
   _button: {fileID: 0}
+  _levelToLoad:
+    m_SceneAsset: {fileID: 102900000, guid: 007741e0ba110814fa36ad26914b8d5b, type: 3}
+    m_SceneName: Level_3_Prototype
 --- !u!1 &1204523326697882699
 GameObject:
   m_ObjectHideFlags: 0
@@ -2186,6 +2189,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelButton
   _button: {fileID: 0}
+  _levelToLoad:
+    m_SceneAsset: {fileID: 102900000, guid: 99c9720ab356a0642a771bea13969a05, type: 3}
+    m_SceneName: Level_1_Prototype
 --- !u!1 &6957958497309392146
 GameObject:
   m_ObjectHideFlags: 0
@@ -2219,10 +2225,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 4304721164048511585}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 0.283}
+  m_AnchorMax: {x: 1, y: 0.283}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 75}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7067462970230221981
 CanvasRenderer:
@@ -2531,6 +2537,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelButton
   _button: {fileID: 0}
+  _levelToLoad:
+    m_SceneAsset: {fileID: 102900000, guid: a66498b4974212544bd4d3df2b906a26, type: 3}
+    m_SceneName: Level_2_Prototype
 --- !u!1 &8315186918999332822
 GameObject:
   m_ObjectHideFlags: 0

@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/20_SECOND_JAM/Scenes/Prototype.unity
+    path: Assets/20_SECOND_JAM/Scenes/Level_1_Prototype.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/20_SECOND_JAM/Scenes/Level_2_Prototype.unity
+    guid: a66498b4974212544bd4d3df2b906a26
+  - enabled: 1
+    path: Assets/20_SECOND_JAM/Scenes/Level_3_Prototype.unity
+    guid: 007741e0ba110814fa36ad26914b8d5b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

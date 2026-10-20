@@ -2,9 +2,11 @@ using UnityEngine;
 
 public class LevelButton : SimpleButton
 {
+    [SerializeField] private SceneField _levelToLoad;
+    
     protected override void OnInteract()
     {
         base.OnInteract();
-        DebugLoggerManager.DebugLog("test", this);
+        SceneTransitionManager.Instance.LoadSceneAsync(_levelToLoad);
     }
 }

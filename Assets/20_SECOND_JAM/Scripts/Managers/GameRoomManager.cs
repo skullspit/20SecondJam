@@ -21,6 +21,7 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
 
     public void InitializeGameRoom(Transform startPos)
     {
+        //get the in scene player
         _player = GameObject.FindWithTag("Player");
 
         if (_player == null)
@@ -28,20 +29,24 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
             DebugLoggerManager.DebugLog("No GameObject found with the 'Player' tag!", this, DebuggerType.Systems, DebuggerMessageType.Warning);
             return;
         }
-        
-        _player.TryGetComponent(out PlayerMovementController playerMovementController);
-        playerMovementController?.SetCanMove(true);
-        
-        AssignPlayerCam();
-
-        if (startPos != null)
-            _player.transform.position = startPos.position;
+        WinLoseUIManager.Instance.Hide(immediate: true);
+        InitializePlayer(startPos);
+        AssignFollowCamTarget();
     }
 
-    private void AssignPlayerCam()
+    private void AssignFollowCamTarget()
     {
         _playerCam.Follow = _player.transform;
         _playerCam.LookAt = _player.transform;
+    }
+
+    private void InitializePlayer(Transform startPos)
+    {
+        _player.TryGetComponent(out PlayerMovementController playerMovementController);
+        playerMovementController?.SetCanMove(true);
+        
+        if (startPos != null)
+            _player.transform.position = startPos.position;
     }
     
     //Game State 
