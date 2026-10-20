@@ -646,6 +646,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d707ea60c8c3cd0489f159f2288e22e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameRoomManager
+  _playerCam: {fileID: 600886119568738020}
 --- !u!1 &2230926246996586970
 GameObject:
   m_ObjectHideFlags: 0
