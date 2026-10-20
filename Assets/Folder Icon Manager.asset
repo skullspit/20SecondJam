@@ -27,3 +27,9 @@ MonoBehaviour:
   - folder: {fileID: 102900000, guid: 74ae5aa1879cd5541b31f3fd5bcf5b92, type: 3}
     folderIcon: {fileID: 2800000, guid: 2c26ab15f039cf24c973010d915b6385, type: 3}
     overlayIcon: {fileID: 0}
+  - folder: {fileID: 102900000, guid: a31516e69b33c6147a186d4d2bf14eb3, type: 3}
+    folderIcon: {fileID: 2800000, guid: d26d816f80371da4bae80a5ae15da00f, type: 3}
+    overlayIcon: {fileID: 0}
+  - folder: {fileID: 102900000, guid: 190f2a8b12d420d469689b4a9e6db547, type: 3}
+    folderIcon: {fileID: 2800000, guid: 6b1895b22a59355479bcd0173987b93d, type: 3}
+    overlayIcon: {fileID: 0}
