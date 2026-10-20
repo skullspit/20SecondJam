@@ -37,13 +37,18 @@ public class PlayerMovementController : MonoBehaviour
         if (Mathf.Abs(moveX) > 0 && Mathf.Abs(moveZ) > 0)
             moveZ = 0;
 
-        Vector3 moveDirection = new Vector3(moveX, 0, moveZ);
+        Vector3 moveDir = new(moveX, 0, moveZ);
 
         //if input is pressed
-        if (moveDirection == Vector3.zero) 
+        if (moveDir == Vector3.zero) 
             return;
 
-        Vector3 targetPos = _rb.position + (moveDirection * _stepDistance);
+        Move(moveDir);
+    }
+
+    private void Move(Vector3 moveDir)
+    {
+        Vector3 targetPos = _rb.position + (moveDir * _stepDistance);
         _rb.MovePosition(targetPos);
     }
 }

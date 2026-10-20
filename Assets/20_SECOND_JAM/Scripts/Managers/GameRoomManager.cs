@@ -8,14 +8,18 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
     [Required, SerializeField]
     private CinemachineCamera _playerCam;
 
+    //runtime
+    private LevelManager _currentLevelManager;
     private GameObject _player;
     
     private void Start()
     {
-        InitializeGameRoom();
+        InitializeGameRoom(null);
     }
 
-    public void InitializeGameRoom()
+    public void RegisterCurrentLevelManager(LevelManager currentLevelManager) => _currentLevelManager = currentLevelManager; 
+
+    public void InitializeGameRoom(Transform startPos)
     {
         _player = GameObject.FindWithTag("Player");
 
@@ -29,6 +33,9 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
         playerMovementController?.SetCanMove(true);
         
         AssignPlayerCam();
+
+        if (startPos != null)
+            _player.transform.position = startPos.position;
     }
 
     private void AssignPlayerCam()
