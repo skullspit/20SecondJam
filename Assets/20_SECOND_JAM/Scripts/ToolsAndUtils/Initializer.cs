@@ -10,13 +10,13 @@ using UnityEngine;
 
             if (existingObject != null)
             {
-                // DebugLoggerManager.DebugLog("Persistent systems already exist, moving to DontDestroyOnLoad.", null, DebuggerType.Systems);
+                DebugLoggerManager.DebugLog("Persistent systems already exist, moving to DontDestroyOnLoad.", null, DebuggerType.Systems);
                 //if one in the scene exists, make it not destroy on load
                 Object.DontDestroyOnLoad(existingObject);
                 return;
             }
 
             Object.DontDestroyOnLoad(Object.Instantiate(Resources.Load("Persistent Systems")));
-            // DebugLoggerManager.DebugLog("Loaded persistant systems from Initializer script", null, DebuggerType.Systems);
+            DebugLoggerManager.DebugLog("Loaded persistant systems from Initializer script", null, DebuggerType.Systems);
         }
     }

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 689fb62cc75cfcd4597050d30d5ea0c1, type: 3}
+  m_Name: DebugLoggerSettingsSO
+  m_EditorClassIdentifier: Assembly-CSharp::dennen.DebugSettingsConfigSO
+  <DebugLoggerList>k__BackingField:
+  - debuggerType: 0
+    debugLogger:
+      _showMessages: 1
+      _prefix: Default
+      _prefixColor: {r: 0.16487186, g: 0.8962264, b: 0.6866731, a: 1}
+  - debuggerType: 1
+    debugLogger:
+      _showMessages: 1
+      _prefix: TESTING
+      _prefixColor: {r: 1, g: 0.93989503, b: 0, a: 1}
+  - debuggerType: 2
+    debugLogger:
+      _showMessages: 1
+      _prefix: Systems
+      _prefixColor: {r: 0.2906859, g: 1, b: 0, a: 1}
