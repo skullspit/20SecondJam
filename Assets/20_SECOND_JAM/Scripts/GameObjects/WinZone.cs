@@ -4,7 +4,7 @@ public class WinZone : MonoBehaviour , IInteractable
 {
     public void CollisionWithPlayer()
     {
-        DebugLoggerManager.DebugLog(gameObject.name, this);
+        GameRoomManager.Instance.WinGame();
     }
 
     public void CollisionWithOtherObject()

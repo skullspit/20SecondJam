@@ -35,14 +35,12 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
     //Game State 
     public void WinGame()
     {
-            DebugLoggerManager.DebugLog("WIN", this);
-        
+        WinLoseUIManager.Instance.SetWinScreen();   
     }
 
     public void LoseGame()
     {
-            DebugLoggerManager.DebugLog("LOSE", this);
-        
+        WinLoseUIManager.Instance.SetLoseScreen();   
     }
     
 }

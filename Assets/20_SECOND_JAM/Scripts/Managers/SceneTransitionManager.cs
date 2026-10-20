@@ -15,6 +15,8 @@ using Object = UnityEngine.Object;
 [RequireComponent(typeof(SceneHandler))]
 public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
 {
+    [SerializeField] private bool _fadeInOnStart = true;
+    
     [Title("Fade Target")]
     [SerializeField, Required] private CanvasGroup _fadeCanvasGroup;
     [SerializeField] private GameObject _loaderIcon;
@@ -42,6 +44,9 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
         {
             _sceneHandler = GetComponent<SceneHandler>();
             CheckScene(SceneManager.GetActiveScene().name);
+            
+            if (!_fadeInOnStart) return;
+            await FadeOut(immediate: true);
             await FadeIn();
         }
         catch (Exception e)
