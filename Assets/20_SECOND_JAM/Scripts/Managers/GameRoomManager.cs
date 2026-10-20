@@ -10,7 +10,7 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
 
     //runtime
     private LevelManager _currentLevelManager;
-    private GameObject _player;
+    private PlayerStateManager _player;
     
     private void Start()
     {
@@ -22,15 +22,16 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
     public void InitializeGameRoom(Transform startPos)
     {
         //get the in scene player
-        _player = GameObject.FindWithTag("Player");
+        _player = GameObject.FindWithTag("Player")?.GetComponent<PlayerStateManager>();
 
         if (_player == null)
         {
             DebugLoggerManager.DebugLog("No GameObject found with the 'Player' tag!", this, DebuggerType.Systems, DebuggerMessageType.Warning);
             return;
         }
+        
         WinLoseUIManager.Instance.Hide(immediate: true);
-        InitializePlayer(startPos);
+        _player.InitializePlayer(startPos);
         AssignFollowCamTarget();
     }
 
@@ -40,27 +41,16 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
         _playerCam.LookAt = _player.transform;
     }
 
-    private void InitializePlayer(Transform startPos)
-    {
-        _player.TryGetComponent(out PlayerMovementController playerMovementController);
-        playerMovementController?.SetCanMove(true);
-        
-        if (startPos != null)
-            _player.transform.position = startPos.position;
-    }
-    
     //Game State 
     public void WinGame()
     {
-        _player.TryGetComponent(out PlayerMovementController playerMovementController);
-        playerMovementController?.SetCanMove(false);
+        _player?.WinPlayer();
         WinLoseUIManager.Instance.SetWinScreen();   
     }
 
     public void LoseGame()
     {
-        _player.TryGetComponent(out PlayerMovementController playerMovementController);
-        playerMovementController?.SetCanMove(false);
+        _player?.KillPlayer();
         WinLoseUIManager.Instance.SetLoseScreen();   
     }
     
