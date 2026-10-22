@@ -296,6 +296,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   _startPosition: {fileID: 123816529}
+  _winZone: {fileID: 8417571001540371522}
+  _hazard: {fileID: 1734415341585348611}
 --- !u!1001 &1799188144
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -477,6 +479,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2486220606233622792, guid: 4fd55009546cf3243a02119419fd80ec, type: 3}
   m_PrefabInstance: {fileID: 1734415341585348609}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1734415341585348611 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7818410360108668136, guid: 4fd55009546cf3243a02119419fd80ec, type: 3}
+  m_PrefabInstance: {fileID: 1734415341585348609}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 528fb31d2dd4b144f927eb4757c1cb81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HazardObstacle
 --- !u!1001 &8417571001540371520
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -561,6 +574,11 @@ PrefabInstance:
 --- !u!4 &8417571001540371521 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 861027712437070329, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+  m_PrefabInstance: {fileID: 8417571001540371520}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8417571001540371522 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9017288160536877993, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
   m_PrefabInstance: {fileID: 8417571001540371520}
   m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807

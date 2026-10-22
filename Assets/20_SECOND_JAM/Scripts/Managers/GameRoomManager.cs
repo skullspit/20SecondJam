@@ -12,6 +12,11 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
     private LevelManager _currentLevelManager;
     private PlayerStateManager _player;
     
+    //time 
+    private float _gameLength = 0;
+    private float _lastMatchEndTime;
+    private float _startTime;
+    
     private void Start()
     {
         InitializeGameRoom(null);
@@ -21,6 +26,8 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
 
     public void InitializeGameRoom(Transform startPos)
     {
+        _startTime = Time.time;
+        
         //get the in scene player
         _player = GameObject.FindWithTag("Player")?.GetComponent<PlayerStateManager>();
 
@@ -45,13 +52,23 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
     public void WinGame()
     {
         _player?.WinPlayer();
-        WinLoseUIManager.Instance.SetWinScreen();   
+        WinLoseUIManager.Instance.SetWinScreen();
+        CalculateGameTime();
     }
 
     public void LoseGame()
     {
         _player?.KillPlayer();
-        WinLoseUIManager.Instance.SetLoseScreen();   
+        WinLoseUIManager.Instance.SetLoseScreen();
+        CalculateGameTime();
+    }
+
+    private void CalculateGameTime()
+    {
+        _lastMatchEndTime = Time.time;
+        _gameLength = _lastMatchEndTime - _startTime;
+        
+        DebugLoggerManager.DebugLog($"Game Time: {_gameLength}", this);
     }
     
 }

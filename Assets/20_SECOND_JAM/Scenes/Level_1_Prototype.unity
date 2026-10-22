@@ -124,6 +124,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9049928384694791662, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
   m_PrefabInstance: {fileID: 8417571001540371520}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &357150610 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8291120612250070162, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+  m_PrefabInstance: {fileID: 8417571001540371520}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 528fb31d2dd4b144f927eb4757c1cb81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HazardObstacle
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -296,6 +307,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   _startPosition: {fileID: 123816529}
+  _winZone: {fileID: 1155831503}
+  _hazard: {fileID: 357150610}
+  _levelDuration: 20
 --- !u!1001 &1115806525
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -353,6 +367,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+--- !u!4 &1155831503 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9017288160536877993, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+  m_PrefabInstance: {fileID: 8417571001540371520}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1893710812
 GameObject:
   m_ObjectHideFlags: 8
@@ -466,6 +485,10 @@ PrefabInstance:
     - target: {fileID: 8670170988001925821, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9017288160536877993, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -8.65
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

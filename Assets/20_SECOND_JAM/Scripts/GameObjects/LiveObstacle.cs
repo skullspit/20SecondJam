@@ -5,12 +5,9 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class LiveObstacle : Obstacle
 {
-    private const float MOVE_SPEED_MULTIPLIER = 50;
-    
-    [SerializeField] private float _movementSpeed = 1;
+    [SerializeField] private bool _moveImmediately = true;
+    [SerializeField] protected float _movementSpeed = 1;
     [SerializeField, HideLabel] private MoveDirection _moveDir;
-
-    private float _speed => MOVE_SPEED_MULTIPLIER * _movementSpeed;
     
     //setup
     private Rigidbody _rb;
@@ -18,17 +15,20 @@ public class LiveObstacle : Obstacle
     //state
     private bool _damagingState = true;
 
-    private void Start()
+    private void Awake()
     {
         _rb = GetComponent<Rigidbody>();
-        InitializeMovement();
     }
 
-    protected void SetSpeed(float speed) => _movementSpeed = speed;
-
-    private void InitializeMovement()
+    private void Start()
     {
-        _rb.AddForce(_moveDir.MoveDir * _speed, ForceMode.Acceleration);
+        if (_moveImmediately)
+            InitializeMovement();
+    }
+
+    protected void InitializeMovement()
+    {
+        _rb.linearVelocity = _moveDir.MoveDir * _movementSpeed; 
     }
     
     private void SetDamagingState(bool damaging) => _damagingState = damaging;
