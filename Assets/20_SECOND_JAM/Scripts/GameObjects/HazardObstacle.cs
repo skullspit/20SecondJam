@@ -12,8 +12,8 @@ public class HazardObstacle : LiveObstacle
         InitializeMovement();
     }
 
-    public override void CollisionWithOtherObject()
+    public override void CollisionWithOtherObject(GameObject gameObj)
     {
-        
+        gameObj.SetActive(false);
     }
 }

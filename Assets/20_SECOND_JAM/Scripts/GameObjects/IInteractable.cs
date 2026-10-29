@@ -3,5 +3,5 @@ using UnityEngine;
 public interface IInteractable
 {
     void CollisionWithPlayer();
-    void CollisionWithOtherObject();
+    void CollisionWithOtherObject(GameObject gameObj);
 }
