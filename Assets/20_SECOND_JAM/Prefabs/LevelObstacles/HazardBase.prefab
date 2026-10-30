@@ -127,3 +127,5 @@ MonoBehaviour:
     IsSimpleDir: 1
     _simpleDir: 1
     CustomMoveDir: {x: 0, y: 0, z: 0}
+  _tagsToIgnoreOnSweep:
+  - indestructible

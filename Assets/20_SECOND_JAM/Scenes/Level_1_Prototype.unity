@@ -458,6 +458,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -19.220001
       objectReference: {fileID: 0}
+    - target: {fileID: 5204908259439027945, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_TagString
+      value: indestructible
+      objectReference: {fileID: 0}
     - target: {fileID: 8349893168001676069, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: _movementSpeed
       value: 10
