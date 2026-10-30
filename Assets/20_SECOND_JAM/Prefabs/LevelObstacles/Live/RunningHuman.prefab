@@ -58,14 +58,14 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4802467338639925566}
+      addedObject: {fileID: 6165083698011609333}
   m_SourcePrefab: {fileID: 100100000, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
 --- !u!1 &4571944927198671342 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
   m_PrefabInstance: {fileID: 732315524905450727}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &4802467338639925566
+--- !u!114 &6165083698011609333
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -74,11 +74,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 4571944927198671342}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4442d41411613c04cb881e9472abd370, type: 3}
+  m_Script: {fileID: 11500000, guid: d02b88c434f70d948bbff127e3e899cf, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LiveObstacle
+  m_EditorClassIdentifier: Assembly-CSharp::RunningHumanObstacle
+  _moveImmediately: 1
   _movementSpeed: 10
   _moveDir:
-    _isSimpleDir: 1
-    _simpleDir: 0
-    _moveDir: {x: 0, y: 0, z: 0}
+    IsSimpleDir: 1
+    _simpleDir: 3
+    CustomMoveDir: {x: 0, y: 0, z: 0}
+  _loopTileCount: 5

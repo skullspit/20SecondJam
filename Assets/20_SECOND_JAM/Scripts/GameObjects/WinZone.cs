@@ -7,7 +7,7 @@ public class WinZone : MonoBehaviour , IInteractable
         GameRoomManager.Instance.WinGame();
     }
 
-    public void CollisionWithOtherObject()
+    public void CollisionWithOtherObject(GameObject gameObj)
     {
     }
 }

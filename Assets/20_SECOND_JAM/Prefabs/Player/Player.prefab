@@ -76,6 +76,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f8fb0de6118ae44d947388d778172ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollisionController
+  _isPlayer: 1
 --- !u!65 &4548443186286521003
 BoxCollider:
   m_ObjectHideFlags: 0
