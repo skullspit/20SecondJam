@@ -18,7 +18,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7040395646955625437, guid: 3909bd685cecb114aa75c5b9100b1cb2, type: 3}
       propertyPath: m_Name
-      value: Wall Variant
+      value: Wall
+      objectReference: {fileID: 0}
+    - target: {fileID: 7040395646955625437, guid: 3909bd685cecb114aa75c5b9100b1cb2, type: 3}
+      propertyPath: m_TagString
+      value: indestructible
       objectReference: {fileID: 0}
     - target: {fileID: 7250811866410878802, guid: 3909bd685cecb114aa75c5b9100b1cb2, type: 3}
       propertyPath: m_LocalPosition.x
