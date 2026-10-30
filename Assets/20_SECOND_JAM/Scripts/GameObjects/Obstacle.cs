@@ -6,7 +6,7 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
     {
     }
 
-    public virtual void CollisionWithOtherObject()
+    public virtual void CollisionWithOtherObject(GameObject gameObj)
     {
     }
 }

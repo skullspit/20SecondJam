@@ -5,12 +5,12 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class LiveObstacle : Obstacle
 {
-    [SerializeField] private bool _moveImmediately = true;
+    [SerializeField] protected bool _moveImmediately = true;
     [SerializeField] protected float _movementSpeed = 1;
-    [SerializeField, HideLabel] private MoveDirection _moveDir;
+    [SerializeField, HideLabel] protected MoveDirection _moveDir;
     
     //setup
-    private Rigidbody _rb;
+    protected Rigidbody _rb;
     
     //state
     private bool _damagingState = true;
@@ -20,7 +20,7 @@ public class LiveObstacle : Obstacle
         _rb = GetComponent<Rigidbody>();
     }
 
-    private void Start()
+    protected virtual void Start()
     {
         if (_moveImmediately)
             InitializeMovement();
@@ -40,24 +40,24 @@ public class LiveObstacle : Obstacle
     }
     
     [System.Serializable]
-    private struct MoveDirection
+    protected struct MoveDirection
     {
         [SerializeField, HorizontalGroup]
-        private bool _isSimpleDir;
-        [SerializeField, ShowIf(nameof(_isSimpleDir)), EnumToggleButtons, HorizontalGroup]
+        public bool IsSimpleDir;
+        [SerializeField, ShowIf(nameof(IsSimpleDir)), EnumToggleButtons, HorizontalGroup]
         [LabelText("Movement Direction")]
         private SimpleDirections _simpleDir;
-        [SerializeField, HideIf(nameof(_isSimpleDir)), HorizontalGroup]
+        [SerializeField, HideIf(nameof(IsSimpleDir)), HorizontalGroup]
         [LabelText("Movement Direction")]
-        private Vector3 _moveDir;
+        public Vector3 CustomMoveDir;
 
-        public Vector3 MoveDir => _isSimpleDir ? (_simpleDir switch {
+        public Vector3 MoveDir => IsSimpleDir ? (_simpleDir switch {
             SimpleDirections.Up => Vector3.forward, 
             SimpleDirections.Down => Vector3.back, 
             SimpleDirections.Left => Vector3.left,
             SimpleDirections.Right => Vector3.right,
             _ => Vector3.down
-        }) : _moveDir; 
+        }) : CustomMoveDir; 
         
         private enum SimpleDirections
         {
