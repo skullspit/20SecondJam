@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using FMOD.Studio;
+using FMODUnity;
 
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(Collider))]
@@ -20,6 +22,10 @@ public class PlayerMovementController : MonoBehaviour
     private bool _canMove = true;
     private readonly Collider[] _overlapResults = new Collider[5];
     
+    //audio
+    [SerializeField] private FMODUnity.EventReference _movementSound;
+    [SerializeField] private FMODUnity.EventReference _winSound;
+    [SerializeField] private FMODUnity.EventReference _lossSound;
     
     private void Awake()
     {
@@ -68,6 +74,25 @@ public class PlayerMovementController : MonoBehaviour
             return;
         }
 
+        MovementSound();
         _rb.MovePosition(targetPos);
+    }
+
+    private void MovementSound()
+    {
+        if (string.IsNullOrEmpty(_movementSound.Path)) return;
+        SFXManager.PlaySFX(_movementSound);
+    }
+
+    public void WinSound()
+    {
+        if (string.IsNullOrEmpty(_winSound.Path)) return;
+        SFXManager.PlaySFX(_winSound);
+    }
+
+    public void LossSound()
+    {
+        if (string.IsNullOrEmpty(_lossSound.Path)) return;
+        SFXManager.PlaySFX(_lossSound);
     }
 }

@@ -64,6 +64,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   _stepDistance: 1
   _collisionDetectTolerance: 0.4
+  _movementSound:
+    Guid:
+      Data1: 1188713913
+      Data2: 1295259499
+      Data3: -336022647
+      Data4: 546882058
+    Path: event:/SFX/MovementSound
+  _winSound:
+    Guid:
+      Data1: 1755422031
+      Data2: 1319253450
+      Data3: 39651770
+      Data4: -441199799
+    Path: event:/SFX/WinSound
+  _lossSound:
+    Guid:
+      Data1: -2024880328
+      Data2: 1232805056
+      Data3: -2088019521
+      Data4: -593107795
+    Path: event:/SFX/LossSound
 --- !u!114 &466208567811872781
 MonoBehaviour:
   m_ObjectHideFlags: 0

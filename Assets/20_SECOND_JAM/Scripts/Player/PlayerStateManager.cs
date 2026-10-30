@@ -25,10 +25,12 @@ public class PlayerStateManager : MonoBehaviour
 
     public void WinPlayer()
     {
+        _pMovementCon.WinSound();
         _pMovementCon?.SetCanMove(false);
     }
     public void KillPlayer()
     {
+        _pMovementCon.LossSound();
         _pMovementCon?.SetCanMove(false);
         gameObject.SetActive(false);
     }
