@@ -5,9 +5,15 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class LiveObstacle : Obstacle
 {
-    [SerializeField] protected bool _moveImmediately = true;
-    [SerializeField] protected float _movementSpeed = 1;
-    [SerializeField, HideLabel] protected MoveDirection _moveDir;
+    [SerializeField]
+    [FoldoutGroup("Initialization")]
+    protected bool _moveImmediately = true;
+    [SerializeField]
+    [FoldoutGroup("Movement")]
+    protected float _movementSpeed = 1;
+    [SerializeField, HideLabel] 
+    [FoldoutGroup("Movement")]
+    protected MoveDirection _moveDir;
     
     //setup
     protected Rigidbody _rb;
