@@ -585,7 +585,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4208125410752851297, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -6
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4208125410752851297, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
       propertyPath: m_LocalRotation.w
@@ -622,6 +622,14 @@ PrefabInstance:
     - target: {fileID: 4802467338639925566, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
       propertyPath: _moveImmediately
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4802467338639925566, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
+      propertyPath: _moveWhenInPlayerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4802467338639925566, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
+      propertyPath: _preloadMovementTileCount
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -685,6 +693,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Level1Player
       objectReference: {fileID: 0}
+    - target: {fileID: 8888779854659144645, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+      propertyPath: _drawDetectionRange
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8888779854659144645, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+      propertyPath: _collisionDetectionRange
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -741,10 +757,6 @@ PrefabInstance:
     - target: {fileID: 4571944927198671342, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
       propertyPath: m_Name
       value: Car
-      objectReference: {fileID: 0}
-    - target: {fileID: 4802467338639925566, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
-      propertyPath: _moveImmediately
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

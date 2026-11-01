@@ -5,21 +5,47 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class LiveObstacle : Obstacle
 {
+    public const int MAX_PRELOAD_TILE_RANGE = 10;
+    
     [SerializeField]
     [FoldoutGroup("Initialization")]
     protected bool _moveImmediately = true;
+
+    [SerializeField]
+    [FoldoutGroup("Initialization")]
+    [HideIf(nameof(_moveImmediately))]
+    private bool _manualMovement = false;
+    
+    // [SerializeField]
+    // [FoldoutGroup("Initialization")]
+    // [HideIf("@_moveImmediately || _manualMovement")]
+    // private bool _moveWhenInPlayerRadius = true;    
+    //
+    // [SerializeField]
+    // [FoldoutGroup("Initialization")]
+    // [Tooltip("How many tiles ahead of the player's detection radius should this obstacle move?")]
+    // [HideIf("@_moveImmediately || _manualMovement"), DisableIf(nameof(_moveWhenInPlayerRadius))]
+    // [PropertyRange(1, MAX_PRELOAD_TILE_RANGE)]
+    // private int _preloadMovementTileCount = 1;
+    
     [SerializeField]
     [FoldoutGroup("Movement")]
     protected float _movementSpeed = 1;
     [SerializeField, HideLabel] 
     [FoldoutGroup("Movement")]
     protected MoveDirection _moveDir;
+        
+    [SerializeField]
+    [FoldoutGroup("Debug")]
+    private bool _drawDetectionRange = true;
+
     
     //setup
     protected Rigidbody _rb;
     
     //state
     private bool _damagingState = true;
+    // public int PreloadTileCount => _preloadMovementTileCount;
 
     private void Awake()
     {
@@ -44,7 +70,27 @@ public class LiveObstacle : Obstacle
         if (_damagingState)
             GameRoomManager.Instance.LoseGame();
     }
+
+    public override void CollisionWithOtherObject(GameObject gameObj)
+    {
+        InitializeMovement();
+    }
     
+    // private void OnDrawGizmos()
+    // {
+    //     if (!_drawDetectionRange || (!_moveImmediately && !_manualMovement && _moveWhenInPlayerRadius))
+    //         return;
+    //     Gizmos.color = new Color(0f, 1f, 1f, 0.1f);
+    //
+    //     Vector3 referencePosition = transform.position;
+    //     Vector3 forwardDirection = transform.forward * -1;
+    //
+    //     Vector3 centerPoint = referencePosition + (forwardDirection * (_preloadMovementTileCount * 0.5f));
+    //     Vector3 boxSize = new(PlayerMovementController.COLLISION_DETECTION_WIDTH, 0.1f, _preloadMovementTileCount);
+    //
+    //     Gizmos.DrawCube(centerPoint, boxSize);
+    // }
+
     [System.Serializable]
     protected struct MoveDirection
     {
