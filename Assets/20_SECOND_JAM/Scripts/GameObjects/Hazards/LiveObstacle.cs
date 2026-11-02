@@ -35,9 +35,9 @@ public class LiveObstacle : Obstacle
     [FoldoutGroup("Movement")]
     protected MoveDirection _moveDir;
         
-    [SerializeField]
-    [FoldoutGroup("Debug")]
-    private bool _drawDetectionRange = true;
+    // [SerializeField]
+    // [FoldoutGroup("Debug")]
+    // private bool _drawDetectionRange = true;
 
     
     //setup
