@@ -45,9 +45,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3901a49c03e9c046b3c0c9106ea93f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
-  _obstacleToSpawn: {fileID: 2061162955490431403, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
+  _obstacleToSpawn:
+  - {fileID: 2061162955490431403, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
   _randomizedTiming: 0
-  _minMaxValueSlider: {x: 0.1, y: 2}
+  _minMaxRandomWaitTime: {x: 0.1, y: 2}
+  _waitTimeBetweenSpawns: 1
+  _overrideDirection: 0
+  _dirOverride:
+    IsSimpleDir: 1
+    _simpleDir: 1
+    CustomMoveDir: {x: 0, y: 0, z: 0}
 --- !u!65 &5307919453672228060
 BoxCollider:
   m_ObjectHideFlags: 0

@@ -8,20 +8,31 @@ public class ObstacleSpawner : MonoBehaviour , IInteractable
     [FoldoutGroup("Setup")]
     private LiveObstacle[] _obstacleToSpawn;
 
+    //spawn settings
     [SerializeField]
-    [FoldoutGroup("Settings")]
+    [FoldoutGroup("Spawn Settings")]
     private bool _randomizedTiming = false;
 
     [SerializeField]
-    [FoldoutGroup("Settings")]
+    [FoldoutGroup("Spawn Settings")]
     [MinMaxSlider(0.1f, 20, true)]
     [ShowIf(nameof(_randomizedTiming))]
     private Vector2 _minMaxRandomWaitTime = new (0.1f, 2);
 
     [SerializeField]
-    [FoldoutGroup("Settings")]
+    [FoldoutGroup("Spawn Settings")]
     [HideIf(nameof(_randomizedTiming))]
     private float _waitTimeBetweenSpawns = 1f;
+
+    //obstacle settings
+    [SerializeField]
+    [FoldoutGroup("Obstacle Settings")]
+    private bool _overrideDirection = true;
+    
+    [SerializeField]
+    [FoldoutGroup("Obstacle Settings")]
+    [HideLabel]
+    private LiveObstacle.MoveDirection _dirOverride;
     
     //runtime 
     private bool _initialized = false;
@@ -44,7 +55,11 @@ public class ObstacleSpawner : MonoBehaviour , IInteractable
     {
         LiveObstacle newObstacle = Instantiate(obstacle);
         newObstacle.transform.position = transform.position;
-        newObstacle.InitializeMovement();
+        if (_overrideDirection)
+            newObstacle.InitializeMovement(_dirOverride);
+        else
+            newObstacle.InitializeMovement();
+
     }
 
     public void CollisionWithPlayer() { }

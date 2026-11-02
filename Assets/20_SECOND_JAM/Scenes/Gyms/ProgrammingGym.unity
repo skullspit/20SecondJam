@@ -1371,10 +1371,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ObstacleSpawner
       objectReference: {fileID: 0}
-    - target: {fileID: 2145423031175264635, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: MinMaxValueSlider.y
-      value: 1.5620408
-      objectReference: {fileID: 0}
     - target: {fileID: 4284405250118108911, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1
@@ -1414,42 +1410,6 @@ PrefabInstance:
     - target: {fileID: 4284405250118108911, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: _randomizedTiming
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: MinMaxValueSlider.x
-      value: 1.3995918
-      objectReference: {fileID: 0}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: MinMaxValueSlider.y
-      value: 8.384898
-      objectReference: {fileID: 0}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: _minMaxValueSlider.x
-      value: 0.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: _minMaxValueSlider.y
-      value: 4.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: _obstacleToSpawn.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: '_obstacleToSpawn.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2061162955490431403, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: '_obstacleToSpawn.Array.data[1]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
-      propertyPath: '_obstacleToSpawn.Array.data[2]'
-      value: 
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

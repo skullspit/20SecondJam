@@ -40,7 +40,7 @@ public class LiveObstacle : Obstacle
             InitializeMovement();
     }
 
-    protected void InitializeMovement(MoveDirection dir)
+    public void InitializeMovement(MoveDirection dir)
     {
         _initialized = true;
         _initializationObjects?.ForEach(i => i.SetActive(true));
@@ -65,7 +65,7 @@ public class LiveObstacle : Obstacle
     }
     
     [System.Serializable]
-    protected struct MoveDirection
+    public struct MoveDirection
     {
         [SerializeField, HorizontalGroup]
         public bool IsSimpleDir;
