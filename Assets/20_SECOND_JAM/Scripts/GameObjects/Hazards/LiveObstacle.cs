@@ -28,6 +28,8 @@ public class LiveObstacle : Obstacle
     {
         _rb = GetComponent<Rigidbody>();
         _initializationObjects?.ForEach(i => i.SetActive(false));
+        if (_moveImmediately)
+            _initialized = true;
     }
 
     protected virtual void Start()

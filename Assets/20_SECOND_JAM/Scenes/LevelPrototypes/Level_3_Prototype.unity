@@ -298,6 +298,7 @@ MonoBehaviour:
   _startPosition: {fileID: 123816529}
   _winZone: {fileID: 8417571001540371522}
   _hazard: {fileID: 1734415341585348611}
+  _levelDuration: 20
 --- !u!1001 &1799188144
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -565,6 +566,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 4042878431543451133, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+    - {fileID: 5796514127468001254, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+    - {fileID: 1809548599146093118, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+    - {fileID: 5204908259439027945, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+    - {fileID: 3051130819970546440, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 861027712437070329, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       insertIndex: -1

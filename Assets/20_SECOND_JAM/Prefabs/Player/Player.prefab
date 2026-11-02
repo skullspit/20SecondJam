@@ -64,7 +64,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   _stepDistance: 1
   _collisionDetectTolerance: 0.4
-  _collisionDetectionRange: 5
+  _collisionDetectionRange: 11
   _movementSound:
     Guid:
       Data1: 1188713913
