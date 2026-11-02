@@ -1,34 +1,45 @@
-using System;
 using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
 public class MeteorObstacle : Obstacle
 {
-    [SerializeField] private GameObject _test;
     [SerializeField]
+    [FoldoutGroup("Shadow")]
     [Range(1f, 5)]
     private int _radius = 3;
+    [SerializeField] 
+    [FoldoutGroup("Shadow")]
+    private SpriteRenderer _shadowObj;
+    [SerializeField] 
+    [FoldoutGroup("Shadow")]
+    private Material _shadowMat;
     
     [SerializeField]
     [FoldoutGroup("Debug")]
     private bool _drawDetectionRange = true;
 
+    //runtime
+    private Material _shadowMatInst;
 
     private void Start()
     {
-        HashSet<Vector3> uniquePositions = CalculateJeskoCirclePositions(_radius);
+        InitializeShadow();
+    }
 
-        foreach (Vector3 offset in uniquePositions)
-        {
-            GameObject obj = Instantiate(_test);
-            obj.transform.position = offset + transform.position;
-
-        }
+    private void InitializeShadow()
+    {
+        _shadowMatInst = new Material(_shadowMat);
+        _shadowMatInst.SetFloat("_alpha", 1);
+        _shadowObj.material = _shadowMatInst;
+        float diameter = _radius * 2 + 1;
+        _shadowObj.transform.localScale = new Vector3(diameter, diameter, diameter);
     }
 
     private void OnDrawGizmos()
     {
+        if (!_drawDetectionRange)
+            return;
         HashSet<Vector3> uniquePositions = CalculateJeskoCirclePositions(_radius);
 
         Gizmos.color = new Color(0f, 1f, 1f, 0.2f);
