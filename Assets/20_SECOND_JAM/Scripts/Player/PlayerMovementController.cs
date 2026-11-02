@@ -114,7 +114,7 @@ public class PlayerMovementController : MonoBehaviour
             if (result == null)
                 return;
             if (result.TryGetComponent(out IInteractable interactable))
-                interactable.CollisionWithOtherObject(gameObject);
+                interactable.CollisionWithPlayerDetection();
         }
     }
 

@@ -24,9 +24,6 @@ public class LiveObstacle : Obstacle
     //setup
     protected Rigidbody _rb;
     
-    //state
-    protected bool _initialized = false;
-
     private void Awake()
     {
         _rb = GetComponent<Rigidbody>();
@@ -55,7 +52,7 @@ public class LiveObstacle : Obstacle
             GameRoomManager.Instance.LoseGame();
     }
 
-    public override void CollisionWithOtherObject(GameObject gameObj)
+    public override void CollisionWithPlayerDetection()
     {
         if (_initialized)
             return;

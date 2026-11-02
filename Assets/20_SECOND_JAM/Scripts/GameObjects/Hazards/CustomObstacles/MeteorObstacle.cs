@@ -4,6 +4,7 @@ using DG.Tweening;
 using Sirenix.OdinInspector;
 using Sirenix.Utilities;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class MeteorObstacle : Obstacle
 {
@@ -52,6 +53,9 @@ public class MeteorObstacle : Obstacle
     {
         InitializeShadow();
         InitializeActiveMeteor();
+
+        int diameter = _radius * 2 + 1;
+        ((BoxCollider)_collider).size = new Vector3(diameter, 1, diameter);
     }
 
     private void InitializeShadow()
@@ -93,13 +97,13 @@ public class MeteorObstacle : Obstacle
     
     private IEnumerator DropMeteorRoutine()
     {
-        yield return DropMeteorShadow();
-        yield return DropMeteorOnGround();
-        yield return CreateImpact();
-        yield return SpawnMiniMeteors();
+        yield return DropMeteorShadowRoutine();
+        yield return DropMeteorOnGroundRoutine();
+        yield return CreateImpactRoutine();
+        yield return SpawnMiniMeteorsRoutine();
     }
 
-    private IEnumerator DropMeteorShadow()
+    private IEnumerator DropMeteorShadowRoutine()
     {
         Sequence shadowFadeSequence = DOTween.Sequence();
         _shadowTiles.ForEach(i => 
@@ -107,21 +111,21 @@ public class MeteorObstacle : Obstacle
         yield return shadowFadeSequence.WaitForCompletion();
     }
 
-    private IEnumerator DropMeteorOnGround()
+    private IEnumerator DropMeteorOnGroundRoutine()
     {
         _meteor.gameObject.SetActive(true);
         yield return _meteor.transform.DOMove(transform.position, _meteorDropTime).SetEase(Ease.InQuad);
         yield return new WaitForSeconds(METEOR_PHASE_TRANSITION_TIME);
     }
 
-    private IEnumerator CreateImpact()
+    private IEnumerator CreateImpactRoutine()
     {
         _meteor.gameObject.SetActive(false);
         _impactFrame.SetActive(true);
         yield return new WaitForSeconds(METEOR_PHASE_TRANSITION_TIME);
     }
 
-    private IEnumerator SpawnMiniMeteors()
+    private IEnumerator SpawnMiniMeteorsRoutine()
     {
         ToggleShadowTileCollider();
         _impactFrame.SetActive(false);
@@ -147,8 +151,14 @@ public class MeteorObstacle : Obstacle
             Gizmos.DrawCube(origin + offset, new Vector3(1, 0.1f, 1));
     }
 
-    
-    
+    public override void CollisionWithPlayerDetection()
+    {
+        if (_initialized)
+            return;
+        _initialized = true;
+        DropMeteor();
+    }
+
     #region draw circle algorithm
     private HashSet<Vector3> CalculateJeskoCirclePositions(int radius)
     {

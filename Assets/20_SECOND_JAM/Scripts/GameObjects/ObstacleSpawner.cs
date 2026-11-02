@@ -63,12 +63,15 @@ public class ObstacleSpawner : MonoBehaviour , IInteractable
     }
 
     public void CollisionWithPlayer() { }
-
-    public void CollisionWithOtherObject(GameObject gameObj)
+    public void CollisionWithPlayerDetection()
     {
         if (_initialized)
             return;
         _initialized = true;
         StartCoroutine(SpawnRoutine());
+    }
+
+    public void CollisionWithOtherObject(GameObject gameObj)
+    {
     }
 }
