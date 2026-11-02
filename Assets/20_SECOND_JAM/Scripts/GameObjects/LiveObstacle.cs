@@ -1,30 +1,30 @@
 using System;
 using Sirenix.OdinInspector;
+using Sirenix.Utilities;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody))]
 public class LiveObstacle : Obstacle
 {
-    public const int MAX_PRELOAD_TILE_RANGE = 10;
+    // public const int MAX_PRELOAD_TILE_RANGE = 10;
+    
+    [SerializeField]
+    [FoldoutGroup("Initialization")]
+    protected GameObject[] _initializationObjects;
     
     [SerializeField]
     [FoldoutGroup("Initialization")]
     protected bool _moveImmediately = true;
-
-    [SerializeField]
-    [FoldoutGroup("Initialization")]
-    [HideIf(nameof(_moveImmediately))]
-    private bool _manualMovement = false;
     
     // [SerializeField]
     // [FoldoutGroup("Initialization")]
-    // [HideIf("@_moveImmediately || _manualMovement")]
+    // [HideIf(nameof(_moveImmediately))]
     // private bool _moveWhenInPlayerRadius = true;    
     //
     // [SerializeField]
     // [FoldoutGroup("Initialization")]
     // [Tooltip("How many tiles ahead of the player's detection radius should this obstacle move?")]
-    // [HideIf("@_moveImmediately || _manualMovement"), DisableIf(nameof(_moveWhenInPlayerRadius))]
+    // [[HideIf(nameof(_moveImmediately))], DisableIf(nameof(_moveWhenInPlayerRadius))]
     // [PropertyRange(1, MAX_PRELOAD_TILE_RANGE)]
     // private int _preloadMovementTileCount = 1;
     
@@ -50,6 +50,8 @@ public class LiveObstacle : Obstacle
     private void Awake()
     {
         _rb = GetComponent<Rigidbody>();
+        if (!_moveImmediately)
+            _initializationObjects?.ForEach(i => i.SetActive(false));
     }
 
     protected virtual void Start()
@@ -73,6 +75,8 @@ public class LiveObstacle : Obstacle
 
     public override void CollisionWithOtherObject(GameObject gameObj)
     {
+        _initializationObjects?.ForEach(i => i.SetActive(true));
+
         InitializeMovement();
     }
     
