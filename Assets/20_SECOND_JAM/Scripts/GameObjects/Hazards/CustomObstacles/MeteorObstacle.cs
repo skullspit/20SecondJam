@@ -1,40 +1,133 @@
+using System.Collections;
 using System.Collections.Generic;
+using DG.Tweening;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
 public class MeteorObstacle : Obstacle
 {
+    private const float FULL_SHADOW_ALPHA = 0.8f;
+
+    //shadow
     [SerializeField]
     [FoldoutGroup("Shadow")]
     [Range(1f, 5)]
     private int _radius = 3;
     [SerializeField] 
     [FoldoutGroup("Shadow")]
-    private SpriteRenderer _shadowObj;
+    private GameObject _shadowTile;   
     [SerializeField] 
     [FoldoutGroup("Shadow")]
-    private Material _shadowMat;
+    private float _shadowFadeTime = 2f;
+    
+    //meteor parts
+    [SerializeField] 
+    [FoldoutGroup("Meteor Parts")]
+    private Obstacle _meteor;
+    [SerializeField] 
+    [FoldoutGroup("Meteor Parts")]
+    private float _meteorDropTime = 2f;
+    [SerializeField] 
+    [FoldoutGroup("Meteor Parts")]
+    private GameObject _impactFrame;   
+    [SerializeField] 
+    [FoldoutGroup("Meteor Parts")]
+    private GameObject _idleFrame;
+    
+    [SerializeField] 
+    [FoldoutGroup("Meteor Parts")]
+    private LiveObstacle _meteorParts;
     
     [SerializeField]
     [FoldoutGroup("Debug")]
     private bool _drawDetectionRange = true;
 
     //runtime
-    private Material _shadowMatInst;
+    private readonly List<SpriteRenderer> _shadowTiles = new();
+    private readonly List<StaticObstacle> _shadowTileObstacle = new();
 
     private void Start()
     {
         InitializeShadow();
+        InitializeActiveMeteor();
     }
 
     private void InitializeShadow()
     {
-        _shadowMatInst = new Material(_shadowMat);
-        _shadowMatInst.SetFloat("_alpha", 1);
-        _shadowObj.material = _shadowMatInst;
-        float diameter = _radius * 2 + 1;
-        _shadowObj.transform.localScale = new Vector3(diameter, diameter, diameter);
+        HashSet<Vector3> uniquePositions = CalculateJeskoCirclePositions(_radius);
+
+        Vector3 origin = transform.position;
+        foreach (Vector3 offset in uniquePositions)
+        {
+            GameObject newTile = Instantiate(_shadowTile, gameObject.transform, true);
+            newTile.transform.position = offset + origin;
+            newTile.gameObject.SetActive(true);
+            if (newTile.TryGetComponent(out SpriteRenderer sr))
+                _shadowTiles.Add(sr);
+            if (newTile.TryGetComponent(out StaticObstacle so))
+                _shadowTileObstacle.Add(so);
+        }
+        SetShadowTileAlpha(0);
+        ToggleShadowTileCollider();
     }
+
+    private void InitializeActiveMeteor()
+    {
+        _meteor.gameObject.SetActive(false);
+        _impactFrame.SetActive(false);
+        _idleFrame.SetActive(false);
+        
+        Vector3 scale = new (_radius, _radius, _radius);
+        _meteor.transform.localScale = scale;
+        _impactFrame.transform.localScale = scale;
+        _idleFrame.transform.localScale = scale;
+    }
+
+    [Button]
+    private void DropMeteor() => StartCoroutine(DropMeteorRoutine());
+    
+    private IEnumerator DropMeteorRoutine()
+    {
+        yield return DropMeteorShadow();
+        yield return DropMeteorOnGround();
+        yield return CreateImpact();
+        yield return SpawnMiniMeteors();
+    }
+
+    private IEnumerator DropMeteorShadow()
+    {
+        Sequence shadowFadeSequence = DOTween.Sequence();
+        _shadowTiles.ForEach(i => 
+            shadowFadeSequence.Insert(0, i.DOFade(FULL_SHADOW_ALPHA, _shadowFadeTime).SetEase(Ease.InQuad)));
+        yield return shadowFadeSequence.WaitForCompletion();
+    }
+
+    private IEnumerator DropMeteorOnGround()
+    {
+        _meteor.gameObject.SetActive(true);
+        yield return _meteor.transform.DOMove(transform.position, _meteorDropTime).SetEase(Ease.InQuad);
+        yield return new WaitForSeconds(0.5f);
+    }
+
+    private IEnumerator CreateImpact()
+    {
+        _meteor.gameObject.SetActive(false);
+        _impactFrame.SetActive(true);
+        // SetShadowTileAlpha(0);
+        yield return new WaitForSeconds(0.5f);
+    }
+
+    private IEnumerator SpawnMiniMeteors()
+    {
+        ToggleShadowTileCollider();
+        _impactFrame.SetActive(false);
+        _idleFrame.SetActive(true);
+        _meteor.SetDamagingState(false);
+        yield return null;
+    }
+    
+    private void SetShadowTileAlpha(float alpha) => _shadowTiles.ForEach(i => i.color = new Color(i.color.r, i.color.g, i.color.b, alpha));
+    private void ToggleShadowTileCollider() => _shadowTileObstacle.ForEach(i => i.ToggleCollider());
 
     private void OnDrawGizmos()
     {
@@ -49,6 +142,7 @@ public class MeteorObstacle : Obstacle
             Gizmos.DrawCube(origin + offset, new Vector3(1, 0.1f, 1));
     }
 
+    #region draw circle algorithm
     private HashSet<Vector3> CalculateJeskoCirclePositions(int radius)
     {
         HashSet<Vector3> positions = new ();
@@ -92,4 +186,5 @@ public class MeteorObstacle : Obstacle
         for (int i = startZ; i <= endZ; i++)
             set.Add(new Vector3(x, 0, i));
     }
+    #endregion
 }

@@ -25,7 +25,6 @@ public class LiveObstacle : Obstacle
     protected Rigidbody _rb;
     
     //state
-    private bool _damagingState = true;
     protected bool _initialized = false;
 
     private void Awake()
@@ -48,7 +47,6 @@ public class LiveObstacle : Obstacle
     }
     public void InitializeMovement() => InitializeMovement(_moveDir);
     
-    private void SetDamagingState(bool damaging) => _damagingState = damaging;
     
     //collision events
     public override void CollisionWithPlayer()
