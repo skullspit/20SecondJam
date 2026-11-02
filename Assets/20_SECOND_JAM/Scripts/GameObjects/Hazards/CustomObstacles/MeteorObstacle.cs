@@ -2,11 +2,13 @@ using System.Collections;
 using System.Collections.Generic;
 using DG.Tweening;
 using Sirenix.OdinInspector;
+using Sirenix.Utilities;
 using UnityEngine;
 
 public class MeteorObstacle : Obstacle
 {
     private const float FULL_SHADOW_ALPHA = 0.8f;
+    private const float METEOR_PHASE_TRANSITION_TIME = 0.2f;
 
     //shadow
     [SerializeField]
@@ -36,7 +38,7 @@ public class MeteorObstacle : Obstacle
     
     [SerializeField] 
     [FoldoutGroup("Meteor Parts")]
-    private LiveObstacle _meteorParts;
+    private GameObject _meteorParts;
     
     [SerializeField]
     [FoldoutGroup("Debug")]
@@ -81,6 +83,9 @@ public class MeteorObstacle : Obstacle
         _meteor.transform.localScale = scale;
         _impactFrame.transform.localScale = scale;
         _idleFrame.transform.localScale = scale;
+
+        Obstacle[] meteorParts = _meteorParts.GetComponentsInChildren<Obstacle>();
+        meteorParts.ForEach(i => i.transform.localScale = scale);
     }
 
     [Button]
@@ -106,15 +111,14 @@ public class MeteorObstacle : Obstacle
     {
         _meteor.gameObject.SetActive(true);
         yield return _meteor.transform.DOMove(transform.position, _meteorDropTime).SetEase(Ease.InQuad);
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(METEOR_PHASE_TRANSITION_TIME);
     }
 
     private IEnumerator CreateImpact()
     {
         _meteor.gameObject.SetActive(false);
         _impactFrame.SetActive(true);
-        // SetShadowTileAlpha(0);
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(METEOR_PHASE_TRANSITION_TIME);
     }
 
     private IEnumerator SpawnMiniMeteors()
@@ -123,6 +127,7 @@ public class MeteorObstacle : Obstacle
         _impactFrame.SetActive(false);
         _idleFrame.SetActive(true);
         _meteor.SetDamagingState(false);
+        _meteorParts.SetActive(true);
         yield return null;
     }
     
@@ -142,6 +147,8 @@ public class MeteorObstacle : Obstacle
             Gizmos.DrawCube(origin + offset, new Vector3(1, 0.1f, 1));
     }
 
+    
+    
     #region draw circle algorithm
     private HashSet<Vector3> CalculateJeskoCirclePositions(int radius)
     {
