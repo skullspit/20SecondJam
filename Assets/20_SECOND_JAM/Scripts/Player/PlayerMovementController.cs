@@ -20,8 +20,6 @@ public class PlayerMovementController : MonoBehaviour
     [SerializeField]
     [FoldoutGroup("Settings")]
     private int _collisionDetectionRange = 5;
-
-    // private int _collisionDetectionRangeWithPreloadRange => _collisionDetectionRange + LiveObstacle.MAX_PRELOAD_TILE_RANGE;
     
     //audio
     [SerializeField]
@@ -43,7 +41,6 @@ public class PlayerMovementController : MonoBehaviour
     private Collider _collider;
     private Vector2 _moveInput;
     private readonly Collider[] _results = new Collider[20];
-    // private readonly Collider[] _preCollisionResults = new Collider[20];
 
     //runtime
     private bool _canMove = true;
@@ -111,11 +108,7 @@ public class PlayerMovementController : MonoBehaviour
         Vector3 centerPoint = referencePosition + (forwardDirection * (_collisionDetectionRange * 0.5f));
         Vector3 boxSize = new(COLLISION_DETECTION_WIDTH, 0.1f, _collisionDetectionRange);
         
-        // Vector3 preLoadCenterPoint = referencePosition + (forwardDirection * (_collisionDetectionRangeWithPreloadRange * 0.5f));
-        // Vector3 preLoadBoxSize = new(COLLISION_DETECTION_WIDTH, 0.1f, _collisionDetectionRangeWithPreloadRange);
-        
         Physics.OverlapBoxNonAlloc(centerPoint, boxSize * 0.5f, _results, transform.rotation);
-        // Physics.OverlapBoxNonAlloc(preLoadCenterPoint, preLoadBoxSize * 0.5f, _preCollisionResults, transform.rotation);
         foreach (Collider result in _results)
         {
             if (result == null)
@@ -123,15 +116,6 @@ public class PlayerMovementController : MonoBehaviour
             if (result.TryGetComponent(out IInteractable interactable))
                 interactable.CollisionWithOtherObject(gameObject);
         }
-        // foreach (Collider result in _preCollisionResults)
-        // {
-        //     if (result == null)
-        //         return;
-        //     if (result.TryGetComponent(out IInteractable interactable) && result.TryGetComponent(out LiveObstacle obstacle))
-        //     {
-        //         interactable.CollisionWithOtherObject(gameObject);
-        //     }
-        // }
     }
 
     private void MovementSound()
