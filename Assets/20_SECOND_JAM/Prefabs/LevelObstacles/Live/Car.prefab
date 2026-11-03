@@ -70,14 +70,19 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4802467338639925566}
+      addedObject: {fileID: 2061162955490431403}
   m_SourcePrefab: {fileID: 100100000, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
+--- !u!1 &2911769241390011351 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2468284468969598768, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
+  m_PrefabInstance: {fileID: 732315524905450727}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &4571944927198671342 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
   m_PrefabInstance: {fileID: 732315524905450727}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &4802467338639925566
+--- !u!114 &2061162955490431403
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -86,12 +91,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 4571944927198671342}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4442d41411613c04cb881e9472abd370, type: 3}
+  m_Script: {fileID: 11500000, guid: b24384c9a0d081f49859a3bdd63d80c6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LiveObstacle
-  _moveImmediately: 1
+  m_EditorClassIdentifier: Assembly-CSharp::CarObstacle
+  _initializationObjects:
+  - {fileID: 2911769241390011351}
+  _moveImmediately: 0
   _movementSpeed: 10
   _moveDir:
     IsSimpleDir: 1
     _simpleDir: 0
     CustomMoveDir: {x: 0, y: 0, z: 0}
+  _drawDetectionRange: 1

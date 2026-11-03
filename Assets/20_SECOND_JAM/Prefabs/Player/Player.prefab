@@ -64,6 +64,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   _stepDistance: 1
   _collisionDetectTolerance: 0.4
+  _collisionDetectionRange: 11
   _movementSound:
     Guid:
       Data1: 1188713913
@@ -85,6 +86,7 @@ MonoBehaviour:
       Data3: -2088019521
       Data4: -593107795
     Path: event:/SFX/LossSound
+  _drawDetectionRange: 1
 --- !u!114 &466208567811872781
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -117,8 +119,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.8, y: 3, z: 0.8}
-  m_Center: {x: 0, y: 1.5, z: 0}
+  m_Size: {x: 0.8, y: 1, z: 0.8}
+  m_Center: {x: 0, y: 0.5, z: 0}
 --- !u!54 &6227249895549002163
 Rigidbody:
   m_ObjectHideFlags: 0
