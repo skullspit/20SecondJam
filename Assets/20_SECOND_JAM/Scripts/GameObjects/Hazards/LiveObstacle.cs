@@ -1,23 +1,35 @@
 using System;
 using Sirenix.OdinInspector;
+using Sirenix.Utilities;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody))]
 public class LiveObstacle : Obstacle
 {
-    [SerializeField] protected bool _moveImmediately = true;
-    [SerializeField] protected float _movementSpeed = 1;
-    [SerializeField, HideLabel] protected MoveDirection _moveDir;
+    [SerializeField]
+    [FoldoutGroup("Initialization")]
+    protected GameObject[] _initializationObjects;
+    
+    [SerializeField]
+    [FoldoutGroup("Initialization")]
+    protected bool _moveImmediately = true;
+    
+    [SerializeField]
+    [FoldoutGroup("Movement")]
+    protected float _movementSpeed = 1;
+    [SerializeField, HideLabel] 
+    [FoldoutGroup("Movement")]
+    protected MoveDirection _moveDir;
     
     //setup
     protected Rigidbody _rb;
     
-    //state
-    private bool _damagingState = true;
-
     private void Awake()
     {
         _rb = GetComponent<Rigidbody>();
+        _initializationObjects?.ForEach(i => i.SetActive(false));
+        if (_moveImmediately)
+            _initialized = true;
     }
 
     protected virtual void Start()
@@ -26,21 +38,31 @@ public class LiveObstacle : Obstacle
             InitializeMovement();
     }
 
-    protected void InitializeMovement()
+    public void InitializeMovement(MoveDirection dir)
     {
-        _rb.linearVelocity = _moveDir.MoveDir * _movementSpeed; 
+        _initialized = true;
+        _initializationObjects?.ForEach(i => i.SetActive(true));
+        _rb.linearVelocity = dir.MoveDir * _movementSpeed; 
     }
+    public void InitializeMovement() => InitializeMovement(_moveDir);
     
-    private void SetDamagingState(bool damaging) => _damagingState = damaging;
     
+    //collision events
     public override void CollisionWithPlayer()
     {
         if (_damagingState)
             GameRoomManager.Instance.LoseGame();
     }
+
+    public override void CollisionWithPlayerDetection()
+    {
+        if (_initialized)
+            return;
+        InitializeMovement();
+    }
     
     [System.Serializable]
-    protected struct MoveDirection
+    public struct MoveDirection
     {
         [SerializeField, HorizontalGroup]
         public bool IsSimpleDir;

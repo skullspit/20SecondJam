@@ -18,6 +18,6 @@ public class LevelManager : MonoBehaviour
     {
         GameRoomManager.Instance.RegisterCurrentLevelManager(this);
         GameRoomManager.Instance.InitializeGameRoom(_startPosition);
-        _hazard.InitializeHazardSpeed(_winZone.position, _levelDuration);
+        _hazard?.InitializeHazardSpeed(_winZone.position, _levelDuration);
     }
 }
