@@ -120,19 +120,16 @@ public class PlayerMovementController : MonoBehaviour
 
     private void MovementSound()
     {
-        if (string.IsNullOrEmpty(_movementSound.Path)) return;
         SFXManager.PlaySFX(_movementSound);
     }
 
     public void WinSound()
     {
-        if (string.IsNullOrEmpty(_winSound.Path)) return;
         SFXManager.PlaySFX(_winSound);
     }
 
     public void LossSound()
     {
-        if (string.IsNullOrEmpty(_lossSound.Path)) return;
         SFXManager.PlaySFX(_lossSound);
     }
 
