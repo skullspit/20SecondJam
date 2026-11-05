@@ -879,6 +879,22 @@ PrefabInstance:
       value: Level1Player
       objectReference: {fileID: 0}
     - target: {fileID: 8888779854659144645, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+      propertyPath: _maxSpeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8888779854659144645, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+      propertyPath: _moveAction
+      value: 
+      objectReference: {fileID: -6325139300515766880, guid: 09df170cdfe9863429a7dbfe2e5c778d, type: 3}
+    - target: {fileID: 8888779854659144645, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+      propertyPath: _acceleration
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 8888779854659144645, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+      propertyPath: _moveAction.m_Name
+      value: Move
+      objectReference: {fileID: 0}
+    - target: {fileID: 8888779854659144645, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
       propertyPath: _drawDetectionRange
       value: 0
       objectReference: {fileID: 0}
