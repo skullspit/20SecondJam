@@ -49,9 +49,9 @@ public class LiveWireAndPuddle : Obstacle
     
     public override void CollisionWithPlayerDetection()
     {
-        if (_initialized)
+        base.CollisionWithPlayerDetection();
+        if (!_initialized)
             return;
-        _initialized = true;
         StartCoroutine(LiveWireRoutine());
     }
 

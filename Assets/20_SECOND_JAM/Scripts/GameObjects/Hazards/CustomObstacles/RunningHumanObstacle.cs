@@ -3,7 +3,6 @@ using UnityEngine;
 
 public class RunningHumanObstacle : LiveObstacle
 {
-
     [SerializeField]
     [FoldoutGroup("Movement")]
     private int _loopTileCount = 5;
@@ -15,8 +14,8 @@ public class RunningHumanObstacle : LiveObstacle
     {
         _initialPos = transform.position;
         _reverseDir = new MoveDirection{IsSimpleDir = false, CustomMoveDir = _moveDir.MoveDir * -1};
-
     }
+    
     private void Update()
     {
         if (!_initialized)
