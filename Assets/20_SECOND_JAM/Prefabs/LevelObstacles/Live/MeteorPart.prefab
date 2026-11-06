@@ -54,11 +54,7 @@ PrefabInstance:
       objectReference: {fileID: -1258424767, guid: 1a3dde26bc438d945b7941cca06a6bb9, type: 3}
     - target: {fileID: 983149788888620228, guid: e9e65b494d60d8947979b3fc4fde5559, type: 3}
       propertyPath: m_Name
-      value: MeteorPart Variant
-      objectReference: {fileID: 0}
-    - target: {fileID: 983149788888620228, guid: e9e65b494d60d8947979b3fc4fde5559, type: 3}
-      propertyPath: m_Layer
-      value: 0
+      value: MeteorPart
       objectReference: {fileID: 0}
     - target: {fileID: 1927180570405797629, guid: e9e65b494d60d8947979b3fc4fde5559, type: 3}
       propertyPath: m_Layer
