@@ -24,6 +24,7 @@ public class LiveWireAndPuddle : Obstacle
     //runtime 
     private readonly List<BasicDamageStaticObstacle> _obstacleColliders = new();
     private int _currentWaitTimeIndex = 0;
+    private Coroutine _liveWireCoroutine;
 
     protected override void Awake()
     {
@@ -47,12 +48,17 @@ public class LiveWireAndPuddle : Obstacle
         }
     }
     
-    public override void CollisionWithPlayerDetection()
+    private void StartFlicker()
     {
-        base.CollisionWithPlayerDetection();
-        if (!_initialized)
+        if (_liveWireCoroutine != null)
             return;
-        StartCoroutine(LiveWireRoutine());
+        _liveWireCoroutine = StartCoroutine(LiveWireRoutine());
+    }
+    
+    protected override void InitializeObject()
+    {
+        base.InitializeObject();
+        StartFlicker();
     }
 
     [Serializable]

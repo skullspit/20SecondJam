@@ -47,14 +47,12 @@ public class LiveObstacle : Obstacle
             GameRoomManager.Instance.LoseGame();
     }
 
-    public override void CollisionWithPlayerDetection()
+    protected override void InitializeObject()
     {
-        base.CollisionWithPlayerDetection();
-        if (!_initialized)
-            return;
+        base.InitializeObject();
         InitializeMovement();
     }
-    
+
     [Serializable]
     public struct MoveDirection
     {
