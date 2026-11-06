@@ -128,6 +128,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 79025844}
+  - component: {fileID: 79025846}
+  - component: {fileID: 79025845}
   m_Layer: 0
   m_Name: Puddle
   m_TagString: Untagged
@@ -151,6 +153,41 @@ Transform:
   - {fileID: 972986392}
   m_Father: {fileID: 4316332704370636099}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &79025845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79025843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a4ddd28c92b66f42a27fa6a05cd2086, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BasicDamageStaticObstacle
+--- !u!136 &79025846
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79025843}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.24
+  m_Height: 3.93
+  m_Direction: 0
+  m_Center: {x: 0.18, y: 0, z: -0.19}
 --- !u!1 &87497352
 GameObject:
   m_ObjectHideFlags: 0
@@ -1047,8 +1084,6 @@ GameObject:
   m_Component:
   - component: {fileID: 972986392}
   - component: {fileID: 972986394}
-  - component: {fileID: 972986395}
-  - component: {fileID: 972986396}
   m_Layer: 0
   m_Name: Square
   m_TagString: Untagged
@@ -1130,41 +1165,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!136 &972986395
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 972986391}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 2.81
-  m_Height: 32.09
-  m_Direction: 0
-  m_Center: {x: 0, y: -0.83, z: 0}
---- !u!114 &972986396
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 972986391}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4a4ddd28c92b66f42a27fa6a05cd2086, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BasicDamageStaticObstacle
 --- !u!1 &1021815769
 GameObject:
   m_ObjectHideFlags: 0
@@ -2139,6 +2139,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LiveWireAndPuddle
   _lineColliderSetup: {fileID: 1021815771}
   _liveWireGO: {fileID: 1021815769}
+  _puddle: {fileID: 79025845}
+  _flickerPattern:
+  - Live: 1
+    Duration: 0.1
+  - Live: 0
+    Duration: 0.2
+  - Live: 1
+    Duration: 0.1
+  - Live: 0
+    Duration: 0.1
+  - Live: 1
+    Duration: 0.1
+  - Live: 0
+    Duration: 2
 --- !u!1 &4543448118570613874
 GameObject:
   m_ObjectHideFlags: 0
