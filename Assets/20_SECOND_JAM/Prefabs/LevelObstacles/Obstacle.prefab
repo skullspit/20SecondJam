@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 626094863117467723}
   - component: {fileID: 895039590773534816}
   - component: {fileID: 2714114697865313217}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Obstacle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -78,7 +78,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3353243496888356417}
   - component: {fileID: 889418098547510690}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}

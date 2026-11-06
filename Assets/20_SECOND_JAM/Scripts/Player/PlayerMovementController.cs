@@ -31,6 +31,13 @@ public class PlayerMovementController : MonoBehaviour
     [FoldoutGroup("Settings")]
     private int _collisionDetectionRange = 5;
     
+    [SerializeField]
+    [FoldoutGroup("Settings")]
+    private LayerMask _interactableMask;
+    [FoldoutGroup("Settings")]
+    [Tooltip("The max number of obstacles to detect at a time. Try not to go too high")]
+    [SerializeField] private int _maxResults = 50;
+    
     //audio
     [SerializeField]
     [FoldoutGroup("Audio")]
@@ -48,7 +55,8 @@ public class PlayerMovementController : MonoBehaviour
     
     //setup
     private Rigidbody _rb;
-    private readonly Collider[] _results = new Collider[20];
+    private Collider[] _results;
+
     private float _actualAcc => _acceleration * ACCELERATION_MULTIPLIER;
     private float _actualDec => _deceleration * ACCELERATION_MULTIPLIER;
     
@@ -59,9 +67,10 @@ public class PlayerMovementController : MonoBehaviour
     private bool _isMoving;
     
     private void Awake()
-    {
+    {        
         _canMove = true;
         _rb = GetComponent<Rigidbody>();
+        _results = new Collider[_maxResults];
     }
 
     private void Start()
@@ -113,18 +122,21 @@ public class PlayerMovementController : MonoBehaviour
     
     private void DetectObstaclesInRange()
     {
-        Vector3 referencePosition = transform.position;
-        Vector3 forwardDirection = transform.forward;
-
-        Vector3 centerPoint = referencePosition + (forwardDirection * (_collisionDetectionRange * 0.5f));
-        Vector3 boxSize = new(COLLISION_DETECTION_WIDTH, 0.1f, _collisionDetectionRange);
+        Transform t = transform;
+        Vector3 centerPoint = t.position + t.forward * (_collisionDetectionRange * 0.5f);
+        Vector3 halfExtents = new(COLLISION_DETECTION_WIDTH * 0.5f, 0.05f, _collisionDetectionRange * 0.5f);
         
-        Physics.OverlapBoxNonAlloc(centerPoint, boxSize * 0.5f, _results, transform.rotation);
-        foreach (Collider result in _results)
+        int count = Physics.OverlapBoxNonAlloc(
+            centerPoint,
+            halfExtents,
+            _results,
+            t.rotation,
+            _interactableMask,
+            QueryTriggerInteraction.Collide);
+        
+        for (int i = 0; i < count; i++)
         {
-            if (result == null)
-                return;
-            if (result.TryGetComponent(out IInteractable interactable))
+            if (_results[i].TryGetComponent(out IInteractable interactable))
                 interactable.CollisionWithPlayerDetection();
         }
     }

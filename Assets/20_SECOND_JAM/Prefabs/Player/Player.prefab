@@ -67,6 +67,9 @@ MonoBehaviour:
   _acceleration: 30
   _deceleration: 10
   _collisionDetectionRange: 15
+  _interactableMask:
+    serializedVersion: 2
+    m_Bits: 128
   _movementSound:
     Guid:
       Data1: 1188713913
@@ -193,6 +196,10 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: e272bbd7-fee6-4e88-a92a-e1cc79e2c375
     m_ActionName: 'Player/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d,/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 1af6213a-a5a5-40e2-8d92-bd73eb0626b4
+    m_ActionName: 'Player/Pause[/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player

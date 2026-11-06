@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Rock
       objectReference: {fileID: 0}
+    - target: {fileID: 2770134852270866609, guid: a66d03961a1a7c245a01e1b4dedf6fb1, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2846976946074964439, guid: a66d03961a1a7c245a01e1b4dedf6fb1, type: 3}
       propertyPath: m_Color.b
       value: 0.41509432
@@ -64,7 +68,12 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0.37397647
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 3560975089693254280, guid: a66d03961a1a7c245a01e1b4dedf6fb1, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1044799441763149748, guid: a66d03961a1a7c245a01e1b4dedf6fb1, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
