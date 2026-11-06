@@ -1,15 +1,10 @@
 using System;
 using Sirenix.OdinInspector;
-using Sirenix.Utilities;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody))]
 public class LiveObstacle : Obstacle
 {
-    [SerializeField]
-    [FoldoutGroup("Initialization")]
-    protected GameObject[] _initializationObjects;
-    
     [SerializeField]
     [FoldoutGroup("Initialization")]
     protected bool _moveImmediately = true;
@@ -22,30 +17,28 @@ public class LiveObstacle : Obstacle
     protected MoveDirection _moveDir;
     
     //setup
-    protected Rigidbody _rb;
-    
-    private void Awake()
+    private Rigidbody _rb;
+
+    protected override void Awake()
     {
+        base.Awake();
         _rb = GetComponent<Rigidbody>();
-        _initializationObjects?.ForEach(i => i.SetActive(false));
-        if (_moveImmediately)
-            _initialized = true;
     }
 
     protected virtual void Start()
     {
-        if (_moveImmediately)
-            InitializeMovement();
+        if (!_moveImmediately || !_initializeImmediately)
+            return;
+        _initialized = true;
+        InitializeMovement();
     }
 
     public void InitializeMovement(MoveDirection dir)
     {
-        _initialized = true;
-        _initializationObjects?.ForEach(i => i.SetActive(true));
         _rb.linearVelocity = dir.MoveDir * _movementSpeed; 
     }
-    public void InitializeMovement() => InitializeMovement(_moveDir);
     
+    public void InitializeMovement() => InitializeMovement(_moveDir);
     
     //collision events
     public override void CollisionWithPlayer()
@@ -54,14 +47,13 @@ public class LiveObstacle : Obstacle
             GameRoomManager.Instance.LoseGame();
     }
 
-    public override void CollisionWithPlayerDetection()
+    protected override void InitializeObject()
     {
-        if (_initialized)
-            return;
+        base.InitializeObject();
         InitializeMovement();
     }
-    
-    [System.Serializable]
+
+    [Serializable]
     public struct MoveDirection
     {
         [SerializeField, HorizontalGroup]

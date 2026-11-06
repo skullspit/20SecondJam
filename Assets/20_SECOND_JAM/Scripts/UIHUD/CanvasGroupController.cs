@@ -14,12 +14,12 @@ public class CanvasGroupController
     public async Task Show(float speed = 1, bool immediate = false)
     {
         _rootCG.DOKill();
-        await _rootCG.DOFade(1f, immediate ? 0f : speed).AsyncWaitForCompletion();
+        await _rootCG.DOFade(1f, immediate ? 0f : speed).SetUpdate(true).AsyncWaitForCompletion();
     }
     public async Task Hide(float speed = 1, bool immediate = false)
     {
         _rootCG.DOKill();
-        await _rootCG.DOFade(0f, immediate ? 0f : speed).AsyncWaitForCompletion();
+        await _rootCG.DOFade(0f, immediate ? 0f : speed).SetUpdate(true).AsyncWaitForCompletion();
     }
     public void SetInteractableState(bool active)
     {

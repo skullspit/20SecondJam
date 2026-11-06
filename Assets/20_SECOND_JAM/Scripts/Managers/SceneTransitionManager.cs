@@ -101,6 +101,9 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
             _sceneHandler.LoadScene(sceneName);
 
             await Task.Yield();
+            
+            if (PauseUIManager.Instance.IsPaused)
+                PauseUIManager.Instance.ResumeGame(true);
 
             // after the scene is loaded, check it for any changes
             CheckScene(sceneName);
@@ -156,6 +159,7 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
         await _fadeCanvasGroup
             .DOFade(targetAlpha, duration)
             .SetEase(_fadeEase)
+            .SetUpdate(true)
             .AsyncWaitForCompletion();
         _fadeCanvasGroup.interactable = interactOverride ?? fadeOut;
         _fadeCanvasGroup.blocksRaycasts = interactOverride ?? fadeOut;

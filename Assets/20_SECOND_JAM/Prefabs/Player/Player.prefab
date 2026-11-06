@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 532405183989405448}
   - component: {fileID: 8749131267518962415}
   - component: {fileID: 466208567811872781}
-  - component: {fileID: 4548443186286521003}
+  - component: {fileID: 5151761396912487274}
   - component: {fileID: 6227249895549002163}
   - component: {fileID: 2091684061870141928}
   m_Layer: 0
@@ -62,9 +62,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8319172e485bee046bcdba1c07bc6d74, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  _stepDistance: 1
-  _collisionDetectTolerance: 0.4
-  _collisionDetectionRange: 11
+  _moveAction: {fileID: -6325139300515766880, guid: 09df170cdfe9863429a7dbfe2e5c778d, type: 3}
+  _speed: 8
+  _acceleration: 30
+  _deceleration: 10
+  _collisionDetectionRange: 15
+  _interactableMask:
+    serializedVersion: 2
+    m_Bits: 128
   _movementSound:
     Guid:
       Data1: 1188713913
@@ -86,7 +91,7 @@ MonoBehaviour:
       Data3: -2088019521
       Data4: -593107795
     Path: event:/SFX/LossSound
-  _drawDetectionRange: 1
+  _drawDetectionRange: 0
 --- !u!114 &466208567811872781
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100,8 +105,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollisionController
   _isPlayer: 1
---- !u!65 &4548443186286521003
-BoxCollider:
+--- !u!136 &5151761396912487274
+CapsuleCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -118,9 +123,11 @@ BoxCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.8, y: 1, z: 0.8}
-  m_Center: {x: 0, y: 0.5, z: 0}
+  serializedVersion: 2
+  m_Radius: 0.33
+  m_Height: 1.6
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.83, z: 0}
 --- !u!54 &6227249895549002163
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -146,7 +153,7 @@ Rigidbody:
   m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 112
+  m_Constraints: 116
   m_CollisionDetection: 3
 --- !u!114 &2091684061870141928
 MonoBehaviour:
@@ -189,6 +196,10 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: e272bbd7-fee6-4e88-a92a-e1cc79e2c375
     m_ActionName: 'Player/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d,/Keyboard/upArrow,/Keyboard/downArrow,/Keyboard/leftArrow,/Keyboard/rightArrow]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 1af6213a-a5a5-40e2-8d92-bd73eb0626b4
+    m_ActionName: 'Player/Pause[/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player

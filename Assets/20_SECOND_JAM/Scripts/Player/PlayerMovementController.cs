@@ -8,18 +8,35 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Collider))]
 public class PlayerMovementController : MonoBehaviour
 {
-    public const int COLLISION_DETECTION_WIDTH = 20;
+    private const int COLLISION_DETECTION_WIDTH = 20;
+    private const int ACCELERATION_MULTIPLIER = 10;
     
-    [SerializeField]
+    [SerializeField] 
+    [FoldoutGroup("Setup")]
+    private InputActionReference _moveAction;
+    
+    [SerializeField] 
     [FoldoutGroup("Settings")]
-    private float _stepDistance;
-    [SerializeField]
+    private float _speed = 5f;
+    
+    [SerializeField] 
     [FoldoutGroup("Settings")]
-    private float _collisionDetectTolerance = 0.4f;
+    private float _acceleration = 20f;
+    
+    [FoldoutGroup("Settings")]
+    [SerializeField]
+    private float _deceleration = 10f;
 
     [SerializeField]
     [FoldoutGroup("Settings")]
     private int _collisionDetectionRange = 5;
+    
+    [SerializeField]
+    [FoldoutGroup("Settings")]
+    private LayerMask _interactableMask;
+    [FoldoutGroup("Settings")]
+    [Tooltip("The max number of obstacles to detect at a time. Try not to go too high")]
+    [SerializeField] private int _maxResults = 50;
     
     //audio
     [SerializeField]
@@ -38,101 +55,104 @@ public class PlayerMovementController : MonoBehaviour
     
     //setup
     private Rigidbody _rb;
-    private Collider _collider;
-    private Vector2 _moveInput;
-    private readonly Collider[] _results = new Collider[20];
+    private Collider[] _results;
 
+    private float _actualAcc => _acceleration * ACCELERATION_MULTIPLIER;
+    private float _actualDec => _deceleration * ACCELERATION_MULTIPLIER;
+    
     //runtime
     private bool _canMove = true;
-    private readonly Collider[] _overlapResults = new Collider[5];
-    
+    private Vector2 _moveInput;
+    private Vector3 _moveDirection;
+    private bool _isMoving;
     
     private void Awake()
-    {
+    {        
+        _canMove = true;
         _rb = GetComponent<Rigidbody>();
-        _collider = GetComponent<Collider>();
+        _results = new Collider[_maxResults];
+    }
+
+    private void Start()
+    {
         DetectObstaclesInRange();
     }
 
+    private void FixedUpdate()
+    {
+        Move();
+    }
+    
     public void SetCanMove(bool canMove) => _canMove = canMove;
     
-    public void OnMove(InputAction.CallbackContext context)
+    private void Update()
     {
+        if (_moveAction == null)
+            return;
+
         if (!_canMove)
-            return;
-        if (!context.started)
-            return;
-
-        _moveInput = context.ReadValue<Vector2>();
-
-        //snap input to grid values
-        float moveX = Mathf.Round(_moveInput.x);
-        float moveZ = Mathf.Round(_moveInput.y);
-
-        //prioritize one axis over another, to not allow 2 inputs at once
-        if (Mathf.Abs(moveX) > 0 && Mathf.Abs(moveZ) > 0)
-            moveZ = 0;
-
-        Vector3 moveDir = new(moveX, 0, moveZ);
-
-        //if input is pressed
-        if (moveDir == Vector3.zero) 
-            return;
-
-        MovementSound();
-        Move(moveDir);
-        DetectObstaclesInRange();
-    }
-
-    private void Move(Vector3 moveDir)
-    {
-        Vector3 targetPos = _rb.position + (moveDir * _stepDistance);
-
-        int numFound = Physics.OverlapSphereNonAlloc(targetPos, _collisionDetectTolerance, _overlapResults);
-
-        for (int i = 0; i < numFound; i++)
         {
-            Collider col = _overlapResults[i];
-            if (col == _collider || col.isTrigger) continue;
+            _moveInput = Vector2.zero;
+            _moveDirection = Vector3.zero;
             return;
         }
 
-        _rb.MovePosition(targetPos);
+        _moveInput = _moveAction.action.ReadValue<Vector2>(); 
+        _moveDirection = new Vector3(_moveInput.x, 0f, _moveInput.y).normalized;
     }
 
+    private void Move()
+    {
+        Vector3 targetVelocity = _moveDirection * _speed; 
+        Vector3 currentFlatVelocity = new (_rb.linearVelocity.x, 0f, _rb.linearVelocity.z); 
+
+        // determine if we are actively pushing a direction or letting go to ease down 
+        float transitionRate = (_moveDirection.magnitude > 0.01f) ? _actualAcc : _actualDec; 
+
+        currentFlatVelocity = Vector3.MoveTowards(currentFlatVelocity, targetVelocity, transitionRate * Time.fixedDeltaTime); 
+    
+        _rb.linearVelocity = new Vector3(currentFlatVelocity.x, _rb.linearVelocity.y, currentFlatVelocity.z); 
+
+        if (currentFlatVelocity.magnitude <= 0.01f)
+            return; 
+
+        // MovementSound(); //talk to cam about new movement sound
+        DetectObstaclesInRange(); 
+    }
+    
     private void DetectObstaclesInRange()
     {
-        Vector3 referencePosition = transform.position;
-        Vector3 forwardDirection = transform.forward;
-
-        Vector3 centerPoint = referencePosition + (forwardDirection * (_collisionDetectionRange * 0.5f));
-        Vector3 boxSize = new(COLLISION_DETECTION_WIDTH, 0.1f, _collisionDetectionRange);
+        Transform t = transform;
+        Vector3 centerPoint = t.position + t.forward * (_collisionDetectionRange * 0.5f);
+        Vector3 halfExtents = new(COLLISION_DETECTION_WIDTH * 0.5f, 0.05f, _collisionDetectionRange * 0.5f);
         
-        Physics.OverlapBoxNonAlloc(centerPoint, boxSize * 0.5f, _results, transform.rotation);
-        foreach (Collider result in _results)
+        int count = Physics.OverlapBoxNonAlloc(
+            centerPoint,
+            halfExtents,
+            _results,
+            t.rotation,
+            _interactableMask,
+            QueryTriggerInteraction.Collide);
+        
+        for (int i = 0; i < count; i++)
         {
-            if (result == null)
-                return;
-            if (result.TryGetComponent(out IInteractable interactable))
+            if (_results[i].TryGetComponent(out IInteractable interactable))
                 interactable.CollisionWithPlayerDetection();
         }
     }
 
     private void MovementSound()
     {
-        if (string.IsNullOrEmpty(_movementSound.Path)) return;
         SFXManager.PlaySFX(_movementSound);
     }
 
     public void WinSound()
     {
-        if (string.IsNullOrEmpty(_winSound.Path)) return;
         SFXManager.PlaySFX(_winSound);
     }
 
     public void LossSound()
     {
-        if (string.IsNullOrEmpty(_lossSound.Path)) return;
         SFXManager.PlaySFX(_lossSound);
     }
 
