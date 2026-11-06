@@ -11,7 +11,13 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
         _collider = GetComponent<Collider>();
     }
 
-    public void SetToggleCollider(bool enable) => _collider.enabled = enable;
+    public void SetToggleCollider(bool enable)
+    {
+        if (_collider == null)
+            _collider = GetComponent<Collider>();
+        _collider.enabled = enable;
+        
+    } 
     
     public void SetDamagingState(bool damaging) => _damagingState = damaging;
 
