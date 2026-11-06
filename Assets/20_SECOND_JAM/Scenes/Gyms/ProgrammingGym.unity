@@ -144,8 +144,8 @@ Transform:
   m_GameObject: {fileID: 79025843}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.87, y: 0, z: -0.11}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 2.031, y: 0, z: -0.336}
+  m_LocalScale: {x: 1, y: 2.17, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 972986392}
@@ -230,7 +230,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 95110e3581788f548be25ab4dea3d578, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -321,7 +321,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ef2a6ab1953b1a24fb44764e1428ab02, type: 3}
   m_Color: {r: 0.9747639, g: 0, b: 1, a: 1}
@@ -359,7 +359,7 @@ Transform:
   m_GameObject: {fileID: 248472057}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -417,7 +417,6 @@ LineRenderer:
   m_Positions:
   - {x: -0.39265245, y: 0, z: -0.1223768}
   - {x: 1, y: 0, z: -1}
-  - {x: 3, y: 0, z: 0}
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 0.1
@@ -744,7 +743,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ef2a6ab1953b1a24fb44764e1428ab02, type: 3}
   m_Color: {r: 0.9747639, g: 0, b: 1, a: 1}
@@ -952,7 +951,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ef2a6ab1953b1a24fb44764e1428ab02, type: 3}
   m_Color: {r: 0.9747639, g: 0, b: 1, a: 1}
@@ -1119,7 +1118,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 0e6762f2a7f3f2b4a966cd6b29a6f0dc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1175,8 +1174,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1021815770}
+  - component: {fileID: 1021815771}
   m_Layer: 0
-  m_Name: Wires
+  m_Name: LiveWire
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1190,15 +1190,27 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1021815769}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.977, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1759402680}
   - {fileID: 248472058}
-  m_Father: {fileID: 4316332704370636099}
+  m_Father: {fileID: 1416059901}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1021815771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1021815769}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eed3941e6805848489966127d6fff94c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LineCollision
+  _lr: {fileID: 1759402681}
 --- !u!1001 &1115806525
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1256,6 +1268,55 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+--- !u!1 &1416059900
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1416059901}
+  - component: {fileID: 1416059902}
+  m_Layer: 0
+  m_Name: Wires
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1416059901
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1416059900}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1759402680}
+  - {fileID: 1021815770}
+  m_Father: {fileID: 4316332704370636099}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1416059902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1416059900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0f9b9df1dde8e945bc7bba35f029191, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LineRendererSyncer
+  _primary: {fileID: 1759402681}
+  _others:
+  - {fileID: 248472059}
 --- !u!1 &1758816753
 GameObject:
   m_ObjectHideFlags: 0
@@ -1335,7 +1396,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ef2a6ab1953b1a24fb44764e1428ab02, type: 3}
   m_Color: {r: 0.9747639, g: 0, b: 1, a: 1}
@@ -1358,12 +1419,12 @@ GameObject:
   - component: {fileID: 1759402680}
   - component: {fileID: 1759402681}
   m_Layer: 0
-  m_Name: Line
+  m_Name: PrimaryWire
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1759402680
 Transform:
   m_ObjectHideFlags: 0
@@ -1372,12 +1433,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1759402679}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1, y: 0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.977, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1021815770}
+  m_Father: {fileID: 1416059901}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!120 &1759402681
 LineRenderer:
@@ -1708,7 +1769,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ef2a6ab1953b1a24fb44764e1428ab02, type: 3}
   m_Color: {r: 0.9747639, g: 0, b: 1, a: 1}
@@ -1803,6 +1864,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4316332704370636099}
+  - component: {fileID: 4316332704370636101}
+  - component: {fileID: 4316332704370636100}
   m_Layer: 0
   m_Name: TelephonePole
   m_TagString: Untagged
@@ -2037,10 +2100,45 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 502791805}
-  - {fileID: 1021815770}
+  - {fileID: 1416059901}
   - {fileID: 79025844}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &4316332704370636100
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 653246629616328884}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 7.5795236, y: 1, z: 1}
+  m_Center: {x: 0.2984469, y: 0, z: 0}
+--- !u!114 &4316332704370636101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 653246629616328884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5841ab00fe321674a9318cf81c0ca078, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LiveWireAndPuddle
+  _lineColliderSetup: {fileID: 1021815771}
+  _liveWireGO: {fileID: 1021815769}
 --- !u!1 &4543448118570613874
 GameObject:
   m_ObjectHideFlags: 0
@@ -2122,7 +2220,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ef2a6ab1953b1a24fb44764e1428ab02, type: 3}
   m_Color: {r: 0.9747639, g: 0, b: 1, a: 1}
