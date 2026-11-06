@@ -38,15 +38,16 @@ public class MeteorObstacle : Obstacle
     
     //runtime
     private SpriteRenderer _shadowSR;
-    
-    private void Start()
+
+    protected override void Awake()
     {
+        base.Awake();
         InitializeShadow();
         InitializeActiveMeteor();
 
         ((BoxCollider)_collider).size = new Vector3(_diameter, 1, _diameter);
     }
-
+    
     private void InitializeShadow()
     {
         _shadow.gameObject.SetActive(true);

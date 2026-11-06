@@ -6,7 +6,7 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
     protected Collider _collider;
     protected bool _initialized = false;
     
-    private void Awake()
+    protected virtual void Awake()
     {
         _collider = GetComponent<Collider>();
     }

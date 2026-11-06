@@ -62,6 +62,10 @@ public class PlayerMovementController : MonoBehaviour
     {
         _canMove = true;
         _rb = GetComponent<Rigidbody>();
+    }
+
+    private void Start()
+    {
         DetectObstaclesInRange();
     }
 
