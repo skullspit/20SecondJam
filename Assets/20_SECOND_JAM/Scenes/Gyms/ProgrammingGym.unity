@@ -951,6 +951,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2189263857693357314}
     m_Modifications:
+    - target: {fileID: 1784475005833435670, guid: 7127c117896eab6469a1ab5825dece2f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -1
+      objectReference: {fileID: 0}
     - target: {fileID: 6517583268152051762, guid: 7127c117896eab6469a1ab5825dece2f, type: 3}
       propertyPath: m_Name
       value: Fire

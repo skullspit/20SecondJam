@@ -12,9 +12,6 @@ public class LiveWireAndPuddle : Obstacle
 
     [SerializeField, FoldoutGroup("Setup")]
     private GameObject _liveWireGO;
-
-    [SerializeField, FoldoutGroup("Setup")]
-    private BasicDamageStaticObstacle _puddle;
     
     //settings
     [SerializeField, FoldoutGroup("Settings")]
@@ -42,7 +39,6 @@ public class LiveWireAndPuddle : Obstacle
         {
             bool live = _flickerPattern[_currentWaitTimeIndex].Live;
             SetLiveWire(live);
-            _puddle.SetDamagingState(live);
             yield return new WaitForSeconds(_flickerPattern[_currentWaitTimeIndex].Duration);
             _currentWaitTimeIndex = (++_currentWaitTimeIndex % _flickerPattern.Length + _flickerPattern.Length) % _flickerPattern.Length;
         }
