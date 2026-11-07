@@ -8,7 +8,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Collider))]
 public class PlayerMovementController : MonoBehaviour
 {
-    private const int COLLISION_DETECTION_WIDTH = 20;
+    private const int COLLISION_DETECTION_WIDTH = 30;
     private const int ACCELERATION_MULTIPLIER = 10;
     
     [SerializeField] 
