@@ -8,6 +8,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5676442256667427271, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5676442256667427271, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5676442256667427271, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5676442256667427271, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7565923043438415821, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.715295
@@ -49,12 +65,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7788977847464149540, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 959578895, guid: 9573f376bc5e1764b8d23998cab47e16, type: 3}
+    - target: {fileID: 7788977847464149540, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_Color.b
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7788977847464149540, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_Color.g
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7788977847464149540, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_Color.r
