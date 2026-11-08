@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4284405250118108911}
   - component: {fileID: 4289649811296057493}
   - component: {fileID: 5307919453672228060}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: ObstacleSpawner
   m_TagString: Untagged
   m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
@@ -45,6 +45,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3901a49c03e9c046b3c0c9106ea93f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
+  _initializeImmediately: 0
+  _initializationObjects: []
   _obstacleToSpawn:
   - {fileID: 2061162955490431403, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
   _randomizedTiming: 0

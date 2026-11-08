@@ -2,7 +2,7 @@ using System.Collections;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
-public class ObstacleSpawner : MonoBehaviour , IInteractable
+public class ObstacleSpawner : Obstacle
 {
     [SerializeField]
     [FoldoutGroup("Setup")]
@@ -37,6 +37,8 @@ public class ObstacleSpawner : MonoBehaviour , IInteractable
     //runtime 
     private bool _initialized = false;
     private int _currentSpawnIndex = 0;
+    private Coroutine _spawnRoutine;
+
 
     private IEnumerator SpawnRoutine()
     {
@@ -56,22 +58,22 @@ public class ObstacleSpawner : MonoBehaviour , IInteractable
         LiveObstacle newObstacle = Instantiate(obstacle);
         newObstacle.transform.position = transform.position;
         if (_overrideDirection)
-            newObstacle.InitializeMovement(_dirOverride);
-        else
-            newObstacle.InitializeMovement();
+            newObstacle.OverrideMoveDir(_dirOverride);
+        newObstacle.InitializeObject();
 
     }
-
-    public void CollisionWithPlayer() { }
-    public void CollisionWithPlayerDetection()
+    
+    private void StartSpawn()
     {
-        if (_initialized)
+        if (_spawnRoutine != null)
             return;
-        _initialized = true;
-        StartCoroutine(SpawnRoutine());
+        _spawnRoutine = StartCoroutine(SpawnRoutine());
     }
-
-    public void CollisionWithOtherObject(GameObject gameObj)
+    
+    public override void InitializeObject()
     {
+        base.InitializeObject();
+        StartSpawn();
     }
+    
 }
