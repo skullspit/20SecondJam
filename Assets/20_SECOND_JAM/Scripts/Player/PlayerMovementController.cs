@@ -3,12 +3,14 @@ using FMODUnity;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections;
+using System.Collections.Generic;
 
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(Collider))]
 public class PlayerMovementController : MonoBehaviour
 {
-    private const int COLLISION_DETECTION_WIDTH = 20;
+    private const int COLLISION_DETECTION_WIDTH = 30;
     private const int ACCELERATION_MULTIPLIER = 10;
     
     [SerializeField] 
@@ -48,6 +50,7 @@ public class PlayerMovementController : MonoBehaviour
     [SerializeField] 
     [FoldoutGroup("Audio")]
     private EventReference _lossSound;
+    private bool _busyPlayingSound = false;
     
     [SerializeField]
     [FoldoutGroup("Debug")]
@@ -116,7 +119,7 @@ public class PlayerMovementController : MonoBehaviour
         if (currentFlatVelocity.magnitude <= 0.01f)
             return; 
 
-        // MovementSound(); //talk to cam about new movement sound
+        MovementSound();
         DetectObstaclesInRange(); 
     }
     
@@ -143,7 +146,12 @@ public class PlayerMovementController : MonoBehaviour
 
     private void MovementSound()
     {
-        SFXManager.PlaySFX(_movementSound);
+        if (!_busyPlayingSound)
+        {
+            SFXManager.PlaySFX(_movementSound);
+            _busyPlayingSound = true;
+            StartCoroutine(MovementSoundCooldownCoro());
+        }
     }
 
     public void WinSound()
@@ -170,5 +178,11 @@ public class PlayerMovementController : MonoBehaviour
         Vector3 boxSize = new(COLLISION_DETECTION_WIDTH, 0.1f, _collisionDetectionRange);
 
         Gizmos.DrawCube(centerPoint, boxSize);
+    }
+
+    private IEnumerator MovementSoundCooldownCoro()
+    {
+        yield return new WaitForSeconds(0.1f);
+        _busyPlayingSound = false;
     }
 }
