@@ -41,7 +41,7 @@ public class RunningHumanObstacle : LiveObstacle
         }
     }
     
-    protected override void InitializeObject()
+    public override void InitializeObject()
     {
         base.InitializeObject();
         StartRunning();

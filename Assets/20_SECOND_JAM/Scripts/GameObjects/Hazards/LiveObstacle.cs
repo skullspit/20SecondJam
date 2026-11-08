@@ -38,7 +38,8 @@ public class LiveObstacle : Obstacle
         _rb.linearVelocity = dir.MoveDir * _movementSpeed; 
     }
     
-    public void InitializeMovement() => InitializeMovement(_moveDir);
+    protected void InitializeMovement() => InitializeMovement(_moveDir);
+    public void OverrideMoveDir(MoveDirection moveDir) => _moveDir = moveDir;
     
     //collision events
     public override void CollisionWithPlayer()
@@ -47,7 +48,7 @@ public class LiveObstacle : Obstacle
             GameRoomManager.Instance.LoseGame();
     }
 
-    protected override void InitializeObject()
+    public override void InitializeObject()
     {
         base.InitializeObject();
         InitializeMovement();

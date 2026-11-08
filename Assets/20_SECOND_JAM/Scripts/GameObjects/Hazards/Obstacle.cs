@@ -20,7 +20,7 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
         _initialized = _initializeImmediately;
     }
 
-    protected virtual void InitializeObject()
+    public virtual void InitializeObject()
     {
         _initialized = true;
         _initializationObjects?.ForEach(i => i.SetActive(true));
