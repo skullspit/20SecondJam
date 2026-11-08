@@ -51,7 +51,7 @@ public class LiveWireAndPuddle : Obstacle
         _liveWireCoroutine = StartCoroutine(LiveWireRoutine());
     }
     
-    protected override void InitializeObject()
+    public override void InitializeObject()
     {
         base.InitializeObject();
         StartFlicker();
