@@ -35,7 +35,6 @@ public class ObstacleSpawner : Obstacle
     private LiveObstacle.MoveDirection _dirOverride;
     
     //runtime 
-    private bool _initialized = false;
     private int _currentSpawnIndex = 0;
     private Coroutine _spawnRoutine;
 

@@ -119,14 +119,12 @@ public class MeteorObstacle : Obstacle
     private void SetShadowAlpha(float alpha) => _shadowSR.color = new Color(_shadowSR.color.r, _shadowSR.color.g, _shadowSR.color.b, alpha);
     private void ToggleShadowTileCollider(bool enable) => _shadow.SetDamagingState(enable);
 
-    public override void CollisionWithPlayerDetection()
+    public override void InitializeObject()
     {
-        if (_initialized)
-            return;
-        _initialized = true;
+        base.InitializeObject();
         DropMeteor();
     }
-    
+
     private void OnDrawGizmos()
     {
         if (!_drawDetectionRange)
