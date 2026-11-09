@@ -567,6 +567,63 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1001 &633308624
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8864203248198182888, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_Name
+      value: Meteor
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085860034878110567, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
 --- !u!1001 &672709911
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -589,7 +646,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4284405250118108911, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.7
+      value: 9.26
       objectReference: {fileID: 0}
     - target: {fileID: 4284405250118108911, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
       propertyPath: m_LocalRotation.w
@@ -689,6 +746,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+--- !u!114 &1416401992 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4289649811296057493, guid: ff98717aa4313f744af58a97dc639ae7, type: 3}
+  m_PrefabInstance: {fileID: 672709911}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3901a49c03e9c046b3c0c9106ea93f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
 --- !u!1 &1758816753
 GameObject:
   m_ObjectHideFlags: 0
@@ -780,6 +848,17 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1789315671 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+  m_PrefabInstance: {fileID: 633308624}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b13c3488f7dc98d4d94f2305c55acffa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MeteorObstacle
 --- !u!1 &1893710812
 GameObject:
   m_ObjectHideFlags: 8
@@ -1209,6 +1288,71 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!1001 &2428230008468098349
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2953840464698665211, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_Name
+      value: ObstacleTriggerPoint
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.33468
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3308644014255600756, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783010710899740477, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: '_controlledObstacles.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1789315671}
+    - target: {fileID: 4783010710899740477, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
+      propertyPath: '_controlledObstacles.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1416401992}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f523859ff5a678943b705cc154f5e10c, type: 3}
 --- !u!65 &3805520799148687554
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1377,3 +1521,5 @@ SceneRoots:
   - {fileID: 901734405132910333}
   - {fileID: 1115806525}
   - {fileID: 672709911}
+  - {fileID: 633308624}
+  - {fileID: 2428230008468098349}

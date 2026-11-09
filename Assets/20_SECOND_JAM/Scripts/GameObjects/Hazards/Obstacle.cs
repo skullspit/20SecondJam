@@ -8,6 +8,9 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
     protected bool _initializeImmediately;
     [SerializeField, FoldoutGroup("Initialization")]
     protected GameObject[] _initializationObjects;
+
+    [SerializeField, FoldoutGroup("Initialization")]
+    private bool _locked = false;
     
     protected bool _damagingState = true;
     protected Collider _collider;
@@ -22,6 +25,8 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
 
     public virtual void InitializeObject()
     {
+        if (_locked)
+            return;
         _initialized = true;
         _initializationObjects?.ForEach(i => i.SetActive(true));
     }
@@ -34,7 +39,7 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
 
     public virtual void CollisionWithPlayerDetection()
     {
-        if (_initialized)
+        if (_initialized || _locked)
             return;
         InitializeObject();
     }
@@ -42,4 +47,8 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
     public virtual void CollisionWithOtherObject(GameObject gameObj)
     {
     }
+
+    public void Lock() => _locked = true;
+
+    public void Unlock() => _locked = false;
 }
