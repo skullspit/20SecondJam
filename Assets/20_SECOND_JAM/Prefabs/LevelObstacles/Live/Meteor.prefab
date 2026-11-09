@@ -83,6 +83,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BasicDamageStaticObstacle
   _initializeImmediately: 0
   _initializationObjects: []
+  _locked: 0
 --- !u!1 &575511273577568616
 GameObject:
   m_ObjectHideFlags: 0
@@ -154,6 +155,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BasicDamageStaticObstacle
   _initializeImmediately: 0
   _initializationObjects: []
+  _locked: 0
 --- !u!1 &2729894311430362390
 GameObject:
   m_ObjectHideFlags: 0
@@ -396,13 +398,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4695369706846732761}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.62524265, y: 0, z: 0, w: 0.78043044}
-  m_LocalPosition: {x: 0, y: 0.42, z: 0.12}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.12}
   m_LocalScale: {x: 0.46, y: 0.46, z: 0.46}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 373004737837745803}
-  m_LocalEulerAnglesHint: {x: 77.4, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &5886055473844899745
 SpriteRenderer:
   serializedVersion: 2
@@ -448,8 +450,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 647241089
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1879715062, guid: 1a3dde26bc438d945b7941cca06a6bb9, type: 3}
@@ -461,7 +463,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!1 &8044335422945128336
 GameObject:
   m_ObjectHideFlags: 0
@@ -516,7 +518,7 @@ CapsuleCollider:
   m_Enabled: 1
   serializedVersion: 2
   m_Radius: 0.72
-  m_Height: 2.32
+  m_Height: 2.1
   m_Direction: 0
   m_Center: {x: 0, y: 0, z: -0.2}
 --- !u!114 &111310266138625468
@@ -533,6 +535,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StaticObstacle
   _initializeImmediately: 0
   _initializationObjects: []
+  _locked: 0
 --- !u!1 &9051431962798062865
 GameObject:
   m_ObjectHideFlags: 0
@@ -590,13 +593,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9064931297041361185}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.17038143, y: 0, z: 0, w: 0.9853782}
-  m_LocalPosition: {x: 0, y: 1.74, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 138938579579559125}
-  m_LocalEulerAnglesHint: {x: 19.62, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &9094506006319444545
 SpriteRenderer:
   serializedVersion: 2
@@ -642,8 +645,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 647241089
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 8988d11bf9db42c4893744fd1e6cbd20, type: 3}
@@ -655,7 +658,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!1001 &231711837572532740
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1035,6 +1038,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MeteorObstacle
   _initializeImmediately: 0
   _initializationObjects: []
+  _locked: 0
   _radius: 1
   _shadowFadeTime: 2.5
   _meteorDropTime: 1

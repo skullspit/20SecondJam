@@ -232,8 +232,9 @@ MonoBehaviour:
   _initializeImmediately: 0
   _initializationObjects:
   - {fileID: 2911769241390011351}
+  _locked: 0
   _moveImmediately: 0
-  _movementSpeed: 12
+  _movementSpeed: 10
   _moveDir:
     IsSimpleDir: 1
     _simpleDir: 0

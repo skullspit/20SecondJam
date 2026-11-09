@@ -21,20 +21,24 @@ PrefabInstance:
       value: 0.15
       objectReference: {fileID: 0}
     - target: {fileID: 5676442256667427271, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 5676442256667427271, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7565923043438415821, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.715295
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7565923043438415821, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -23.524231
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7565923043438415821, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.0000009536743
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7565923043438415821, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_LocalRotation.w
@@ -80,6 +84,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7788977847464149540, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_SortingLayer
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7788977847464149540, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 647241089
+      objectReference: {fileID: 0}
+    - target: {fileID: 7788977847464149540, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7920427255249130306, guid: e740ec057ba674d48bccc4d2e8c67e32, type: 3}
       propertyPath: m_Name
       value: Fire
@@ -118,6 +134,6 @@ CapsuleCollider:
   m_Enabled: 1
   serializedVersion: 2
   m_Radius: 0.4
-  m_Height: 3
+  m_Height: 1.03
   m_Direction: 1
-  m_Center: {x: 0, y: 1, z: 0}
+  m_Center: {x: 0, y: 0.52, z: 0}
