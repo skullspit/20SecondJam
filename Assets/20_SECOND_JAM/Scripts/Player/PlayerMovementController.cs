@@ -10,7 +10,7 @@ using System.Collections.Generic;
 [RequireComponent(typeof(Collider))]
 public class PlayerMovementController : MonoBehaviour
 {
-    private const int COLLISION_DETECTION_WIDTH = 30;
+    private const int COLLISION_DETECTION_WIDTH = 50;
     private const int ACCELERATION_MULTIPLIER = 10;
     
     [SerializeField] 
