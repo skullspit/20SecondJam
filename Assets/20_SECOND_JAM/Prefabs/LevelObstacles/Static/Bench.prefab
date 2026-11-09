@@ -104,6 +104,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2846976946074964439, guid: a66d03961a1a7c245a01e1b4dedf6fb1, type: 3}
+      propertyPath: m_SortingLayer
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846976946074964439, guid: a66d03961a1a7c245a01e1b4dedf6fb1, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 647241089
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846976946074964439, guid: a66d03961a1a7c245a01e1b4dedf6fb1, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2863856956669144085, guid: a66d03961a1a7c245a01e1b4dedf6fb1, type: 3}
       propertyPath: m_Size.x
       value: 2
