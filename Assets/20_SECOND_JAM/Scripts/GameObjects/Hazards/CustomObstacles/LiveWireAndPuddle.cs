@@ -12,6 +12,15 @@ public class LiveWireAndPuddle : Obstacle
 
     [SerializeField, FoldoutGroup("Setup")]
     private GameObject _liveWireGO;
+
+    [SerializeField, FoldoutGroup("Setup")]
+    private Material _livePuddleMat;
+
+    [SerializeField, FoldoutGroup("Setup")]
+    private Obstacle _puddle;
+    
+    [SerializeField, FoldoutGroup("Setup")]
+    private SpriteRenderer _puddleSR;
     
     //settings
     [SerializeField, FoldoutGroup("Settings")]
@@ -22,6 +31,7 @@ public class LiveWireAndPuddle : Obstacle
     private readonly List<BasicDamageStaticObstacle> _obstacleColliders = new();
     private int _currentWaitTimeIndex = 0;
     private Coroutine _liveWireCoroutine;
+    private Material _baseMat;
 
     protected override void Awake()
     {
@@ -29,9 +39,17 @@ public class LiveWireAndPuddle : Obstacle
         List<GameObject> colliders = _lineColliderSetup.InitializeColliders();
         colliders.ForEach(i => _obstacleColliders.Add(i.AddComponent<BasicDamageStaticObstacle>()));
         SetLiveWire(false);
+        _baseMat = _puddleSR.material;
+        _puddle.SetDamagingState(false);
     }
     
     private void SetLiveWire(bool enable) => _liveWireGO.SetActive(enable);
+
+    private void SetLivePuddle(bool enable)
+    {
+        _puddleSR.material = enable ? _livePuddleMat : _baseMat;
+        _puddle.SetDamagingState(enable);
+    }
     
     private IEnumerator LiveWireRoutine()
     {
@@ -39,6 +57,7 @@ public class LiveWireAndPuddle : Obstacle
         {
             bool live = _flickerPattern[_currentWaitTimeIndex].Live;
             SetLiveWire(live);
+            SetLivePuddle(live);
             yield return new WaitForSeconds(_flickerPattern[_currentWaitTimeIndex].Duration);
             _currentWaitTimeIndex = (++_currentWaitTimeIndex % _flickerPattern.Length + _flickerPattern.Length) % _flickerPattern.Length;
         }
