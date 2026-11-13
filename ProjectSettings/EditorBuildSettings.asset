@@ -12,9 +12,18 @@ EditorBuildSettings:
     path: Assets/20_SECOND_JAM/Scenes/LevelPrototypes/Level_2.unity
     guid: d52114bc51215dc4798ccc36adf5db01
   - enabled: 1
+    path: Assets/20_SECOND_JAM/Scenes/LevelPrototypes/Level_1C.unity
+    guid: 2b2d0918e97e9da4f838c7252dcdaf10
+  - enabled: 1
+    path: Assets/20_SECOND_JAM/Scenes/LevelPrototypes/Level_2B.unity
+    guid: b39e70ea34499614b8764abfebb7b052
+  - enabled: 1
+    path: Assets/20_SECOND_JAM/Scenes/LevelPrototypes/Level_3.unity
+    guid: f4050689f1c2412459d399c6a89ff90e
+  - enabled: 0
     path: Assets/20_SECOND_JAM/Scenes/LevelPrototypes/Level_2_Prototype.unity
     guid: a66498b4974212544bd4d3df2b906a26
-  - enabled: 1
+  - enabled: 0
     path: Assets/20_SECOND_JAM/Scenes/LevelPrototypes/Level_3_Prototype.unity
     guid: 007741e0ba110814fa36ad26914b8d5b
   - enabled: 1
