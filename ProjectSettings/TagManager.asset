@@ -39,6 +39,15 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Ground
+    uniqueID: 4229348599
+    locked: 0
+  - name: Grid
+    uniqueID: 841324793
+    locked: 0
+  - name: Worldspace
+    uniqueID: 647241089
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
