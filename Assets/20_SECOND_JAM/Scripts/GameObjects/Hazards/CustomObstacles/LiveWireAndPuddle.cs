@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
@@ -26,6 +27,11 @@ public class LiveWireAndPuddle : Obstacle
     [SerializeField, FoldoutGroup("Settings")]
     [TableList]
     private FlickerPattern[] _flickerPattern;
+
+    //audio
+    [SerializeField]
+    [FoldoutGroup("Audio")]
+    private EventReference _livewireSound;
     
     //runtime 
     private readonly List<BasicDamageStaticObstacle> _obstacleColliders = new();
@@ -57,6 +63,7 @@ public class LiveWireAndPuddle : Obstacle
         {
             bool live = _flickerPattern[_currentWaitTimeIndex].Live;
             SetLiveWire(live);
+            SFXManager.PlaySFX(_livewireSound);
             SetLivePuddle(live);
             yield return new WaitForSeconds(_flickerPattern[_currentWaitTimeIndex].Duration);
             _currentWaitTimeIndex = (++_currentWaitTimeIndex % _flickerPattern.Length + _flickerPattern.Length) % _flickerPattern.Length;

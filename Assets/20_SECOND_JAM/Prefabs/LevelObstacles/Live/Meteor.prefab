@@ -1048,6 +1048,13 @@ MonoBehaviour:
   _idleFrame: {fileID: 8044335422945128336}
   _miniMeteorParts: {fileID: 2729894311430362390}
   _drawDetectionRange: 1
+  _meteorSound:
+    Guid:
+      Data1: -2062823363
+      Data2: 1096832267
+      Data3: -282566015
+      Data4: -1877662810
+    Path: event:/SFX/ExplosionSound
 --- !u!4 &9085860034878110567 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 626094863117467723, guid: e9e65b494d60d8947979b3fc4fde5559, type: 3}

@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
 using DG.Tweening;
 using Sirenix.OdinInspector;
 using Sirenix.Utilities;
@@ -35,6 +36,11 @@ public class MeteorObstacle : Obstacle
     private bool _drawDetectionRange = true;
 
     private int _diameter =>  _radius * 2;
+
+    //audio
+    [SerializeField]
+    [FoldoutGroup("Audio")]
+    private EventReference _meteorSound;
     
     //runtime
     private SpriteRenderer _shadowSR;
@@ -80,6 +86,7 @@ public class MeteorObstacle : Obstacle
     {
         yield return DropMeteorShadowRoutine();
         yield return DropMeteorOnGroundRoutine();
+        SFXManager.PlaySFX(_meteorSound);
         yield return CreateImpactRoutine();
         yield return SpawnMiniMeteorsRoutine();
     }

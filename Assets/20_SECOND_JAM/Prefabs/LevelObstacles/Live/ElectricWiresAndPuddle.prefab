@@ -842,3 +842,10 @@ MonoBehaviour:
     Duration: 0.1
   - Live: 0
     Duration: 2
+  _livewireSound:
+    Guid:
+      Data1: -280008498
+      Data2: 1324017806
+      Data3: -301551985
+      Data4: -595942529
+    Path: event:/SFX/ElectricitySound
