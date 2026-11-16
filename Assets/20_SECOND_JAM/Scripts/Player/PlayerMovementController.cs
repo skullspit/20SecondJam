@@ -156,11 +156,14 @@ public class PlayerMovementController : MonoBehaviour
 
     public void WinSound()
     {
+        if (!_canMove) return;
+        FindAnyObjectByType<MusicManager>().ToggleApplause(true);
         SFXManager.PlaySFX(_winSound);
     }
 
     public void LossSound()
     {
+        if (!_canMove) return;
         SFXManager.PlaySFX(_lossSound);
     }
 
