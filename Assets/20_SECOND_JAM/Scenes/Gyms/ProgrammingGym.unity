@@ -511,8 +511,8 @@ MonoBehaviour:
   _hazardIcon: {fileID: 1241299205, guid: aea481f55eddc484284ad73b31cf6b12, type: 3}
   _hazardColor:
     serializedVersion: 2
-    key0: {r: 1, g: 0, b: 0.62102604, a: 1}
-    key1: {r: 1, g: 0, b: 0.27686834, a: 1}
+    key0: {r: 1, g: 0, b: 0.19713593, a: 1}
+    key1: {r: 1, g: 0, b: 0.62102604, a: 1}
     key2: {r: 0, g: 1, b: 0.9889562, a: 0}
     key3: {r: 0, g: 0, b: 0, a: 0}
     key4: {r: 0, g: 0, b: 0, a: 0}
