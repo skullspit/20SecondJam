@@ -14,8 +14,9 @@ public class HUDManager : UIManager<HUDManager>
     [SerializeField] private Image _playerHandle;
     [SerializeField] private Image _hazardFill;
     [SerializeField] private Image _playerFill;
+    [SerializeField] private Image _goalImage;
     
-    public void Initialize(Sprite hazardSprite, Gradient hazardColor, Sprite playerSprite, Gradient playerColor)
+    public void Initialize(Sprite hazardSprite, Gradient hazardColor, Sprite playerSprite, Gradient playerColor, Sprite goalSprite)
     {
         if (_hazardFill != null && hazardColor != null)
         {
@@ -35,6 +36,9 @@ public class HUDManager : UIManager<HUDManager>
             _hazardHandle.sprite = hazardSprite;
         if (_playerHandle != null && playerSprite != null)
             _playerHandle.sprite = playerSprite;
+
+        if (goalSprite != null)
+            _goalImage.sprite = goalSprite;
         
         SetSlider(0, 0);
     }

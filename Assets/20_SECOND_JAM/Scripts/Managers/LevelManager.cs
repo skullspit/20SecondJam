@@ -17,6 +17,8 @@ public class LevelManager : MonoBehaviour
     [BoxGroup("Setup")]
     [SerializeField] private PlayerStateManager _levelPlayer;
     [BoxGroup("Setup")]
+    [SerializeField] private Sprite _winConditionSprite;
+    [BoxGroup("Setup")]
     [SerializeField] private Sprite _playerIcon;
     [BoxGroup("Setup")]
     [SerializeField] private Gradient _playerColor;
@@ -35,7 +37,7 @@ public class LevelManager : MonoBehaviour
     {
         GameRoomManager.Instance.RegisterCurrentLevelManager(this);
         _player = GameRoomManager.Instance.InitializeGameRoom(_startPosition, _levelPlayer);
-        HUDManager.Instance.Initialize(_hazardIcon, _hazardColor, _playerIcon, _playerColor);
+        HUDManager.Instance.Initialize(_hazardIcon, _hazardColor, _playerIcon, _playerColor, _winConditionSprite);
         if (_hazard == null)
             return;
         _hazard.InitializeHazardSpeed(_winZone.position, _levelDuration);
