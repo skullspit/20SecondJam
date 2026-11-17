@@ -1,3 +1,4 @@
+using System;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
@@ -46,7 +47,18 @@ public class DirectionSpriteSettings : MonoBehaviour
     //runtimee 
     private Sprite _currentIdle;
     private float _idleTime;
-    
+
+    private void Awake()
+    {
+        if (_spriteSheet)
+        {
+            _nSprites = CollectSpritesFromSheet(_nSpriteIndexes);
+            _eSprites = CollectSpritesFromSheet(_eSpriteIndexes);
+            _sSprites = CollectSpritesFromSheet(_sSpriteIndexes);
+            _wSprites = CollectSpritesFromSheet(_wSpriteIndexes);
+        }
+    }
+
     public void SetDir(Vector2 dir)
     {
         if (dir.sqrMagnitude <= MOVEMENT_TOLERANCE)
@@ -90,16 +102,6 @@ public class DirectionSpriteSettings : MonoBehaviour
 
     private Sprite[] GetSpriteDir(Vector2 dir)
     {
-        if (_configureWithSpriteSheet)
-            return (dir.x, dir.y) switch
-            {
-                (_, > 0) => CollectSpritesFromSheet(_nSpriteIndexes), // north (up)
-                (> 0, _) =>  CollectSpritesFromSheet(_eSpriteIndexes),  // east (right)
-                (_, < 0) =>  CollectSpritesFromSheet(_sSpriteIndexes), // south (down)
-                (< 0, _) =>  CollectSpritesFromSheet(_wSpriteIndexes),  // west (left)
-                _ => null // idle (0, 0)
-            };
-        
         return (dir.x, dir.y) switch
         {
             (_, > 0) => _nSprites, // north (up)
