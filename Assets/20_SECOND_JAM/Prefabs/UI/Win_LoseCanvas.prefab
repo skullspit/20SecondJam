@@ -213,9 +213,10 @@ MonoBehaviour:
   _showHideSpeedOverrideVal: 0.5
   _visibleOnAwake: 0
   _blockOverworldInteractions: 1
-  _plorpo: {fileID: 9015338941907059994}
-  _glorgo: {fileID: 2834401823497293640}
-  _blorbo: {fileID: 2677317920455161818}
+  _alienFeedbacks:
+  - {fileID: 9015338941907059994}
+  - {fileID: 2677317920455161818}
+  - {fileID: 2834401823497293640}
   _loseBanner: {fileID: 1026863844807391679}
   _winBanner: {fileID: 7585260911269516344}
 --- !u!1 &1333296343417816666
