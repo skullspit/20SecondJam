@@ -6173,13 +6173,14 @@ MonoBehaviour:
   _winZone: {fileID: 1155831503}
   _hazard: {fileID: 1850508050}
   _levelDuration: 20
-  _levelPlayer: {fileID: 0}
-  _winConditionSprite: {fileID: 0}
-  _playerIcon: {fileID: 0}
+  _alienName: 0
+  _levelPlayer: {fileID: 1019355294399653467, guid: 0ebf86e7c4e1f3f4eb7e84a475597a8b, type: 3}
+  _winConditionSprite: {fileID: 21300000, guid: cae4dd718ed846b469d71694f69500a0, type: 3}
+  _playerIcon: {fileID: 21300000, guid: 455be28777ca4a241aaffb00af531f27, type: 3}
   _playerColor:
     serializedVersion: 2
-    key0: {r: 1, g: 1, b: 1, a: 1}
-    key1: {r: 1, g: 1, b: 1, a: 1}
+    key0: {r: 0.07667804, g: 1, b: 0, a: 1}
+    key1: {r: 0.62125015, g: 1, b: 0, a: 1}
     key2: {r: 0, g: 0, b: 0, a: 0}
     key3: {r: 0, g: 0, b: 0, a: 0}
     key4: {r: 0, g: 0, b: 0, a: 0}
@@ -6203,14 +6204,14 @@ MonoBehaviour:
     atime6: 0
     atime7: 0
     m_Mode: 0
-    m_ColorSpace: -1
+    m_ColorSpace: 0
     m_NumColorKeys: 2
     m_NumAlphaKeys: 2
-  _hazardIcon: {fileID: 0}
+  _hazardIcon: {fileID: -818827713, guid: 705cd9418753722488d95e5071ac56b9, type: 3}
   _hazardColor:
     serializedVersion: 2
-    key0: {r: 1, g: 1, b: 1, a: 1}
-    key1: {r: 1, g: 1, b: 1, a: 1}
+    key0: {r: 0, g: 1, b: 0.8227625, a: 1}
+    key1: {r: 0, g: 0.6830188, b: 0.62561744, a: 1}
     key2: {r: 0, g: 0, b: 0, a: 0}
     key3: {r: 0, g: 0, b: 0, a: 0}
     key4: {r: 0, g: 0, b: 0, a: 0}
@@ -6234,7 +6235,7 @@ MonoBehaviour:
     atime6: 0
     atime7: 0
     m_Mode: 0
-    m_ColorSpace: -1
+    m_ColorSpace: 0
     m_NumColorKeys: 2
     m_NumAlphaKeys: 2
 --- !u!1001 &565924222

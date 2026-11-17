@@ -798,7 +798,7 @@ Transform:
   m_GameObject: {fileID: 4446869597091481897}
   serializedVersion: 2
   m_LocalRotation: {x: 0.39136744, y: -0.000000026557036, z: 0.000000011294934, w: 0.92023456}
-  m_LocalPosition: {x: 0, y: 11.799703, z: -10.400288}
+  m_LocalPosition: {x: 0, y: 11.8, z: -10.4}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1253,6 +1253,14 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 2893390598335351484, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_1C
+      objectReference: {fileID: 0}
+    - target: {fileID: 2893390598335351484, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: 2b2d0918e97e9da4f838c7252dcdaf10, type: 3}
     - target: {fileID: 3778503129819242764, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1433,6 +1441,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8024126731557305345, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_2B
+      objectReference: {fileID: 0}
+    - target: {fileID: 8024126731557305345, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: b39e70ea34499614b8764abfebb7b052, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1535,10 +1551,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4308070883850073149, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_1C
+      objectReference: {fileID: 0}
+    - target: {fileID: 4308070883850073149, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: 2b2d0918e97e9da4f838c7252dcdaf10, type: 3}
     - target: {fileID: 5742234297340195702, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
       propertyPath: m_Name
       value: PauseCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 8986185870522286720, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_2B
+      objectReference: {fileID: 0}
+    - target: {fileID: 8986185870522286720, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: b39e70ea34499614b8764abfebb7b052, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1559,19 +1591,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 907347666946325460, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 907347666946325460, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 0.561
       objectReference: {fileID: 0}
     - target: {fileID: 907347666946325460, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 0.561
       objectReference: {fileID: 0}
     - target: {fileID: 907347666946325460, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 55.670013
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1631210329172295308, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_Name
@@ -1687,19 +1719,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8187169361912996476, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8187169361912996476, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 0.866
       objectReference: {fileID: 0}
     - target: {fileID: 8187169361912996476, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 0.866
       objectReference: {fileID: 0}
     - target: {fileID: 8187169361912996476, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 45.200012
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
