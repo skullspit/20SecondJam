@@ -476,10 +476,10 @@ MonoBehaviour:
   _winZone: {fileID: 716899122565857257}
   _hazard: {fileID: 2077792370}
   _levelDuration: 20
-  _alienName: 1
-  _levelPlayer: {fileID: 1019355294399653467, guid: 0ebf86e7c4e1f3f4eb7e84a475597a8b, type: 3}
-  _winConditionSprite: {fileID: 21300000, guid: cae4dd718ed846b469d71694f69500a0, type: 3}
-  _playerIcon: {fileID: 21300000, guid: 455be28777ca4a241aaffb00af531f27, type: 3}
+  _alienName: 2
+  _levelPlayer: {fileID: 383677980274296354, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+  _winConditionSprite: {fileID: 21300000, guid: 5c5d8f98827264b4b9fbd0f9eeff225a, type: 3}
+  _playerIcon: {fileID: 21300000, guid: 57088acf678625f4a83782c4e11c7914, type: 3}
   _playerColor:
     serializedVersion: 2
     key0: {r: 0, g: 1, b: 0.44154477, a: 1}
