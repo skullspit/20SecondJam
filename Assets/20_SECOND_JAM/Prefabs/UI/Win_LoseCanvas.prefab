@@ -1,80 +1,5 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &485583698246980162
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 5305416467748044019}
-  - component: {fileID: 7380789842677641868}
-  - component: {fileID: 8246650074981400725}
-  m_Layer: 5
-  m_Name: LoseBanner
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &5305416467748044019
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 485583698246980162}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 646772654692318139}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0.5}
-  m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -945, y: 0.000030517578}
-  m_SizeDelta: {x: 2137, y: 777}
-  m_Pivot: {x: 0.8, y: 0.5}
---- !u!222 &7380789842677641868
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 485583698246980162}
-  m_CullTransparentMesh: 1
---- !u!114 &8246650074981400725
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 485583698246980162}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 1, b: 0.051671505, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 760efcab851dcb547bc440a11f9be0fb, type: 3}
-  m_Type: 1
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 3
 --- !u!1 &854886128054729550
 GameObject:
   m_ObjectHideFlags: 0
@@ -110,7 +35,7 @@ RectTransform:
   m_Children:
   - {fileID: 4826882406539588271}
   - {fileID: 1650800660461157135}
-  - {fileID: 646772654692318139}
+  - {fileID: 7167581441433449101}
   - {fileID: 1692795834001148777}
   - {fileID: 5563984755658916155}
   - {fileID: 5712061457265326505}
@@ -218,8 +143,8 @@ MonoBehaviour:
   - {fileID: 2677317920455161818}
   - {fileID: 2834401823497293640}
   _loseBanner: {fileID: 1026863844807391679}
-  _winBanner: {fileID: 7585260911269516344}
---- !u!1 &1333296343417816666
+  _winBanner: {fileID: 5278892944496694543}
+--- !u!1 &2464316986275544313
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -227,8 +152,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 646772654692318139}
-  - component: {fileID: 7585260911269516344}
+  - component: {fileID: 7167581441433449101}
+  - component: {fileID: 5278892944496694543}
   m_Layer: 5
   m_Name: WinBannerParent
   m_TagString: Untagged
@@ -236,19 +161,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &646772654692318139
+--- !u!224 &7167581441433449101
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1333296343417816666}
+  m_GameObject: {fileID: 2464316986275544313}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 5305416467748044019}
+  - {fileID: 1236455557440899072}
   m_Father: {fileID: 7365594717384921882}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -256,20 +181,20 @@ RectTransform:
   m_AnchoredPosition: {x: 1151.9999, y: 146}
   m_SizeDelta: {x: 1920, y: 777}
   m_Pivot: {x: 0.8, y: 0.5}
---- !u!114 &7585260911269516344
+--- !u!114 &5278892944496694543
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1333296343417816666}
+  m_GameObject: {fileID: 2464316986275544313}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6da43522623d4704e979466dc7650b65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: MoreMountains.Tools::MoreMountains.Feedbacks.MMF_Player
   Feedbacks: []
-  InitializationMode: 2
+  InitializationMode: 1
   AutoInitialization: 1
   SafeMode: 3
   Direction: 0
@@ -383,7 +308,7 @@ MonoBehaviour:
         MMChannelDefinition: {fileID: 0}
         Chance: 100
         Timing:
-          TimescaleMode: 0
+          TimescaleMode: 1
           ExcludeFromHoldingPauses: 0
           ContributeToTotalDuration: 1
           InitialDelay: 0
@@ -443,21 +368,21 @@ MonoBehaviour:
         RemapRangeFalloff: {x: 0, y: 1}
         AutomaticShakerSetupButton:
           ButtonText: 
-        Owner: {fileID: 7585260911269516344}
+        Owner: {fileID: 5278892944496694543}
         DebugActive: 0
-        AnimateScaleTarget: {fileID: 646772654692318139}
-        DeclaredDuration: 0
+        AnimateScaleTarget: {fileID: 1236455557440899072}
+        DeclaredDuration: 1
         DampingX: 0.329
         FrequencyX: 4
         DampingY: 0.251
         FrequencyY: 4
-        DampingZ: 1
-        FrequencyZ: 10
+        DampingZ: 0.329
+        FrequencyZ: 4
         Mode: 2
         MoveToScaleMin: {x: 1, y: 1, z: 1}
         MoveToScaleMax: {x: 2, y: 2, z: 2}
-        BumpScaleMin: {x: 20, y: 20, z: 20}
-        BumpScaleMax: {x: 30, y: 30, z: 30}
+        BumpScaleMin: {x: 20, y: 20, z: 1}
+        BumpScaleMax: {x: 30, y: 30, z: 1.5}
 --- !u!1 &3006071492041422196
 GameObject:
   m_ObjectHideFlags: 0
@@ -508,7 +433,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: MoreMountains.Tools::MoreMountains.Feedbacks.MMF_Player
   Feedbacks: []
-  InitializationMode: 2
+  InitializationMode: 1
   AutoInitialization: 1
   SafeMode: 3
   Direction: 0
@@ -622,7 +547,7 @@ MonoBehaviour:
         MMChannelDefinition: {fileID: 0}
         Chance: 100
         Timing:
-          TimescaleMode: 0
+          TimescaleMode: 1
           ExcludeFromHoldingPauses: 0
           ContributeToTotalDuration: 1
           InitialDelay: 0
@@ -684,19 +609,94 @@ MonoBehaviour:
           ButtonText: 
         Owner: {fileID: 1026863844807391679}
         DebugActive: 0
-        AnimateScaleTarget: {fileID: 1650800660461157135}
-        DeclaredDuration: 0
+        AnimateScaleTarget: {fileID: 5249635616472075465}
+        DeclaredDuration: 1
         DampingX: 0.329
         FrequencyX: 4
         DampingY: 0.251
         FrequencyY: 4
-        DampingZ: 1
-        FrequencyZ: 10
+        DampingZ: 0.329
+        FrequencyZ: 4
         Mode: 2
         MoveToScaleMin: {x: 1, y: 1, z: 1}
         MoveToScaleMax: {x: 2, y: 2, z: 2}
-        BumpScaleMin: {x: 20, y: 20, z: 20}
-        BumpScaleMax: {x: 30, y: 30, z: 30}
+        BumpScaleMin: {x: 20, y: 20, z: 1}
+        BumpScaleMax: {x: 30, y: 30, z: 1.5}
+--- !u!1 &3258806553064084155
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1236455557440899072}
+  - component: {fileID: 2904999548472222281}
+  - component: {fileID: 8649880619406690577}
+  m_Layer: 5
+  m_Name: WinBanner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1236455557440899072
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3258806553064084155}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7167581441433449101}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -945, y: 0.000030517578}
+  m_SizeDelta: {x: 2137, y: 777}
+  m_Pivot: {x: 0.8, y: 0.5}
+--- !u!222 &2904999548472222281
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3258806553064084155}
+  m_CullTransparentMesh: 1
+--- !u!114 &8649880619406690577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3258806553064084155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.043376923, g: 1, b: 0, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 760efcab851dcb547bc440a11f9be0fb, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 3
 --- !u!1 &8043068593915338528
 GameObject:
   m_ObjectHideFlags: 0
@@ -1393,6 +1393,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7365594717384921882}
     m_Modifications:
+    - target: {fileID: 566947225660045661, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_1C
+      objectReference: {fileID: 0}
+    - target: {fileID: 566947225660045661, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: 2b2d0918e97e9da4f838c7252dcdaf10, type: 3}
     - target: {fileID: 1334591860814147216, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1677,6 +1685,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4657351672053862368, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_2B
+      objectReference: {fileID: 0}
+    - target: {fileID: 4657351672053862368, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: b39e70ea34499614b8764abfebb7b052, type: 3}
     - target: {fileID: 4751988416354816600, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
       propertyPath: _levelToLoad.m_SceneName
       value: Level_2B

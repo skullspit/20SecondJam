@@ -1,3 +1,4 @@
+using DG.Tweening;
 using MoreMountains.Feedbacks;
 using Sirenix.Utilities;
 using UnityEngine;
@@ -24,23 +25,23 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
     
     public void SetWinScreen()
     {
-        Pause.PauseTime();
         _winBanner?.gameObject.SetActive(true);
         _winBanner?.PlayFeedbacks();
         _loseBanner?.gameObject.SetActive(false);
         _activeDeadAlien.Hide(true);
         ShowAlienDeath();
         Show();
+        DOVirtual.DelayedCall(0.05f, Pause.PauseTime, ignoreTimeScale: true);
     }
 
     public void SetLoseScreen()
     {
-        Pause.PauseTime();
         _loseBanner?.gameObject.SetActive(true);
-        _loseBanner?.PlayFeedbacks();
+        DOVirtual.DelayedCall(0.05f, _loseBanner.PlayFeedbacks, ignoreTimeScale: true);
         _winBanner?.gameObject.SetActive(false);
         ShowAlienDeath(_activeDeadAlien);
         Show();
+        DOVirtual.DelayedCall(0.05f, Pause.PauseTime, ignoreTimeScale: true);
     }
 
     private void ShowAlienDeath(DeadAlienFeedback active = null) => _alienFeedbacks.ForEach(i =>
