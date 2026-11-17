@@ -1,30 +1,23 @@
 using MoreMountains.Feedbacks;
+using Sirenix.Utilities;
 using UnityEngine;
 
 public class WinLoseUIManager : UIManager<WinLoseUIManager>
 {
-    [SerializeField] private DeadAlienFeedback _plorpo;
-    [SerializeField] private DeadAlienFeedback _glorgo;
-    [SerializeField] private DeadAlienFeedback _blorbo;
+    [SerializeField] private DeadAlienFeedback[] _alienFeedbacks;
     [SerializeField] private MMF_Player _loseBanner;
     [SerializeField] private MMF_Player _winBanner;
 
     //runtime
     private DeadAlienFeedback _activeDeadAlien;
 
-    protected override void Awake()
-    {
-        base.Awake();
-        InitializeWinLose(AlienName.PLORPO);
-    }
-
     public void InitializeWinLose(AlienName player)
     {
         _activeDeadAlien = player switch
         {
-            AlienName.PLORPO => _plorpo,
-            AlienName.BLORBO => _blorbo,
-            AlienName.GLORGO => _glorgo,
+            AlienName.PLORPO => _alienFeedbacks[0],
+            AlienName.BLORBO => _alienFeedbacks[1],
+            AlienName.GLORGO => _alienFeedbacks[2],
             _ => _activeDeadAlien
         };
     }
@@ -36,6 +29,7 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         _winBanner?.PlayFeedbacks();
         _loseBanner?.gameObject.SetActive(false);
         _activeDeadAlien.Hide(true);
+        ShowAlienDeath();
         Show();
     }
 
@@ -45,9 +39,17 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         _loseBanner?.gameObject.SetActive(true);
         _loseBanner?.PlayFeedbacks();
         _winBanner?.gameObject.SetActive(false);
-        _activeDeadAlien.Show();
+        ShowAlienDeath(_activeDeadAlien);
         Show();
     }
+
+    private void ShowAlienDeath(DeadAlienFeedback active = null) => _alienFeedbacks.ForEach(i =>
+    {
+        if (i != null && i == active)
+            i.Show();
+        else
+            i.Hide(true);
+    });
 
     public enum AlienName
     {
