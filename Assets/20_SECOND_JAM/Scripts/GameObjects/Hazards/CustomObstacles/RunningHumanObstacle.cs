@@ -2,17 +2,31 @@ using System.Collections;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
-public class RunningHumanObstacle : LiveObstacle
+[RequireComponent(typeof(DirectionSpriteSettings))]
+public class RunningHumanObstacle : LiveObstacle , IDirectionSpriteSwappable
 {
+    [SerializeField] 
+    [FoldoutGroup("Setup")]
+    private DirectionSpriteSettings _dirSpriteSettings;
 
     [SerializeField]
     [FoldoutGroup("Movement")]
     private int _loopTileCount = 5;
 
+    public DirectionSpriteSettings DirSpriteSettings => _dirSpriteSettings;
+    public Vector3 LastPos => _lastPos;
+    
     //runtime
+    private Vector3 _lastPos;
     private MoveDirection _reverseDir;
     private Vector3 _initialPos;
     private Coroutine _runningCoroutine;
+    
+    protected override void Awake()
+    {
+        base.Awake();
+        _dirSpriteSettings = GetComponent<DirectionSpriteSettings>();
+    }
     
     protected override void Start()
     {
@@ -24,10 +38,10 @@ public class RunningHumanObstacle : LiveObstacle
     {
         if (_runningCoroutine != null)
             return;
-        _runningCoroutine = StartCoroutine(LiveWireRoutine());
+        _runningCoroutine = StartCoroutine(RunRoutine());
     }
     
-    private IEnumerator LiveWireRoutine()
+    private IEnumerator RunRoutine()
     {
         while (true)
         {
@@ -37,6 +51,7 @@ public class RunningHumanObstacle : LiveObstacle
                 InitializeMovement(_reverseDir);
             else if (distance <= 0.1f)
                 InitializeMovement(_moveDir);
+            SetDir();
             yield return new WaitForEndOfFrame();
         }
     }
@@ -48,4 +63,12 @@ public class RunningHumanObstacle : LiveObstacle
     }
     
     private float CalculateTileDelta() =>  Vector3.Distance(_initialPos, transform.position);
+    
+    public void SetDir()
+    {
+        Vector3 delta = transform.position - _lastPos;
+        Vector2 direction = new Vector2(delta.x, delta.z).normalized;
+        _dirSpriteSettings.SetDir(direction);
+        _lastPos = transform.position;
+    }
 }

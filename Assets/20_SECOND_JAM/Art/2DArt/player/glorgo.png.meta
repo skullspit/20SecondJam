@@ -110,145 +110,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Glorgo_0
+      name: glorgo_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 401
-        height: 830
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 982bb419b13ddf94a88ce85e122f7870
-      internalID: -450234291
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Glorgo_1
-      rect:
-        serializedVersion: 2
-        x: 401
-        y: 0
-        width: 548
-        height: 830
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 83885e766928c7045b0f107ad8d7ca52
-      internalID: -1961904534
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Glorgo_2
-      rect:
-        serializedVersion: 2
-        x: 961
-        y: 0
-        width: 512
-        height: 830
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 47818fb8097febd439b9ae1c61b5690b
-      internalID: 1554266013
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Glorgo_3
-      rect:
-        serializedVersion: 2
-        x: 1473
-        y: 0
-        width: 509
-        height: 830
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b8fa9767a3cc1a641a0773266ad1642a
-      internalID: -229385354
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Glorgo_4
-      rect:
-        serializedVersion: 2
-        x: 1982
-        y: 0
-        width: 338
-        height: 830
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 20113fe266700b04896aaa3d1270029e
-      internalID: 886245093
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Glorgo_5
-      rect:
-        serializedVersion: 2
-        x: 2320
-        y: 0
-        width: 555
-        height: 830
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 721a1bdb1b0847942b2dbc0b755c8ea1
-      internalID: -1607506585
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Glorgo_6
-      rect:
-        serializedVersion: 2
-        x: 2887
-        y: 30
-        width: 523
-        height: 800
+        width: 552
+        height: 840
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -257,30 +125,162 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 43182dee840b0854081dac3f1ff5bc4c
-      internalID: -416914243
+      spriteID: ff615a8297dfb80419fced018e83f15b
+      internalID: 978203039
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Glorgo_7
+      name: glorgo_1
       rect:
         serializedVersion: 2
-        x: 3413
+        x: 552
         y: 0
-        width: 506
-        height: 830
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 552
+        height: 840
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f938f3fcb5ae7a2408bee5b358ee5d37
-      internalID: 404965389
+      spriteID: 11d9acae5bfc8be478ed1d081f2302bf
+      internalID: 1361465714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glorgo_2
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 0
+        width: 552
+        height: 840
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4210d92a75b769348879f6eb2d41254c
+      internalID: -1214189391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glorgo_3
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 0
+        width: 552
+        height: 840
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90848aea8af0be2468b7cc81e7b283a3
+      internalID: 196208205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glorgo_4
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 0
+        width: 552
+        height: 840
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215cece22684c3d4e8274b6761fb4743
+      internalID: -289764040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glorgo_5
+      rect:
+        serializedVersion: 2
+        x: 2760
+        y: 0
+        width: 552
+        height: 840
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7454508f306c3a64d8dc3054a26535be
+      internalID: 76641691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glorgo_6
+      rect:
+        serializedVersion: 2
+        x: 3312
+        y: 0
+        width: 552
+        height: 840
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe60c524139bded488f7fb0a39750f08
+      internalID: -1838833175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glorgo_7
+      rect:
+        serializedVersion: 2
+        x: 3864
+        y: 0
+        width: 552
+        height: 840
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 634677fbf783fec46b1d5b93b7f47c23
+      internalID: -971266236
       vertices: []
       indices: 
       edges: []
@@ -299,16 +299,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":491.0,"y":830.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":552.0,"y":840.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Glorgo_0: -450234291
-      Glorgo_1: -1961904534
-      Glorgo_2: 1554266013
-      Glorgo_3: -229385354
-      Glorgo_4: 886245093
-      Glorgo_5: -1607506585
-      Glorgo_6: -416914243
-      Glorgo_7: 404965389
+      glorgo_0: 978203039
+      glorgo_1: 1361465714
+      glorgo_2: -1214189391
+      glorgo_3: 196208205
+      glorgo_4: -289764040
+      glorgo_5: 76641691
+      glorgo_6: -1838833175
+      glorgo_7: -971266236
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

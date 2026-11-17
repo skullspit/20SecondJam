@@ -110,13 +110,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Blorbo_0
+      name: blorbo_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 380
-        height: 752
+        width: 520
+        height: 722
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -125,42 +125,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 60c9308f6b4c0b246ad1f96339a7efdf
-      internalID: 1227438773
+      spriteID: f8cf7ff1e7c979347838529defcdec16
+      internalID: 2072419064
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Blorbo_1
+      name: blorbo_1
       rect:
         serializedVersion: 2
-        x: 381
+        x: 520
         y: 0
-        width: 522
-        height: 752
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: dd5d5c0a2abdbf8479dcb6bbc3543bf3
-      internalID: 860783252
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Blorbo_2
-      rect:
-        serializedVersion: 2
-        x: 922
-        y: 0
-        width: 384
-        height: 752
+        width: 520
+        height: 722
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -169,20 +147,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c821cc7c1756a5842a739613d5bb4b0e
-      internalID: -1892216206
+      spriteID: d8e0927128c75cb498a74ff6bf16e2ae
+      internalID: -659042539
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Blorbo_3
+      name: blorbo_2
       rect:
         serializedVersion: 2
-        x: 1325
+        x: 1040
         y: 0
-        width: 524
-        height: 752
+        width: 520
+        height: 722
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -191,8 +169,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 64ed2488273ce6f449c28d56d9761116
-      internalID: 381045989
+      spriteID: 7745682432fecb841bf6550cdcd55e36
+      internalID: 1632043432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blorbo_3
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 0
+        width: 520
+        height: 722
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 708412f63cb3792439c6eb3e8f2ee9ca
+      internalID: -1557568041
       vertices: []
       indices: 
       edges: []
@@ -211,12 +211,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":462.0,"y":752.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":520.0,"y":722.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Blorbo_0: 1227438773
-      Blorbo_1: 860783252
-      Blorbo_2: -1892216206
-      Blorbo_3: 381045989
+      blorbo_0: 2072419064
+      blorbo_1: -659042539
+      blorbo_2: 1632043432
+      blorbo_3: -1557568041
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
