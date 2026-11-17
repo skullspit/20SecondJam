@@ -1964,19 +1964,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8187169361912996476, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8187169361912996476, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 0.866
       objectReference: {fileID: 0}
     - target: {fileID: 8187169361912996476, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 0.866
       objectReference: {fileID: 0}
     - target: {fileID: 8187169361912996476, guid: 48f3b07096521f045ba23406b50d5251, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 45.200012
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
