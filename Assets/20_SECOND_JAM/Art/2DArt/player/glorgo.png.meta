@@ -246,11 +246,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 2887
-        y: 0
+        y: 30
         width: 523
-        height: 830
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 800
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
