@@ -17,29 +17,23 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
     private float _lastMatchEndTime;
     private float _startTime;
     
-    private void Start()
-    {
-        InitializeGameRoom(null);
-    }
-
     public void RegisterCurrentLevelManager(LevelManager currentLevelManager) => _currentLevelManager = currentLevelManager; 
 
-    public void InitializeGameRoom(Transform startPos)
+    public PlayerStateManager InitializeGameRoom(Transform startPos, PlayerStateManager playerPrefab)
     {
         _startTime = Time.time;
+        _player = playerPrefab != null ? Instantiate(playerPrefab, startPos) : GameObject.FindWithTag("Player")?.GetComponent<PlayerStateManager>();
         
-        //get the in scene player
-        _player = GameObject.FindWithTag("Player")?.GetComponent<PlayerStateManager>();
-
         if (_player == null)
         {
-            DebugLoggerManager.DebugLog("No GameObject found with the 'Player' tag!", this, DebuggerType.Systems, DebuggerMessageType.Warning);
-            return;
+            DebugLoggerManager.DebugLog("No player prefab was set up in Level Manager and no GameObject found with the 'Player' tag!", this, DebuggerType.Systems, DebuggerMessageType.Warning);
+            return null;
         }
-        
+
         WinLoseUIManager.Instance.Hide(immediate: true);
         _player.InitializePlayer(startPos);
         AssignFollowCamTarget();
+        return _player;
     }
 
     private void AssignFollowCamTarget()

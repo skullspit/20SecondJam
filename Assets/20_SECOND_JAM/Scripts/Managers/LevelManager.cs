@@ -13,11 +13,43 @@ public class LevelManager : MonoBehaviour
 
     [BoxGroup("Setup")]
     [SerializeField] private float _levelDuration = 20;
+    //player
+    [BoxGroup("Setup")]
+    [SerializeField] private PlayerStateManager _levelPlayer;
+    [BoxGroup("Setup")]
+    [SerializeField] private Sprite _winConditionSprite;
+    [BoxGroup("Setup")]
+    [SerializeField] private Sprite _playerIcon;
+    [BoxGroup("Setup")]
+    [SerializeField] private Gradient _playerColor;
+    [BoxGroup("Setup")]
+    [SerializeField] private Sprite _hazardIcon;
+    [BoxGroup("Setup")]
+    [SerializeField] private Gradient _hazardColor;
+    
+    //runtime 
+    private PlayerStateManager _player;
+    private Vector3 _hazardInitPos;
+    private float _maxDist;
+    
     
     private void Start()
     {
         GameRoomManager.Instance.RegisterCurrentLevelManager(this);
-        GameRoomManager.Instance.InitializeGameRoom(_startPosition);
-        _hazard?.InitializeHazardSpeed(_winZone.position, _levelDuration);
+        _player = GameRoomManager.Instance.InitializeGameRoom(_startPosition, _levelPlayer);
+        HUDManager.Instance.Initialize(_hazardIcon, _hazardColor, _playerIcon, _playerColor, _winConditionSprite);
+        if (_hazard == null)
+            return;
+        _hazard.InitializeHazardSpeed(_winZone.position, _levelDuration);
+        _hazardInitPos = _hazard.transform.position;
+        _maxDist = Vector3.Distance(_winZone.position, _hazardInitPos);
+    }
+
+    private void Update() => HUDManager.Instance.SetSlider(distanceFromGoal(_hazard.gameObject), distanceFromGoal(_player.gameObject));
+    
+    private float distanceFromGoal(GameObject obj)
+    {
+        float currDist = Vector3.Distance(_winZone.position, obj.transform.position);
+        return Mathf.InverseLerp(_maxDist, 0, currDist);
     }
 }
