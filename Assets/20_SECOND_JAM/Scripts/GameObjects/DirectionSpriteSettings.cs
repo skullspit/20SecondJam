@@ -7,10 +7,17 @@ public class DirectionSpriteSettings : MonoBehaviour
     private const float MOVEMENT_TOLERANCE = 0.001f;
     private const float PIXEL_PER_UNIT = 100f;
 
+    
+    [Title("Setup")]
     [SerializeField] private SpriteRenderer _sr;
+    [SerializeField, ShowIf(nameof(_flipObject))] private SpriteRenderer _go;
+    [Title("Flip")]
     [SerializeField] private bool _flipXOnDirChange = true;
+    [SerializeField] private bool _flipObject = false;
+    [Title("Settings")]
     [SerializeField] private int _fps = 6;
     [SerializeField] private bool _configureWithSpriteSheet = false;
+    
     
     [Title("Sprites")]
     [HideIf(nameof(_configureWithSpriteSheet))]
@@ -65,6 +72,12 @@ public class DirectionSpriteSettings : MonoBehaviour
 
     private void HandleSpriteFlipping(Vector2 dir)
     {
+        if (_flipObject && _go != null)
+            if (dir.x < -0.01f)
+                _go.transform.localEulerAngles = new Vector3(0f, 180f, 0f);
+            else if (dir.x > 0.01f)
+                _go.transform.localEulerAngles = Vector3.zero;
+        
         if (!_flipXOnDirChange)
             return;
         _sr.flipX = dir.x switch

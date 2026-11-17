@@ -204,14 +204,14 @@ PrefabInstance:
       addedObject: {fileID: 4876852354791732541}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
-      insertIndex: -1
+      insertIndex: 1
       addedObject: {fileID: 6165083698011609333}
+    - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 3089346492472291840}
     - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7425102193761121553}
-    - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 3089346492472291840}
     - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7800335740822256336}
@@ -265,29 +265,6 @@ MonoBehaviour:
     CustomMoveDir: {x: 0, y: 0, z: 0}
   _dirSpriteSettings: {fileID: 0}
   _loopTileCount: 5
---- !u!136 &7425102193761121553
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4571944927198671342}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.26
-  m_Height: 1.21
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.54, z: 0}
 --- !u!114 &3089346492472291840
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -314,6 +291,29 @@ MonoBehaviour:
   _eSpriteIndexes: 0500000006000000
   _sSpriteIndexes: 0000000007000000
   _wSpriteIndexes: 0100000002000000
+--- !u!136 &7425102193761121553
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4571944927198671342}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.26
+  m_Height: 1.21
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.54, z: 0}
 --- !u!114 &7800335740822256336
 MonoBehaviour:
   m_ObjectHideFlags: 0
