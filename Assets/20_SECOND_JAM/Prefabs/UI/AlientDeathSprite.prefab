@@ -229,7 +229,7 @@ MonoBehaviour:
         Mode: 0
         AnimateScaleTarget: {fileID: 6350255283511258236}
         MovementMode: 0
-        AnimateScaleDuration: 5
+        AnimateScaleDuration: 2
         AnimatePositionSpeed: 1
         RemapCurveZero: 0.2
         RemapCurveOne: 1
@@ -1516,7 +1516,7 @@ MonoBehaviour:
         Mode: 0
         AnimateScaleTarget: {fileID: 6763273201505255736}
         MovementMode: 0
-        AnimateScaleDuration: 5
+        AnimateScaleDuration: 6
         AnimatePositionSpeed: 1
         RemapCurveZero: 0.5
         RemapCurveOne: 1.5
@@ -1704,7 +1704,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: daf01f5c22fd08b45ade0eb7c0e99f9a, type: 3}
+  m_Sprite: {fileID: 21300000, guid: fb5ede986cf39a84ba59a109c5b2387b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1798,6 +1798,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7310341972312285311}
+  - component: {fileID: 1085757414822047244}
+  - component: {fileID: 1577986937781570215}
   m_Layer: 5
   m_Name: AlientDeathSprite
   m_TagString: Untagged
@@ -1827,6 +1829,35 @@ RectTransform:
   m_AnchoredPosition: {x: -302, y: -210}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1085757414822047244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7647430043288423191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5d977058d16e1d4ba19573c92cd315b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeadAlienFeedback
+  _visibleOnAwake: 0
+  _blockOverworldInteractions: 0
+  _playersToInitialize:
+  - {fileID: 507392682872900975}
+  - {fileID: 6715029131074159101}
+--- !u!225 &1577986937781570215
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7647430043288423191}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &8308996126914332216
 GameObject:
   m_ObjectHideFlags: 0
