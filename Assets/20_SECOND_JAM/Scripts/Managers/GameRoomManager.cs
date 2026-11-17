@@ -1,4 +1,3 @@
-using System;
 using Sirenix.OdinInspector;
 using Unity.Cinemachine;
 using UnityEngine;
@@ -22,6 +21,7 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
 
     public PlayerStateManager InitializeGameRoom(Transform startPos, PlayerStateManager playerPrefab)
     {
+        Pause.UnPauseTime();
         _startTime = Time.time;
         _player = playerPrefab != null ? Instantiate(playerPrefab, startPos) : GameObject.FindWithTag("Player")?.GetComponent<PlayerStateManager>();
         
