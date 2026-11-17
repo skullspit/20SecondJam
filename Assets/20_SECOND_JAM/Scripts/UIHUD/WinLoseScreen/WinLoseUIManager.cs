@@ -31,6 +31,7 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         _activeDeadAlien.Hide(true);
         ShowAlienDeath();
         Show();
+        ScreenBlurManager.Instance.BlurScreen();
         DOVirtual.DelayedCall(0.05f, Pause.PauseTime, ignoreTimeScale: true);
     }
 
@@ -41,6 +42,7 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         _winBanner?.gameObject.SetActive(false);
         ShowAlienDeath(_activeDeadAlien);
         Show();
+        ScreenBlurManager.Instance.BlurScreen();
         DOVirtual.DelayedCall(0.05f, Pause.PauseTime, ignoreTimeScale: true);
     }
 

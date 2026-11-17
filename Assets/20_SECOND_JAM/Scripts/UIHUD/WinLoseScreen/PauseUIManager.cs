@@ -13,10 +13,12 @@ public class PauseUIManager: UIManager<PauseUIManager>
             PauseGame();
     }
 
-    public void PauseGame(bool immediate = false)
+    public void PauseGame(bool immediate = false, bool blurScreen = true)
     {
         Pause.PauseTime();
         _gameIsPaused = true;
+        if (blurScreen)
+            ScreenBlurManager.Instance.BlurScreen();
         Show();
     }
 
@@ -24,6 +26,7 @@ public class PauseUIManager: UIManager<PauseUIManager>
     {
         Pause.UnPauseTime();
         _gameIsPaused = false;
+        ScreenBlurManager.Instance.UnblurScreen(0);
         Hide();
     }
 }

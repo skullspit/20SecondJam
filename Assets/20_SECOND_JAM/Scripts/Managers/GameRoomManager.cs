@@ -21,6 +21,7 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
 
     public PlayerStateManager InitializeGameRoom(Transform startPos, PlayerStateManager playerPrefab)
     {
+        ScreenBlurManager.Instance.UnblurScreen(0);
         Pause.UnPauseTime();
         _startTime = Time.time;
         _player = playerPrefab != null ? Instantiate(playerPrefab, startPos) : GameObject.FindWithTag("Player")?.GetComponent<PlayerStateManager>();
