@@ -111,6 +111,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DirectionSpriteSettings
   _sr: {fileID: 3381420868245126945}
   _flipXOnDirChange: 0
+  _fps: 6
   _nSprites: []
   _eSprites: []
   _sSprites: []
