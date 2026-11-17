@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/20_SECOND_JAM/Scenes/MainMenu.unity
+    guid: 620c103e90b7b6a43828bf2803e45cc5
+  - enabled: 1
     path: Assets/20_SECOND_JAM/Scenes/LevelPrototypes/Level_1C.unity
     guid: 2b2d0918e97e9da4f838c7252dcdaf10
   - enabled: 1
