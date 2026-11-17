@@ -79,7 +79,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 647241089
   m_SortingLayer: -1
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   m_Color: {r: 0, g: 0, b: 0, a: 0.49411765}
@@ -109,7 +109,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1618690095000510348, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.074999996
+      value: 0.12
       objectReference: {fileID: 0}
     - target: {fileID: 1618690095000510348, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       propertyPath: m_LocalPosition.y
@@ -164,9 +164,17 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3794417021230505071, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
+      propertyPath: m_Size.x
+      value: 7.454118
+      objectReference: {fileID: 0}
+    - target: {fileID: 3794417021230505071, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
+      propertyPath: m_Size.y
+      value: 11.88
+      objectReference: {fileID: 0}
+    - target: {fileID: 3794417021230505071, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 162621607, guid: 515468de8a08b254cb3ae7ef3c46aada, type: 3}
+      objectReference: {fileID: 1457737151, guid: 515468de8a08b254cb3ae7ef3c46aada, type: 3}
     - target: {fileID: 3794417021230505071, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       propertyPath: m_SortingLayer
       value: -1
@@ -179,9 +187,13 @@ PrefabInstance:
       propertyPath: m_SpriteSortPoint
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3794417021230505071, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       propertyPath: m_Name
-      value: RunningHuman_Beach
+      value: RunningHumanBase
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3788779514523165101, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
@@ -197,6 +209,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7425102193761121553}
+    - targetCorrespondingSourceObject: {fileID: 3844801565159148809, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3089346492472291840}
   m_SourcePrefab: {fileID: 100100000, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
 --- !u!1 &2911769241390011351 stripped
 GameObject:
@@ -206,6 +221,11 @@ GameObject:
 --- !u!4 &4208125410752851297 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3481272431455883654, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
+  m_PrefabInstance: {fileID: 732315524905450727}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &4504108951928692872 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3794417021230505071, guid: fced174ec2e0ef44f9b19dc06b6d90b7, type: 3}
   m_PrefabInstance: {fileID: 732315524905450727}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &4571944927198671342 stripped
@@ -235,6 +255,7 @@ MonoBehaviour:
     IsSimpleDir: 1
     _simpleDir: 3
     CustomMoveDir: {x: 0, y: 0, z: 0}
+  _dirSpriteSettings: {fileID: 0}
   _loopTileCount: 5
 --- !u!136 &7425102193761121553
 CapsuleCollider:
@@ -259,3 +280,29 @@ CapsuleCollider:
   m_Height: 1.21
   m_Direction: 1
   m_Center: {x: 0, y: 0.54, z: 0}
+--- !u!114 &3089346492472291840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4571944927198671342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b45f31769aeca342b67e673b05c48cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DirectionSpriteSettings
+  _sr: {fileID: 4504108951928692872}
+  _flipXOnDirChange: 0
+  _fps: 6
+  _configureWithSpriteSheet: 1
+  _nSprites: []
+  _eSprites: []
+  _sSprites: []
+  _wSprites: []
+  _spriteSheet: {fileID: 2800000, guid: 515468de8a08b254cb3ae7ef3c46aada, type: 3}
+  _rowAndColToCutSheetBy: {x: 1, y: 8}
+  _nSpriteIndexes: 0300000004000000
+  _eSpriteIndexes: 0500000006000000
+  _sSpriteIndexes: 0000000007000000
+  _wSpriteIndexes: 0100000002000000

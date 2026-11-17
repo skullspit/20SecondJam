@@ -1,14 +1,13 @@
-using System;
+using System.Collections;
 using FMODUnity;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using System.Collections;
-using System.Collections.Generic;
 
+[RequireComponent(typeof(DirectionSpriteSettings))]
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(Collider))]
-public class PlayerMovementController : MonoBehaviour
+public class PlayerMovementController : MonoBehaviour , IDirectionSpriteSwappable
 {
     private const int COLLISION_DETECTION_WIDTH = 50;
     private const int ACCELERATION_MULTIPLIER = 10;
@@ -16,10 +15,6 @@ public class PlayerMovementController : MonoBehaviour
     [SerializeField] 
     [FoldoutGroup("Setup")]
     private InputActionReference _moveAction;
-    
-    [SerializeField] 
-    [FoldoutGroup("Setup")]
-    private DirectionSpriteSettings _dirSpriteSettings;
     
     [SerializeField] 
     [FoldoutGroup("Settings")]
@@ -63,9 +58,13 @@ public class PlayerMovementController : MonoBehaviour
     //setup
     private Rigidbody _rb;
     private Collider[] _results;
+    private DirectionSpriteSettings _dirSpriteSettings;
 
     private float _actualAcc => _acceleration * ACCELERATION_MULTIPLIER;
     private float _actualDec => _deceleration * ACCELERATION_MULTIPLIER;
+    public DirectionSpriteSettings DirSpriteSettings => _dirSpriteSettings;
+    public Vector3 LastPos => _lastPos;
+
     
     //runtime
     private bool _canMove = true;
@@ -79,6 +78,7 @@ public class PlayerMovementController : MonoBehaviour
         _canMove = true;
         _rb = GetComponent<Rigidbody>();
         _results = new Collider[_maxResults];
+        _dirSpriteSettings = GetComponent<DirectionSpriteSettings>();
     }
 
     private void Start()
@@ -129,7 +129,7 @@ public class PlayerMovementController : MonoBehaviour
         DetectObstaclesInRange(); 
     }
 
-    private void SetDir()
+    public void SetDir()
     {
         Vector3 delta = transform.position - _lastPos;
         Vector2 direction = new Vector2(delta.x, delta.z).normalized;

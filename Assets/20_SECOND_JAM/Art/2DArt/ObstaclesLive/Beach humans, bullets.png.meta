@@ -115,8 +115,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 733
-        height: 1186
+        width: 745
+        height: 1188
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -125,8 +125,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b60f94581a2a18a49bfc93f642eb5641
-      internalID: 162621607
+      spriteID: 0b0fe2df0784b874c88171e432d96088
+      internalID: 1457737151
       vertices: []
       indices: 
       edges: []
@@ -135,20 +135,20 @@ TextureImporter:
       name: Beach humans, bullets_1
       rect:
         serializedVersion: 2
-        x: 733
+        x: 745
         y: 0
-        width: 707
-        height: 1186
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: af3ee0ae5ab45864cb053b337191bc7e
-      internalID: 2077547196
+      spriteID: f75e67115ee028c40b390db46442e9b2
+      internalID: -296418416
       vertices: []
       indices: 
       edges: []
@@ -157,20 +157,20 @@ TextureImporter:
       name: Beach humans, bullets_2
       rect:
         serializedVersion: 2
-        x: 1441
+        x: 1490
         y: 0
-        width: 474
-        height: 1186
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1af28cde9d34345479406a5c62cf8084
-      internalID: -169152399
+      spriteID: 405da062e1628e84eb5819af385fa177
+      internalID: 1315620207
       vertices: []
       indices: 
       edges: []
@@ -179,20 +179,20 @@ TextureImporter:
       name: Beach humans, bullets_3
       rect:
         serializedVersion: 2
-        x: 1915
+        x: 2235
         y: 0
-        width: 544
-        height: 1186
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d8bedcc1998771d49840b62c7aa9e291
-      internalID: -685902974
+      spriteID: ccb02ce0d0c2b1445a906bc21d979a98
+      internalID: -202626551
       vertices: []
       indices: 
       edges: []
@@ -201,20 +201,20 @@ TextureImporter:
       name: Beach humans, bullets_4
       rect:
         serializedVersion: 2
-        x: 2459
+        x: 2980
         y: 0
-        width: 732
-        height: 1186
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 31e83a1e08895634ca7836291c0beef9
-      internalID: 1076037434
+      spriteID: bc155cc1edd3c334893dd335ec0459a5
+      internalID: 114512975
       vertices: []
       indices: 
       edges: []
@@ -223,20 +223,64 @@ TextureImporter:
       name: Beach humans, bullets_5
       rect:
         serializedVersion: 2
-        x: 3192
+        x: 3725
         y: 0
-        width: 738
-        height: 1186
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 89b2b884e8759604a88225ddda7a8823
-      internalID: -1983188215
+      spriteID: 25cd3400e7665ae4d8d2bec860b0fb16
+      internalID: -1559572813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beach humans, bullets_6
+      rect:
+        serializedVersion: 2
+        x: 4470
+        y: 0
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b7e929eca8938c42b17a727a13e5474
+      internalID: -1603640077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beach humans, bullets_7
+      rect:
+        serializedVersion: 2
+        x: 5215
+        y: 0
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb9aa6bbf95e604185316b0978177e0
+      internalID: 724864121
       vertices: []
       indices: 
       edges: []
@@ -255,14 +299,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":655.0,"y":1186.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":745.0,"y":1188.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Beach humans, bullets_0: 162621607
-      Beach humans, bullets_1: 2077547196
-      Beach humans, bullets_2: -169152399
-      Beach humans, bullets_3: -685902974
-      Beach humans, bullets_4: 1076037434
-      Beach humans, bullets_5: -1983188215
+      Beach humans, bullets_0: 1457737151
+      Beach humans, bullets_1: -296418416
+      Beach humans, bullets_2: 1315620207
+      Beach humans, bullets_3: -202626551
+      Beach humans, bullets_4: 114512975
+      Beach humans, bullets_5: -1559572813
+      Beach humans, bullets_6: -1603640077
+      Beach humans, bullets_7: 724864121
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

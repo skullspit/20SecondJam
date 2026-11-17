@@ -115,10 +115,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 756
-        height: 1215
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -135,12 +135,12 @@ TextureImporter:
       name: City humans, bullets_1
       rect:
         serializedVersion: 2
-        x: 756
+        x: 745
         y: 0
-        width: 713
-        height: 1215
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -157,12 +157,12 @@ TextureImporter:
       name: City humans, bullets_2
       rect:
         serializedVersion: 2
-        x: 1470
+        x: 1490
         y: 0
-        width: 483
-        height: 1215
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -179,12 +179,12 @@ TextureImporter:
       name: City humans, bullets_3
       rect:
         serializedVersion: 2
-        x: 1954
+        x: 2235
         y: 0
-        width: 559
-        height: 1215
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,12 +201,12 @@ TextureImporter:
       name: City humans, bullets_4
       rect:
         serializedVersion: 2
-        x: 2515
+        x: 2980
         y: 0
-        width: 698
-        height: 1215
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -223,12 +223,12 @@ TextureImporter:
       name: City humans, bullets_5
       rect:
         serializedVersion: 2
-        x: 3213
+        x: 3725
         y: 0
-        width: 735
-        height: 1215
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -237,6 +237,50 @@ TextureImporter:
       bones: []
       spriteID: 88f6a8b8ae2aa324a8e1c7c55e4b05b3
       internalID: 1780726709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City humans, bullets_6
+      rect:
+        serializedVersion: 2
+        x: 4470
+        y: 0
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb48507fa4a6c654da88464362c8a21b
+      internalID: 386825441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City humans, bullets_7
+      rect:
+        serializedVersion: 2
+        x: 5215
+        y: 0
+        width: 745
+        height: 1188
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0ac9da7396abe498cb28f9f8390300
+      internalID: -996500333
       vertices: []
       indices: 
       edges: []
@@ -255,7 +299,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":658.0,"y":1215.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":745.0,"y":1188.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       City humans, bullets_0: 1605578070
       City humans, bullets_1: -335073492
@@ -263,6 +307,8 @@ TextureImporter:
       City humans, bullets_3: 865309408
       City humans, bullets_4: 468067456
       City humans, bullets_5: 1780726709
+      City humans, bullets_6: 386825441
+      City humans, bullets_7: -996500333
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
