@@ -1,6 +1,4 @@
 using MoreMountains.Feedbacks;
-using Sirenix.OdinInspector;
-using TMPro;
 using UnityEngine;
 
 public class WinLoseUIManager : UIManager<WinLoseUIManager>
@@ -33,14 +31,17 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
     
     public void SetWinScreen()
     {
+        Pause.PauseTime();
         _winBanner?.gameObject.SetActive(true);
         _winBanner?.PlayFeedbacks();
         _loseBanner?.gameObject.SetActive(false);
+        _activeDeadAlien.Hide(true);
         Show();
     }
 
     public void SetLoseScreen()
     {
+        Pause.PauseTime();
         _loseBanner?.gameObject.SetActive(true);
         _loseBanner?.PlayFeedbacks();
         _winBanner?.gameObject.SetActive(false);
