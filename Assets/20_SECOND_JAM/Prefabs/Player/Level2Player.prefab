@@ -54,16 +54,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_Size.x
-      value: 4.9700003
+      value: 4.961191
       objectReference: {fileID: 0}
     - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_Size.y
-      value: 8.088779
+      value: 7.81
       objectReference: {fileID: 0}
     - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1073002761, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: -1157416662, guid: af384de93b25ce54387cf369288a52a4, type: 3}
     - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_Color.b
       value: 1
@@ -131,35 +131,39 @@ PrefabInstance:
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_eSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: -830631612, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: -1385303627, guid: af384de93b25ce54387cf369288a52a4, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_eSprites.Array.data[1]'
       value: 
-      objectReference: {fileID: -2025282476, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: 1582506539, guid: af384de93b25ce54387cf369288a52a4, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_nSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: 1073002761, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: -1157416662, guid: af384de93b25ce54387cf369288a52a4, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_nSprites.Array.data[1]'
       value: 
-      objectReference: {fileID: -717719952, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: -721960939, guid: af384de93b25ce54387cf369288a52a4, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_sSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: -183614976, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: -1409388334, guid: af384de93b25ce54387cf369288a52a4, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_sSprites.Array.data[1]'
       value: 
-      objectReference: {fileID: 1371376184, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: 926021725, guid: af384de93b25ce54387cf369288a52a4, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_wSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: -1038094336, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: 1058685104, guid: af384de93b25ce54387cf369288a52a4, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_wSprites.Array.data[1]'
       value: 
-      objectReference: {fileID: -2038015144, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+      objectReference: {fileID: -1900487918, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+    - target: {fileID: 7647840934869686476, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8513681698670488620, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.15
@@ -174,7 +178,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8513681698670488620, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.032
       objectReference: {fileID: 0}
     - target: {fileID: 8749131267518962415, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: _speed

@@ -110,145 +110,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Plorpo_0
+      name: plorpo_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 417
-        height: 808
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8738c3d3fa5ce4342ab908bc5d672189
-      internalID: -1038094336
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Plorpo_1
-      rect:
-        serializedVersion: 2
-        x: 417
-        y: 0
-        width: 420
-        height: 808
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b1ad6853ae545124fa7063e0e53758c9
-      internalID: -2038015144
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Plorpo_2
-      rect:
-        serializedVersion: 2
-        x: 837
-        y: 0
-        width: 500
-        height: 808
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 72a633d7b2eb8424c836d345ce6a761e
-      internalID: -183614976
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Plorpo_3
-      rect:
-        serializedVersion: 2
-        x: 1337
-        y: 0
-        width: 491
-        height: 808
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a022ca06e5016224aa58ca786f8a604a
-      internalID: 1371376184
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Plorpo_4
-      rect:
-        serializedVersion: 2
-        x: 1828
-        y: 0
-        width: 424
-        height: 808
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 17a73e01d900473478f12877fb52af60
-      internalID: -830631612
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Plorpo_5
-      rect:
-        serializedVersion: 2
-        x: 2251
-        y: 0
-        width: 436
-        height: 808
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b7a8b5ebd8ecc894cbd6197eaed44844
-      internalID: -2025282476
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Plorpo_6
-      rect:
-        serializedVersion: 2
-        x: 2687
-        y: 39
-        width: 497
-        height: 769
+        width: 496
+        height: 781
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -257,30 +125,162 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c9e62afce28229e44a538c23f6c8c2fd
-      internalID: 1073002761
+      spriteID: fbc6ae4a01f522c4580df37d0f4388b6
+      internalID: -1157416662
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Plorpo_7
+      name: plorpo_1
       rect:
         serializedVersion: 2
-        x: 3184
+        x: 496
         y: 0
-        width: 494
-        height: 808
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 496
+        height: 781
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 467b57758485c9a46b14cd3f22f61dc1
-      internalID: -717719952
+      spriteID: 0474f029dc79a2e4c9deccb042ce91fa
+      internalID: -721960939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plorpo_2
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 0
+        width: 496
+        height: 781
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed7c0692690429842a415b0ff37cf5be
+      internalID: -1385303627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plorpo_3
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 0
+        width: 496
+        height: 781
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47787a0ff4758ff4d9ad840d12afeff2
+      internalID: 1582506539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plorpo_4
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 0
+        width: 496
+        height: 781
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: effbb319cc975c94595a3ff1916aba29
+      internalID: -1409388334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plorpo_5
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 0
+        width: 496
+        height: 781
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61f0b4992e0ea6f478eb600f211e4f12
+      internalID: 926021725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plorpo_6
+      rect:
+        serializedVersion: 2
+        x: 2976
+        y: 0
+        width: 496
+        height: 781
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de87392ae8f4b994c89c5a56b55810d9
+      internalID: 1058685104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plorpo_7
+      rect:
+        serializedVersion: 2
+        x: 3472
+        y: 0
+        width: 496
+        height: 781
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac6082ac857f00440a48a026858f1b03
+      internalID: -1900487918
       vertices: []
       indices: 
       edges: []
@@ -299,16 +299,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":463.0,"y":808.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":496.0,"y":781.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":1,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Plorpo_0: -1038094336
-      Plorpo_1: -2038015144
-      Plorpo_2: -183614976
-      Plorpo_3: 1371376184
-      Plorpo_4: -830631612
-      Plorpo_5: -2025282476
-      Plorpo_6: 1073002761
-      Plorpo_7: -717719952
+      plorpo_0: -1157416662
+      plorpo_1: -721960939
+      plorpo_2: -1385303627
+      plorpo_3: 1582506539
+      plorpo_4: -1409388334
+      plorpo_5: 926021725
+      plorpo_6: 1058685104
+      plorpo_7: -1900487918
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

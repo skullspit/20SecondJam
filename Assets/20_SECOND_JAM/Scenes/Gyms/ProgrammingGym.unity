@@ -400,14 +400,14 @@ MonoBehaviour:
   _winZone: {fileID: 551667589}
   _hazard: {fileID: 325619320}
   _levelDuration: 20
-  _alienName: 2
+  _alienName: 1
   _levelPlayer: {fileID: 97562682576693227, guid: 76c66bd330471bf4e8c7d144b0738fc3, type: 3}
-  _winConditionSprite: {fileID: 21300000, guid: 5c5d8f98827264b4b9fbd0f9eeff225a, type: 3}
-  _playerIcon: {fileID: 21300000, guid: 57088acf678625f4a83782c4e11c7914, type: 3}
+  _winConditionSprite: {fileID: 21300000, guid: 547b232e1b2960047a54f8e2cc08f9b3, type: 3}
+  _playerIcon: {fileID: 21300000, guid: 3bdc828d8c3e50c49a674892e58e135c, type: 3}
   _playerColor:
     serializedVersion: 2
-    key0: {r: 0, g: 1, b: 0.44154477, a: 1}
-    key1: {r: 0, g: 1, b: 0.9889562, a: 1}
+    key0: {r: 1, g: 0, b: 0.84413767, a: 1}
+    key1: {r: 1, g: 0.5896226, b: 0.74387753, a: 1}
     key2: {r: 0.7764706, g: 0.6, b: 0.2509804, a: 0.6745098}
     key3: {r: 0.7764706, g: 0.6, b: 0.2509804, a: 0.6745098}
     key4: {r: 0.7764706, g: 0.6, b: 0.2509804, a: 0.6745098}

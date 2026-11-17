@@ -53,9 +53,17 @@ PrefabInstance:
       value: Level1Player
       objectReference: {fileID: 0}
     - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_Size.x
+      value: 5.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_Size.y
+      value: 7.2210937
+      objectReference: {fileID: 0}
+    - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 860783252, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
+      objectReference: {fileID: 2072419064, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
     - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_SortingLayer
       value: -1
@@ -127,19 +135,19 @@ PrefabInstance:
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_eSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: -1892216206, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
+      objectReference: {fileID: -659042539, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_nSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: 860783252, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
+      objectReference: {fileID: 2072419064, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_sSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: 381045989, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
+      objectReference: {fileID: 1632043432, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_wSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: 1227438773, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
+      objectReference: {fileID: -1557568041, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
     - target: {fileID: 7647840934869686476, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: FeedbacksList.Array.size
       value: 3
@@ -2934,7 +2942,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8513681698670488620, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.139
+      value: 0.601
       objectReference: {fileID: 0}
     - target: {fileID: 8749131267518962415, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: _speed

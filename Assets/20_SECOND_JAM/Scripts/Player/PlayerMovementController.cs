@@ -72,6 +72,7 @@ public class PlayerMovementController : MonoBehaviour
     private Vector2 _moveInput;
     private Vector3 _moveDirection;
     private bool _isMoving;
+    private Vector3 _lastPos;
     
     private void Awake()
     {        
@@ -123,8 +124,17 @@ public class PlayerMovementController : MonoBehaviour
         if (currentFlatVelocity.magnitude <= 0.01f)
             return; 
 
+        SetDir();
         MovementSound();
         DetectObstaclesInRange(); 
+    }
+
+    private void SetDir()
+    {
+        Vector3 delta = transform.position - _lastPos;
+        Vector2 direction = new Vector2(delta.x, delta.z).normalized;
+        _dirSpriteSettings.SetDir(direction);
+        _lastPos = transform.position;
     }
     
     private void DetectObstaclesInRange()
