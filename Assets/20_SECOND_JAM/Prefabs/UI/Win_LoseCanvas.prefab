@@ -304,6 +304,14 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 226
       objectReference: {fileID: 0}
+    - target: {fileID: 2645232072816306943, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 485
+      objectReference: {fileID: 0}
+    - target: {fileID: 2645232072816306943, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3
+      objectReference: {fileID: 0}
     - target: {fileID: 3192713761472379363, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -402,11 +410,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6350255283511258236, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 16
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 6350255283511258236, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 119
+      value: 161
       objectReference: {fileID: 0}
     - target: {fileID: 6350255283511258236, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -506,7 +514,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7310341972312285311, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -355
+      value: -481
       objectReference: {fileID: 0}
     - target: {fileID: 7310341972312285311, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -531,14 +539,14 @@ PrefabInstance:
     - target: {fileID: 7430101860415966951, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 4a3647427875fd54596eaefd58e57acc, type: 3}
+      objectReference: {fileID: 21300000, guid: 6585f2026700cdd48bdbb3e408bca74a, type: 3}
     - target: {fileID: 7647430043288423191, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_Name
       value: glorgo
       objectReference: {fileID: 0}
     - target: {fileID: 7647430043288423191, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8832962512272605945, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_Sprite
@@ -1418,7 +1426,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7647430043288423191, guid: 3e88ae8e4d4aa0a4881aee57f9889fb1, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
