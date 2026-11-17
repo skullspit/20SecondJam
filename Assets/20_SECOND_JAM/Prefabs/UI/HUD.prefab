@@ -329,7 +329,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.96575654, g: 1, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.9843137, b: 0.3647059, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1096,6 +1096,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14621f9ff3bb92f4db02f895923a2806, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HUDManager
+  _showHideSpeedOverride: 0
+  _showHideSpeedOverrideVal: 0.5
   _visibleOnAwake: 1
   _blockOverworldInteractions: 0
   _hazardSlider: {fileID: 5660121809038031615}
