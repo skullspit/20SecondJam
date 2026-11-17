@@ -476,6 +476,7 @@ MonoBehaviour:
   _winZone: {fileID: 716899122565857257}
   _hazard: {fileID: 2077792370}
   _levelDuration: 20
+  _alienName: 1
   _levelPlayer: {fileID: 1019355294399653467, guid: 0ebf86e7c4e1f3f4eb7e84a475597a8b, type: 3}
   _winConditionSprite: {fileID: 21300000, guid: cae4dd718ed846b469d71694f69500a0, type: 3}
   _playerIcon: {fileID: 21300000, guid: 455be28777ca4a241aaffb00af531f27, type: 3}
@@ -927,7 +928,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6874629385486275773, guid: 7127c117896eab6469a1ab5825dece2f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -28.59
+      value: -17.38
       objectReference: {fileID: 0}
     - target: {fileID: 6874629385486275773, guid: 7127c117896eab6469a1ab5825dece2f, type: 3}
       propertyPath: m_LocalRotation.w

@@ -1,3 +1,4 @@
+using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -8,13 +9,16 @@ public abstract class GenericUIManagerBase : MonoBehaviour
 
     protected const float DEFAULT_SHOW_HIDE_SPEED = 0.5f;
 
+    [SerializeField] protected bool _showHideSpeedOverride = false;
+    [SerializeField, ShowIf(nameof(_showHideSpeedOverride))] protected float _showHideSpeedOverrideVal = 0.5f;
     [SerializeField] protected bool _visibleOnAwake = false;
 
     [SerializeField, Tooltip("on show, it will block any overworld interactions")]
     protected bool _blockOverworldInteractions = false;
 
     public bool VisibleOnAwake => _visibleOnAwake;
-
+    protected float _showHideSpeed => _showHideSpeedOverride ? _showHideSpeedOverrideVal : DEFAULT_SHOW_HIDE_SPEED;
+    
     protected CanvasGroupController _cgc;
     public bool IsVisible => _cgc.IsVisible;
 
@@ -24,7 +28,7 @@ public abstract class GenericUIManagerBase : MonoBehaviour
         _cgc.SetInteractableState(false);
 
         if (SceneManager.GetActiveScene().name != MAIN_MENU_SCENE_NAME && _visibleOnAwake)
-            _ = _cgc.Show(DEFAULT_SHOW_HIDE_SPEED);
+            _ = _cgc.Show(_showHideSpeed);
         else
             _ = _cgc.Hide(immediate: true);
     }

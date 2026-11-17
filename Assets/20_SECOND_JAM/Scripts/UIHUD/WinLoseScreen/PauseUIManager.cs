@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class PauseUIManager: UIManager<PauseUIManager>
 {
-    private bool _isPaused = false;
-    public bool IsPaused => _isPaused;
+    private bool _gameIsPaused = false;
+    public bool GameIsPaused => _gameIsPaused;
     
     public void ToggleState()
     {
-        if (_isPaused)
+        if (_gameIsPaused)
             ResumeGame();
         else
             PauseGame();
@@ -15,15 +15,15 @@ public class PauseUIManager: UIManager<PauseUIManager>
 
     public void PauseGame(bool immediate = false)
     {
-        Time.timeScale = 0f;
-        _isPaused = true;
+        Pause.PauseTime();
+        _gameIsPaused = true;
         Show();
     }
 
     public void ResumeGame(bool immediate = false)
     {
-        Time.timeScale = 1f;
-        _isPaused = false;
+        Pause.UnPauseTime();
+        _gameIsPaused = false;
         Hide();
     }
 }
