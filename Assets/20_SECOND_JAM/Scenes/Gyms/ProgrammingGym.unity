@@ -147,9 +147,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: Level
       objectReference: {fileID: 0}
+    - target: {fileID: 943946690493106934, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1563754769573155992, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1971353920966786760, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingLayer
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1971353920966786760, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 841324793
       objectReference: {fileID: 0}
     - target: {fileID: 4399943103135924594, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -201,7 +213,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9017288160536877993, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -13.11
+      value: -13.15
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -389,7 +401,7 @@ MonoBehaviour:
   _hazard: {fileID: 325619320}
   _levelDuration: 20
   _alienName: 2
-  _levelPlayer: {fileID: 383677980274296354, guid: 1defd374ceeb7e74c9a97f6715089895, type: 3}
+  _levelPlayer: {fileID: 97562682576693227, guid: 76c66bd330471bf4e8c7d144b0738fc3, type: 3}
   _winConditionSprite: {fileID: 21300000, guid: 5c5d8f98827264b4b9fbd0f9eeff225a, type: 3}
   _playerIcon: {fileID: 21300000, guid: 57088acf678625f4a83782c4e11c7914, type: 3}
   _playerColor:

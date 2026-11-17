@@ -18,6 +18,10 @@ public class PlayerMovementController : MonoBehaviour
     private InputActionReference _moveAction;
     
     [SerializeField] 
+    [FoldoutGroup("Setup")]
+    private DirectionSpriteSettings _dirSpriteSettings;
+    
+    [SerializeField] 
     [FoldoutGroup("Settings")]
     private float _speed = 5f;
     
