@@ -102,7 +102,7 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
 
             await Task.Yield();
             
-            if (PauseUIManager.Instance.IsPaused)
+            if (PauseUIManager.Instance.GameIsPaused)
                 PauseUIManager.Instance.ResumeGame(true);
 
             // after the scene is loaded, check it for any changes
