@@ -116,7 +116,7 @@ TextureImporter:
         x: 0
         y: 0
         width: 520
-        height: 722
+        height: 881
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -138,7 +138,7 @@ TextureImporter:
         x: 520
         y: 0
         width: 520
-        height: 722
+        height: 881
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -160,7 +160,7 @@ TextureImporter:
         x: 1040
         y: 0
         width: 520
-        height: 722
+        height: 881
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -182,7 +182,7 @@ TextureImporter:
         x: 1560
         y: 0
         width: 520
-        height: 722
+        height: 881
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
