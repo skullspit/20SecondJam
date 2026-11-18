@@ -1121,6 +1121,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f5dbe3d7085d7934480f422a37a0762a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AutoCameraAssignment
+  _setPlaneDistance: 1
+  _sortingLayerName: UI
 --- !u!1 &1785078707108879154
 GameObject:
   m_ObjectHideFlags: 0
