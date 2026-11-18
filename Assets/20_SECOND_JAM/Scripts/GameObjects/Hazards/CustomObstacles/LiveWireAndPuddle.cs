@@ -32,6 +32,9 @@ public class LiveWireAndPuddle : Obstacle
     [SerializeField]
     [FoldoutGroup("Audio")]
     private EventReference _livewireSound;
+    [SerializeField]
+    [FoldoutGroup("Audio")]
+    private float _maxAudioPlayerDistance = 10f;
     
     //runtime 
     private readonly List<BasicDamageStaticObstacle> _obstacleColliders = new();
@@ -63,7 +66,13 @@ public class LiveWireAndPuddle : Obstacle
         {
             bool live = _flickerPattern[_currentWaitTimeIndex].Live;
             SetLiveWire(live);
-            SFXManager.PlaySFX(_livewireSound);
+            if (GameObject.FindWithTag("Player") != null)
+            {
+                if (Vector3.Distance(GameObject.FindWithTag("Player").transform.position, transform.position) <= _maxAudioPlayerDistance)
+                {
+                    SFXManager.PlaySFX(_livewireSound);
+                }
+            }
             SetLivePuddle(live);
             yield return new WaitForSeconds(_flickerPattern[_currentWaitTimeIndex].Duration);
             _currentWaitTimeIndex = (++_currentWaitTimeIndex % _flickerPattern.Length + _flickerPattern.Length) % _flickerPattern.Length;
