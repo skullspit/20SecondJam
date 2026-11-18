@@ -245,6 +245,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (96)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -306,6 +310,10 @@ PrefabInstance:
     - target: {fileID: 1602527388384791224, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
       propertyPath: m_Name
       value: Fire (100)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -876,6 +884,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (101)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -942,6 +954,10 @@ PrefabInstance:
     - target: {fileID: 1602527388384791224, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
       propertyPath: m_Name
       value: Fire (97)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3390,6 +3406,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (102)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4614,6 +4634,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (105)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4936,6 +4960,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (98)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4997,6 +5025,10 @@ PrefabInstance:
     - target: {fileID: 1602527388384791224, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
       propertyPath: m_Name
       value: Fire (99)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7136,6 +7168,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (147)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8937,6 +8973,10 @@ PrefabInstance:
     - target: {fileID: 1602527388384791224, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
       propertyPath: m_Name
       value: Fire (148)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13133,6 +13173,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (104)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14610,6 +14654,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (103)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14854,13 +14902,21 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -4.7
       objectReference: {fileID: 0}
+    - target: {fileID: 5591499866581213992, guid: ee23df8f8f6a1b540a4f3515ea7d1566, type: 3}
+      propertyPath: m_TagString
+      value: indestructible
+      objectReference: {fileID: 0}
     - target: {fileID: 6517583268152051762, guid: ee23df8f8f6a1b540a4f3515ea7d1566, type: 3}
       propertyPath: m_Name
       value: Hazard Flood
       objectReference: {fileID: 0}
     - target: {fileID: 6517583268152051762, guid: ee23df8f8f6a1b540a4f3515ea7d1566, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6517583268152051762, guid: ee23df8f8f6a1b540a4f3515ea7d1566, type: 3}
+      propertyPath: m_TagString
+      value: indestructible
       objectReference: {fileID: 0}
     - target: {fileID: 6610179455329035414, guid: ee23df8f8f6a1b540a4f3515ea7d1566, type: 3}
       propertyPath: m_Size.x
@@ -15560,6 +15616,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fire (95)
       objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16103,6 +16163,10 @@ PrefabInstance:
     - target: {fileID: 1602527388384791224, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
       propertyPath: m_Name
       value: Fire (106)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16701,6 +16765,10 @@ PrefabInstance:
     - target: {fileID: 1602527388384791224, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
       propertyPath: m_Name
       value: Fire (107)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17563,6 +17631,10 @@ PrefabInstance:
     - target: {fileID: 1602527388384791224, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
       propertyPath: m_Name
       value: Fire (94)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3528362921866409106, guid: 69368fc73bccaf948ae0100c22c72607, type: 3}
+      propertyPath: _initializeImmediately
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18446,6 +18518,18 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+    - target: {fileID: 4920559170270471914, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingLayer
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4920559170270471914, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4920559170270471914, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 647241089
+      objectReference: {fileID: 0}
     - target: {fileID: 6113691910671396686, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_Name
       value: section1
@@ -18461,6 +18545,10 @@ PrefabInstance:
     - target: {fileID: 8217808879600084711, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8424005203352852444, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8670170988001925821, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_LocalPosition.x
