@@ -15,7 +15,13 @@ public class HUDManager : UIManager<HUDManager>
     [SerializeField] private Image _hazardFill;
     [SerializeField] private Image _playerFill;
     [SerializeField] private Image _goalImage;
-    
+
+    public override void Show(bool immediate = false)
+    {
+        base.Show(immediate);
+        _cgc.SetInteractableState(true);
+    }
+
     public void Initialize(Sprite hazardSprite, Gradient hazardColor, Sprite playerSprite, Gradient playerColor, Sprite goalSprite)
     {
         if (_hazardFill != null && hazardColor != null)
