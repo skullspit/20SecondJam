@@ -104,7 +104,9 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
             
             if (PauseUIManager.Instance.GameIsPaused)
                 PauseUIManager.Instance.ResumeGame(true);
-
+            
+            Pause.UnPauseTime();
+            
             // after the scene is loaded, check it for any changes
             CheckScene(sceneName);
             if (fadeIn)
