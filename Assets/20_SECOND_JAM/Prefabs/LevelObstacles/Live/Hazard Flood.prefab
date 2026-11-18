@@ -338,7 +338,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8033504926985639205, guid: 8dc54d2ee21f8b848b56269192356c81, type: 3}
       propertyPath: m_Name
-      value: Hazard Fire
+      value: Hazard Flood
+      objectReference: {fileID: 0}
+    - target: {fileID: 8033504926985639205, guid: 8dc54d2ee21f8b848b56269192356c81, type: 3}
+      propertyPath: m_TagString
+      value: indestructible
+      objectReference: {fileID: 0}
+    - target: {fileID: 8689513896158461503, guid: 8dc54d2ee21f8b848b56269192356c81, type: 3}
+      propertyPath: m_TagString
+      value: indestructible
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

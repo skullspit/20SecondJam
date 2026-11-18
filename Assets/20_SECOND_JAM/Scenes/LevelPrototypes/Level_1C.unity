@@ -20560,6 +20560,22 @@ PrefabInstance:
       propertyPath: m_SpriteSortPoint
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4920559170270471914, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingLayer
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4920559170270471914, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4920559170270471914, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 647241089
+      objectReference: {fileID: 0}
+    - target: {fileID: 4920559170270471914, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6113691910671396686, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_Name
       value: section1
@@ -20575,6 +20591,26 @@ PrefabInstance:
     - target: {fileID: 8217808879600084711, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8424005203352852444, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 5c5d8f98827264b4b9fbd0f9eeff225a, type: 3}
+    - target: {fileID: 8424005203352852444, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingLayer
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8424005203352852444, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8424005203352852444, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 647241089
+      objectReference: {fileID: 0}
+    - target: {fileID: 8424005203352852444, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8670170988001925821, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       propertyPath: m_LocalPosition.x
