@@ -1,5 +1,9 @@
 using Sirenix.OdinInspector;
+using System;
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
 
 [RequireComponent(typeof(DirectionSpriteSettings))]
 public class CarObstacle : LiveObstacle , IDirectionSpriteSwappable
@@ -11,6 +15,14 @@ public class CarObstacle : LiveObstacle , IDirectionSpriteSwappable
     public Vector3 LastPos => _lastPos;
     public DirectionSpriteSettings DirSpriteSettings => _dirSpriteSettings;
 
+    //audio
+    [SerializeField]
+    [FoldoutGroup("Audio")]
+    private EventReference _carSound;
+    [SerializeField]
+    [FoldoutGroup("Audio")]
+    private float _maxAudioPlayerDistance = 10f;
+
     //runtime
     private Vector3 _lastPos;
 
@@ -20,6 +32,16 @@ public class CarObstacle : LiveObstacle , IDirectionSpriteSwappable
         _dirSpriteSettings = GetComponent<DirectionSpriteSettings>();
     }
 
+    private void Start()
+    {
+        if (GameObject.FindWithTag("Player") != null)
+        {
+            if (Vector3.Distance(GameObject.FindWithTag("Player").transform.position, transform.position) <= _maxAudioPlayerDistance)
+            {
+                SFXManager.PlaySFX(_carSound);
+            }
+        }
+    }
 
     private void Update()
     {
