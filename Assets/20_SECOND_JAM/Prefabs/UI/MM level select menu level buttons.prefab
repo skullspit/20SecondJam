@@ -218,14 +218,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 566947225660045661, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
-      propertyPath: _levelToLoad.m_SceneName
-      value: Level_3
-      objectReference: {fileID: 0}
-    - target: {fileID: 566947225660045661, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
-      propertyPath: _levelToLoad.m_SceneAsset
-      value: 
-      objectReference: {fileID: 102900000, guid: f4050689f1c2412459d399c6a89ff90e, type: 3}
     - target: {fileID: 1162961998921017434, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
       propertyPath: m_text
       value: close
@@ -470,14 +462,6 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
-    - target: {fileID: 4657351672053862368, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
-      propertyPath: _levelToLoad.m_SceneName
-      value: Level_3
-      objectReference: {fileID: 0}
-    - target: {fileID: 4657351672053862368, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
-      propertyPath: _levelToLoad.m_SceneAsset
-      value: 
-      objectReference: {fileID: 102900000, guid: f4050689f1c2412459d399c6a89ff90e, type: 3}
     - target: {fileID: 5439117328996427327, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
