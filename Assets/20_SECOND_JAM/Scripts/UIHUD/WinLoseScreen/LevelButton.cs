@@ -10,5 +10,6 @@ public class LevelButton : SimpleButton
     {
         base.OnInteract();
         SceneTransitionManager.Instance.LoadSceneAsync(_levelToLoad);
+        Pause.UnPauseTime();
     }
 }

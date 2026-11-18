@@ -144,6 +144,7 @@ GameObject:
   - component: {fileID: 273190427}
   - component: {fileID: 273190432}
   - component: {fileID: 273190431}
+  - component: {fileID: 273190433}
   m_Layer: 5
   m_Name: MainMenuCanvas
   m_TagString: Untagged
@@ -264,6 +265,18 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &273190433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 273190426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5dbe3d7085d7934480f422a37a0762a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AutoCameraAssignment
 --- !u!1 &351077060
 GameObject:
   m_ObjectHideFlags: 0
@@ -5949,34 +5962,6 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5655709976696726281, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655709976696726281, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655709976696726281, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 2060016368}
-    - target: {fileID: 5655709976696726281, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655709976696726281, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Hide
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655709976696726281, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: MainMenuLevelSelectUIManager, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655709976696726281, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 5873796676505293078, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -6121,14 +6106,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MainMenuLevelSelectCanvas
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 2524764705457377860, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8535232747684268139, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2060016368}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
 --- !u!1001 &1489789889
 PrefabInstance:
@@ -6686,27 +6667,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1813338265}
   m_CullTransparentMesh: 1
---- !u!1 &2060016362 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8535232747684268139, guid: abab47e3d4180db4084cfb8bb6e0aaf1, type: 3}
-  m_PrefabInstance: {fileID: 1172025592}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2060016368
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2060016362}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68b3db7c88fe48547becf8177d4925d3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenuLevelSelectUIManager
-  _showHideSpeedOverride: 0
-  _showHideSpeedOverrideVal: 0.5
-  _visibleOnAwake: 0
-  _blockOverworldInteractions: 1
 --- !u!1 &2092759340
 GameObject:
   m_ObjectHideFlags: 0

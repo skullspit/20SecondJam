@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 [RequireComponent(typeof(CanvasGroup))]
 public abstract class GenericUIManagerBase : MonoBehaviour
 {
-    private const string MAIN_MENU_SCENE_NAME = "MainMenu";
+    public const string MAIN_MENU_SCENE_NAME = "MainMenu";
 
     protected const float DEFAULT_SHOW_HIDE_SPEED = 0.5f;
 

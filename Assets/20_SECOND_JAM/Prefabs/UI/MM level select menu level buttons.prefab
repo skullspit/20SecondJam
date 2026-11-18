@@ -462,6 +462,26 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 4620403919287233816, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4620403919287233816, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4620403919287233816, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4620403919287233816, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4620403919287233816, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5439117328996427327, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -621,6 +641,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 4780418626713432960, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
+    - {fileID: 2464153048145082418, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1334591860814147216, guid: 32dc4205517c2a248ac8126df10ec236, type: 3}
       insertIndex: -1

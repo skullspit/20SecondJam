@@ -25,7 +25,12 @@ public class UISystemsManager : GenericSingleton<UISystemsManager>
         GenericUIManagerBase[] uiManagers =
             FindObjectsByType<GenericUIManagerBase>(FindObjectsSortMode.None);
         if (NO_UI_SCENE_NAMES.Contains(sceneName))
+        {
+            foreach (GenericUIManagerBase ui in uiManagers)
+                    ui.Hide(true);
+            MainMenuController.Instance.Show();
             return;
+        }
 
         foreach (GenericUIManagerBase ui in uiManagers)
             if (ui.VisibleOnAwake)

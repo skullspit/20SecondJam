@@ -1585,6 +1585,7 @@ GameObject:
   - component: {fileID: 2715904719650348594}
   - component: {fileID: 1359562034893857811}
   - component: {fileID: 630762139604079798}
+  - component: {fileID: 7879031484406756103}
   m_Layer: 5
   m_Name: MainMenuLevelSelectCanvas
   m_TagString: Untagged
@@ -1693,6 +1694,22 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &7879031484406756103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8535232747684268139}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68b3db7c88fe48547becf8177d4925d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MainMenuLevelSelectUIManager
+  _showHideSpeedOverride: 0
+  _showHideSpeedOverrideVal: 0.5
+  _visibleOnAwake: 0
+  _blockOverworldInteractions: 1
 --- !u!1 &8702887336006237852
 GameObject:
   m_ObjectHideFlags: 0
@@ -2094,6 +2111,34 @@ PrefabInstance:
       propertyPath: m_Colors.m_HighlightedColor.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7879031484406756103}
+    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Hide
+      objectReference: {fileID: 0}
+    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MainMenuLevelSelectUIManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 3818553718311748209, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -2302,7 +2347,8 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4742821215913487276, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
