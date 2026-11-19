@@ -16,7 +16,7 @@ public class MusicManager : MonoBehaviour
     {
         FMODUnity.RuntimeManager.StudioSystem.setParameterByName("MusicVolume", 1f);
         FMODUnity.RuntimeManager.StudioSystem.setParameterByName("ApplauseVolume", 0f);
-        FMODUnity.RuntimeManager.StudioSystem.setParameterByName("SongType", 1);
+        FMODUnity.RuntimeManager.StudioSystem.setParameterByName("SongType", 0);
     }
 
     private void Update()
@@ -51,27 +51,15 @@ public class MusicManager : MonoBehaviour
         int songvalue;
         if (musicValue < 0 || musicValue > 3)
         {
-            songvalue = 1;
+            songvalue = 0;
         }
         else
         {
             songvalue = musicValue;
         }
-        _currentCoro = StartCoroutine(FadeMusicCoro(songvalue));
-    }
-
-    private IEnumerator FadeMusicCoro(int upcomingMusic)
-    {
-        float currentValue = 1f;
-        float setValue = 0f;
-        while(currentValue != setValue)
-        {
-            currentValue = Mathf.MoveTowards(currentValue, setValue, 0.05f);
-            FMODUnity.RuntimeManager.StudioSystem.setParameterByName("MusicVolume", currentValue);
-            yield return new WaitForSeconds(0.02f);
-        }
+        FMODUnity.RuntimeManager.StudioSystem.setParameterByName("MusicVolume", 0);
         eventEmitter.Stop();
-        FMODUnity.RuntimeManager.StudioSystem.setParameterByName("SongType", upcomingMusic);
+        FMODUnity.RuntimeManager.StudioSystem.setParameterByName("SongType", songvalue);
         FMODUnity.RuntimeManager.StudioSystem.setParameterByName("MusicVolume", 1f);
         eventEmitter.Play();
     }
