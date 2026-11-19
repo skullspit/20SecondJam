@@ -5488,7 +5488,7 @@ Light:
   serializedVersion: 12
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 2
+  m_Intensity: 3.5
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -5531,7 +5531,7 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 5000
+  m_ColorTemperature: 4383
   m_UseColorTemperature: 1
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
@@ -5550,13 +5550,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410087039}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalRotation: {x: 0.50926936, y: 0.083703354, z: -0.12670496, w: 0.84710354}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_LocalEulerAnglesHint: {x: 62.131, y: 1.564, z: -16.072}
 --- !u!114 &410087042
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11376,7 +11376,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ad664786470f8e2468ca92e770ec6bd7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8
+      value: 8.13
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ad664786470f8e2468ca92e770ec6bd7, type: 3}
       propertyPath: m_LocalRotation.w
@@ -20436,7 +20436,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7250811866410878802, guid: f4510651ac032f744a99d4f713341322, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -24.48
+      value: -24.28
       objectReference: {fileID: 0}
     - target: {fileID: 7250811866410878802, guid: f4510651ac032f744a99d4f713341322, type: 3}
       propertyPath: m_LocalRotation.w
@@ -27250,7 +27250,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1666969316882335709, guid: 813257c890095a749883662a8c62f56b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.5
+      value: 4.56
       objectReference: {fileID: 0}
     - target: {fileID: 1666969316882335709, guid: 813257c890095a749883662a8c62f56b, type: 3}
       propertyPath: m_LocalPosition.y
