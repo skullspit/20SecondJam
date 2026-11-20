@@ -36,7 +36,7 @@ public class CarObstacle : LiveObstacle , IDirectionSpriteSwappable
     {
         if (GameObject.FindWithTag("Player") != null)
         {
-            if (Vector3.Distance(GameObject.FindWithTag("Player").transform.position, transform.position) <= _maxAudioPlayerDistance)
+            if (Vector3.Distance(GameObject.FindWithTag("Player").transform.position + new Vector3(0, 0, 2f), transform.position) <= _maxAudioPlayerDistance)
             {
                 SFXManager.PlaySFX(_carSound);
             }
