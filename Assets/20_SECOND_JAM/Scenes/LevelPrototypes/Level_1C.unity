@@ -5684,7 +5684,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _movementSpeed
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _moveDir._simpleDir
@@ -17711,7 +17711,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _movementSpeed
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _moveDir._simpleDir
@@ -25722,7 +25722,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _movementSpeed
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _moveDir._simpleDir
@@ -34746,7 +34746,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _movementSpeed
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -35866,7 +35866,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _movementSpeed
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _moveDir.IsSimpleDir
@@ -37281,7 +37281,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _movementSpeed
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _moveDir._simpleDir
@@ -42925,7 +42925,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _movementSpeed
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6165083698011609333, guid: 4afa4249e9365af45af976bb9cdcd3a8, type: 3}
       propertyPath: _moveDir._simpleDir
