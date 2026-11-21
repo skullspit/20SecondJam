@@ -1358,6 +1358,62 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SceneMusicChange
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: ToggleApplause
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MusicManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: MusicManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 3414451216652158478, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 3778503129819242764, guid: f05e7abd4844377459ae4aa8c4e84b90, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1593,9 +1649,41 @@ PrefabInstance:
     m_TransformParent: {fileID: 7235899709753679544}
     m_Modifications:
     - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: ToggleApplause
+      objectReference: {fileID: 0}
+    - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: MusicManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_IntArgument
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 288509706029202051, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 531959866002115784, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -1760,18 +1848,146 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4308070883850073149, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4308070883850073149, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: f4050689f1c2412459d399c6a89ff90e, type: 3}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SceneMusicChange
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: ToggleApplause
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MusicManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: MusicManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 4363044133663553679, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: ToggleApplause
+      objectReference: {fileID: 0}
+    - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: MusicManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_IntArgument
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4863027609800592446, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 5742234297340195702, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
       propertyPath: m_Name
       value: PauseCanvas
       objectReference: {fileID: 0}
     - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 9053672687049696542}
+    - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: ToggleApplause
+      objectReference: {fileID: 0}
+    - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: MusicManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_IntArgument
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5742429291679354502, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 6105848505702066564, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1872,6 +2088,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8986185870522286720, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8986185870522286720, guid: 15b1366d224749b45a0b4e146e1bd1cd, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: f4050689f1c2412459d399c6a89ff90e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

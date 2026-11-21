@@ -73,7 +73,7 @@ Material:
     - _speed: 1
     m_Colors:
     - White: {r: 1, g: 1, b: 1, a: 1}
-    - _GlowColor: {r: 0, g: 0.80698067, b: 25.688932, a: 1}
+    - _GlowColor: {r: 0, g: 6.023519, b: 191.74904, a: 1}
     - _Speed: {r: 0, g: 0, b: 0, a: 0}
     - _glowColor: {r: 2.1922843, g: 6.8190694, b: 7.377212, a: 1}
     - _speed: {r: 1, g: 0, b: 0, a: 0}
