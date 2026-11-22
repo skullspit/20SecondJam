@@ -8,31 +8,32 @@ using UnityEngine.SceneManagement;
 
 public class WinLoseUIManager : UIManager<WinLoseUIManager>
 {
-    [SerializeField] private DeadAlienFeedback[] _alienFeedbacks;
     [SerializeField] private SceneField _finalLevel;
     [SerializeField] private TextMeshProUGUI _nextLevelButtonText;
     [SerializeField] private string _finishGameButtonText = "Take off!";
     
     [Title("Lose")]
+    [SerializeField] private AlienFeedback[] _alienFeedbacksLoser;
     [SerializeField] private MMF_Player _loseBanner;
     [SerializeField] private GameObject[] _loseSetActiveObjs;
     [Title("Win")]
+    [SerializeField] private AlienFeedback[] _alienFeedbacksWinner;
     [SerializeField] private MMF_Player _winBanner;
     [SerializeField] private LevelButton _nextLevelButton;
     [SerializeField] private GameObject[] _winSetActiveObjs;
 
     //runtime
-    private DeadAlienFeedback _activeDeadAlien;
+    private (AlienFeedback, AlienFeedback) _activeAlien;
 
     public void InitializeWinLose(AlienName player, SceneField level)
     {
         _nextLevelButton?.SetLevelToLoad(level);
-        _activeDeadAlien = player switch
+        _activeAlien = player switch
         {
-            AlienName.PLORPO => _alienFeedbacks[0],
-            AlienName.BLORBO => _alienFeedbacks[1],
-            AlienName.GLORGO => _alienFeedbacks[2],
-            _ => _activeDeadAlien
+            AlienName.PLORPO => (_alienFeedbacksLoser[0], _alienFeedbacksWinner[0]),
+            AlienName.BLORBO => (_alienFeedbacksLoser[1], _alienFeedbacksWinner[1]),
+            AlienName.GLORGO => (_alienFeedbacksLoser[2], _alienFeedbacksWinner[2]),
+            _ => _activeAlien
         };
         if (_finalLevel != null && SceneManager.GetActiveScene().name == _finalLevel.SceneName)
             _nextLevelButtonText.text = _finishGameButtonText;
@@ -44,6 +45,7 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         _winSetActiveObjs?.ForEach(i => i?.SetActive(true));
 
         DOVirtual.DelayedCall(0.05f, _winBanner.PlayFeedbacks, ignoreTimeScale: true);
+        ShowAlienFeedback(_activeAlien.Item2, _alienFeedbacksWinner);
         Show();
         
         ScreenBlurManager.Instance.BlurScreen();
@@ -56,14 +58,14 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         _winSetActiveObjs?.ForEach(i => i?.SetActive(false));
         
         DOVirtual.DelayedCall(0.05f, _loseBanner.PlayFeedbacks, ignoreTimeScale: true);
-        ShowAlienDeath(_activeDeadAlien);
+        ShowAlienFeedback(_activeAlien.Item1, _alienFeedbacksLoser);
         Show();
         
         ScreenBlurManager.Instance.BlurScreen();
         DOVirtual.DelayedCall(0.05f, Pause.PauseTime, ignoreTimeScale: true);
     }
 
-    private void ShowAlienDeath(DeadAlienFeedback active) => _alienFeedbacks.ForEach(i =>
+    private void ShowAlienFeedback(AlienFeedback active, AlienFeedback[] list) => list.ForEach(i =>
     {
         if (i != null && i == active)
             i.Show();
