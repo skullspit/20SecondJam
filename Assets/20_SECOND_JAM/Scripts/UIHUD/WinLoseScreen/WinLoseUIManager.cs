@@ -2,12 +2,16 @@ using DG.Tweening;
 using MoreMountains.Feedbacks;
 using Sirenix.OdinInspector;
 using Sirenix.Utilities;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class WinLoseUIManager : UIManager<WinLoseUIManager>
 {
     [SerializeField] private DeadAlienFeedback[] _alienFeedbacks;
+    [SerializeField] private SceneField _finalLevel;
+    [SerializeField] private TextMeshProUGUI _nextLevelButtonText;
+    [SerializeField] private string _finishGameButtonText = "Take off!";
     
     [Title("Lose")]
     [SerializeField] private MMF_Player _loseBanner;
@@ -30,6 +34,8 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
             AlienName.GLORGO => _alienFeedbacks[2],
             _ => _activeDeadAlien
         };
+        if (_finalLevel != null && SceneManager.GetActiveScene().name == _finalLevel.SceneName)
+            _nextLevelButtonText.text = _finishGameButtonText;
     }
     
     public void SetWinScreen()

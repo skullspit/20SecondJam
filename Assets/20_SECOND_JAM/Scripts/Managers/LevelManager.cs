@@ -31,7 +31,11 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private Gradient _hazardColor;
     [BoxGroup("Setup")]
     [SerializeField] private SceneField _nextLevel;
-    
+
+    [BoxGroup("Debug")]
+    [SerializeField] private bool _useDebugStartPos;
+    [BoxGroup("Debug")]
+    [SerializeField] private Transform _debugStartPosition;
     //runtime 
     private PlayerStateManager _player;
     private Vector3 _hazardInitPos;
@@ -41,7 +45,13 @@ public class LevelManager : MonoBehaviour
     private void Start()
     {
         GameRoomManager.Instance.RegisterCurrentLevelManager(this);
-        _player = GameRoomManager.Instance.InitializeGameRoom(_startPosition, _levelPlayer);
+
+        Transform startPos = _useDebugStartPos ?
+            _debugStartPosition 
+                ? _debugStartPosition : _startPosition 
+            : _startPosition;
+        
+        _player = GameRoomManager.Instance.InitializeGameRoom(startPos, _levelPlayer);
         HUDManager.Instance.Initialize(_hazardIcon, _hazardColor, _playerIcon, _playerColor, _winConditionSprite);
         if (_hazard == null)
             return;
