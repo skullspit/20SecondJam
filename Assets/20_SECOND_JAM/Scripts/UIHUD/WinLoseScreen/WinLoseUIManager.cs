@@ -30,8 +30,8 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         _nextLevelButton?.SetLevelToLoad(level);
         _activeAlien = player switch
         {
-            AlienName.PLORPO => (_alienFeedbacksLoser[0], _alienFeedbacksWinner[0]),
-            AlienName.BLORBO => (_alienFeedbacksLoser[1], _alienFeedbacksWinner[1]),
+            AlienName.BLORBO => (_alienFeedbacksLoser[0], _alienFeedbacksWinner[0]),
+            AlienName.PLORPO => (_alienFeedbacksLoser[1], _alienFeedbacksWinner[1]),
             AlienName.GLORGO => (_alienFeedbacksLoser[2], _alienFeedbacksWinner[2]),
             _ => _activeAlien
         };

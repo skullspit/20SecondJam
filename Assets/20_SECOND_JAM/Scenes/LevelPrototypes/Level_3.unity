@@ -5283,7 +5283,7 @@ MonoBehaviour:
   _nextLevel:
     m_SceneAsset: {fileID: 102900000, guid: 6819c0847dc222e40a01a993896b7694, type: 3}
     m_SceneName: OutroCG
-  _useDebugStartPos: 1
+  _useDebugStartPos: 0
   _debugStartPosition: {fileID: 1438053725}
 --- !u!1001 &565924222
 PrefabInstance:
