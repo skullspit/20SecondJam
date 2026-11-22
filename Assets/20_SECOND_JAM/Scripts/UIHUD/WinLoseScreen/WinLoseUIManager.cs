@@ -5,14 +5,20 @@ using Sirenix.Utilities;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class WinLoseUIManager : UIManager<WinLoseUIManager>
 {
+    private const string DEATH_COUNTER_PREFIX = "X ";
+    
     [SerializeField] private SceneField _finalLevel;
     [SerializeField] private TextMeshProUGUI _nextLevelButtonText;
+    [SerializeField] private TextMeshProUGUI _deathCounter;
+    [SerializeField] private Image _deathIcon;
     [SerializeField] private string _finishGameButtonText = "Take off!";
     
     [Title("Lose")]
+    [SerializeField] private Sprite[] _deathSprites;
     [SerializeField] private AlienFeedback[] _alienFeedbacksLoser;
     [SerializeField] private MMF_Player _loseBanner;
     [SerializeField] private GameObject[] _loseSetActiveObjs;
@@ -24,9 +30,17 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
 
     //runtime
     private (AlienFeedback, AlienFeedback) _activeAlien;
-
+    private int _deathCount = 0;
+    private string _levelName;
+    
+    
     public void InitializeWinLose(AlienName player, SceneField level)
     {
+        string currentSceneName = SceneManager.GetActiveScene().name;
+        if (currentSceneName == _levelName)
+            return;
+        _levelName = currentSceneName;
+        _deathCount = 0;
         _nextLevelButton?.SetLevelToLoad(level);
         _activeAlien = player switch
         {
@@ -35,12 +49,20 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
             AlienName.GLORGO => (_alienFeedbacksLoser[2], _alienFeedbacksWinner[2]),
             _ => _activeAlien
         };
-        if (_finalLevel != null && SceneManager.GetActiveScene().name == _finalLevel.SceneName)
+        _deathIcon.sprite = player switch
+        {
+            AlienName.BLORBO => _deathSprites[0],
+            AlienName.PLORPO => _deathSprites[1],
+            AlienName.GLORGO => _deathSprites[2],
+            _ => _deathIcon.sprite
+        };
+        if (_finalLevel != null && currentSceneName == _finalLevel.SceneName)
             _nextLevelButtonText.text = _finishGameButtonText;
     }
     
     public void SetWinScreen()
     {
+        SetDeathCounter();
         _loseSetActiveObjs?.ForEach(i => i?.SetActive(false));
         _winSetActiveObjs?.ForEach(i => i?.SetActive(true));
 
@@ -54,6 +76,8 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
 
     public void SetLoseScreen()
     {
+        _deathCount++;
+        SetDeathCounter();
         _loseSetActiveObjs?.ForEach(i => i?.SetActive(true));
         _winSetActiveObjs?.ForEach(i => i?.SetActive(false));
         
@@ -64,6 +88,8 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         ScreenBlurManager.Instance.BlurScreen();
         DOVirtual.DelayedCall(0.05f, Pause.PauseTime, ignoreTimeScale: true);
     }
+
+    private void SetDeathCounter() => _deathCounter.text = DEATH_COUNTER_PREFIX + _deathCount;
 
     private void ShowAlienFeedback(AlienFeedback active, AlienFeedback[] list) => list.ForEach(i =>
     {
