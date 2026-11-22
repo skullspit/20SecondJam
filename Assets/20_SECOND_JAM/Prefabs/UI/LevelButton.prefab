@@ -10,7 +10,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1535511642371895574, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
       propertyPath: m_Name
-      value: Level 1 Variant
+      value: LevelButton
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+      propertyPath: m_Colors.m_HighlightedColor.b
+      value: 0.78431374
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+      propertyPath: m_Colors.m_HighlightedColor.g
+      value: 0.5254902
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+      propertyPath: m_Colors.m_HighlightedColor.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8602910419371140156, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
       propertyPath: m_Pivot.x
@@ -123,5 +135,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelButton
   _button: {fileID: 0}
   _levelToLoad:
-    m_SceneAsset: {fileID: 102900000, guid: 99c9720ab356a0642a771bea13969a05, type: 3}
-    m_SceneName: Level_1
+    m_SceneAsset: {fileID: 102900000, guid: f4050689f1c2412459d399c6a89ff90e, type: 3}
+    m_SceneName: Level_3

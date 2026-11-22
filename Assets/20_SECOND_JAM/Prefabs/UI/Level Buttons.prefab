@@ -148,17 +148,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1334591860814147216}
     m_Modifications:
-    - target: {fileID: 2932150520225831006, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.b
-      value: 0.6698113
-      objectReference: {fileID: 0}
-    - target: {fileID: 2932150520225831006, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.g
-      value: 0.47708258
-      objectReference: {fileID: 0}
-    - target: {fileID: 2932150520225831006, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.r
-      value: 0.5212945
+    - target: {fileID: 1886402271792874010, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.2000122
       objectReference: {fileID: 0}
     - target: {fileID: 3727984906616815452, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
       propertyPath: m_Pivot.x
@@ -244,14 +236,6 @@ PrefabInstance:
       propertyPath: m_text
       value: LEVEL 2
       objectReference: {fileID: 0}
-    - target: {fileID: 5765928175515951197, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
-      propertyPath: _levelToLoad.m_SceneName
-      value: Level_2B
-      objectReference: {fileID: 0}
-    - target: {fileID: 5765928175515951197, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
-      propertyPath: _levelToLoad.m_SceneAsset
-      value: 
-      objectReference: {fileID: 102900000, guid: b39e70ea34499614b8764abfebb7b052, type: 3}
     - target: {fileID: 5877444093763365494, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
       propertyPath: m_Name
       value: Level 2
@@ -278,17 +262,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: ButtonBase (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.b
-      value: 0.6415094
-      objectReference: {fileID: 0}
-    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.g
-      value: 0.6415094
-      objectReference: {fileID: 0}
-    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.r
-      value: 0.6415094
+    - target: {fileID: 6841534255508642170, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.2000122
       objectReference: {fileID: 0}
     - target: {fileID: 8602910419371140156, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
       propertyPath: m_Pivot.x
@@ -416,6 +392,10 @@ PrefabInstance:
     - target: {fileID: 1535511642371895574, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
       propertyPath: m_Name
       value: Replay
+      objectReference: {fileID: 0}
+    - target: {fileID: 6841534255508642170, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.2000122
       objectReference: {fileID: 0}
     - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
@@ -552,6 +532,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResetLevelButton
   _button: {fileID: 0}
+  _levelToLoad:
+    m_SceneAsset: {fileID: 0}
+    m_SceneName: 
 --- !u!1001 &6330515571458136320
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -560,6 +543,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1334591860814147216}
     m_Modifications:
+    - target: {fileID: 1886402271792874010, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.2000122
+      objectReference: {fileID: 0}
     - target: {fileID: 3727984906616815452, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -642,12 +629,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5765928175515951197, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
       propertyPath: _levelToLoad.m_SceneName
-      value: Level_1C
+      value: Level_3
       objectReference: {fileID: 0}
     - target: {fileID: 5765928175515951197, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
       propertyPath: _levelToLoad.m_SceneAsset
       value: 
-      objectReference: {fileID: 102900000, guid: 2b2d0918e97e9da4f838c7252dcdaf10, type: 3}
+      objectReference: {fileID: 102900000, guid: f4050689f1c2412459d399c6a89ff90e, type: 3}
     - target: {fileID: 5877444093763365494, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
       propertyPath: m_Name
       value: Level 1
@@ -670,17 +657,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1334591860814147216}
     m_Modifications:
-    - target: {fileID: 2932150520225831006, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.b
-      value: 0.93942
-      objectReference: {fileID: 0}
-    - target: {fileID: 2932150520225831006, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.g
-      value: 0.6933962
-      objectReference: {fileID: 0}
-    - target: {fileID: 2932150520225831006, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.r
-      value: 1
+    - target: {fileID: 1886402271792874010, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.2000122
       objectReference: {fileID: 0}
     - target: {fileID: 3727984906616815452, guid: ef56fb8ccc01d97479e1cad46e3f4991, type: 3}
       propertyPath: m_Pivot.x
@@ -800,17 +779,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: ButtonBase
       objectReference: {fileID: 0}
-    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.b
-      value: 0.6415094
-      objectReference: {fileID: 0}
-    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.g
-      value: 0.6415094
-      objectReference: {fileID: 0}
-    - target: {fileID: 7813407440526869310, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.r
-      value: 0.6415094
+    - target: {fileID: 6841534255508642170, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.2000122
       objectReference: {fileID: 0}
     - target: {fileID: 8602910419371140156, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
       propertyPath: m_Pivot.x

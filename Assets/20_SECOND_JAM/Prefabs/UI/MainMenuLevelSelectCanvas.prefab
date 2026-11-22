@@ -405,7 +405,7 @@ CanvasGroup:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8535232747684268139}
   m_Enabled: 1
-  m_Alpha: 0
+  m_Alpha: 1
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
@@ -729,28 +729,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2192352032279042818, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.b
-      value: 0
+      value: 0.78275865
       objectReference: {fileID: 0}
     - target: {fileID: 2192352032279042818, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.g
-      value: 0
+      value: 0.5235849
       objectReference: {fileID: 0}
     - target: {fileID: 2192352032279042818, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.r
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.b
-      value: 0
+    - target: {fileID: 2424455190700643772, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_1C
       objectReference: {fileID: 0}
-    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.g
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
-      propertyPath: m_Colors.m_HighlightedColor.r
-      value: 1
-      objectReference: {fileID: 0}
+    - target: {fileID: 2424455190700643772, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: 2b2d0918e97e9da4f838c7252dcdaf10, type: 3}
     - target: {fileID: 2801405027411319054, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -779,6 +775,14 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 3272043228405962500, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3272043228405962500, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: f4050689f1c2412459d399c6a89ff90e, type: 3}
     - target: {fileID: 3818553718311748209, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -945,11 +949,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6187109736708501255, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.b
-      value: 0
+      value: 0.78275865
       objectReference: {fileID: 0}
     - target: {fileID: 6187109736708501255, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.g
-      value: 0
+      value: 0.5235849
       objectReference: {fileID: 0}
     - target: {fileID: 6187109736708501255, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.r
@@ -957,16 +961,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6417844261316898239, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.b
-      value: 0
+      value: 0.78275865
       objectReference: {fileID: 0}
     - target: {fileID: 6417844261316898239, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.g
-      value: 0
+      value: 0.5235849
       objectReference: {fileID: 0}
     - target: {fileID: 6417844261316898239, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_Colors.m_HighlightedColor.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7411072251553637121, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: _levelToLoad.m_SceneName
+      value: Level_2B
+      objectReference: {fileID: 0}
+    - target: {fileID: 7411072251553637121, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
+      propertyPath: _levelToLoad.m_SceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: b39e70ea34499614b8764abfebb7b052, type: 3}
     - target: {fileID: 7854548493712263902, guid: ef2d57f185bfffd469db8a6276d36723, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
