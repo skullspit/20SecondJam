@@ -454,6 +454,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInputManager
   _pauseAction: {fileID: 1725517382906319620, guid: 09df170cdfe9863429a7dbfe2e5c778d, type: 3}
+  _retryButton: {fileID: -6204004171700965242, guid: 052faaac586de48259a63d0c4782560b, type: 3}
 --- !u!1 &2091822357298777538
 GameObject:
   m_ObjectHideFlags: 0

@@ -23,7 +23,7 @@ public class LevelButton : SimpleButton
 
     public void Interact() => OnInteract();
 
-    protected void PostLoadActions()
+    protected static void  PostLoadActions()
     {
         ScreenBlurManager.Instance.UnblurScreen(0);
         Pause.UnPauseTime();
