@@ -2,7 +2,7 @@ using MoreMountains.Feedbacks;
 using Sirenix.Utilities;
 using UnityEngine;
 
-public class DeadAlienFeedback : UIManager<DeadAlienFeedback>
+public class AlienFeedback : UIManager<AlienFeedback>
 {
     [SerializeField] private MMF_Player[] _playersToInitialize;
 

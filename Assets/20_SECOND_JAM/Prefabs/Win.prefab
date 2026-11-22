@@ -1,5 +1,37 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1364447161270701711
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 930117120784752505}
+  m_Layer: 0
+  m_Name: SparkleParent
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &930117120784752505
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1364447161270701711}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4127451966724162726}
+  m_Father: {fileID: 1319787626075103476}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5303974010518510189
 GameObject:
   m_ObjectHideFlags: 0
@@ -31,7 +63,7 @@ Transform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7957612483811612072}
-  - {fileID: 4127451966724162726}
+  - {fileID: 930117120784752505}
   m_Father: {fileID: 7009654943333345510}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &8150050104538193945
@@ -789,7 +821,7 @@ MonoBehaviour:
         Owner: {fileID: 8150050104538193945}
         DebugActive: 0
         Mode: 0
-        AnimateScaleTarget: {fileID: 4127451966724162726}
+        AnimateScaleTarget: {fileID: 930117120784752505}
         MovementMode: 0
         AnimateScaleDuration: 1
         AnimatePositionSpeed: 1
@@ -1299,11 +1331,11 @@ Transform:
   m_GameObject: {fileID: 6494835417371500351}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0.085999995}
-  m_LocalScale: {x: 0.72, y: 0.72, z: 0.72}
+  m_LocalPosition: {x: 0, y: 0, z: 0.08600044}
+  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 1319787626075103476}
+  m_Father: {fileID: 930117120784752505}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6353960841881064869
 SpriteRenderer:
@@ -1354,7 +1386,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 4a0aca3a5f2effb41b43cc0a1661d845, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 68e4dd23f1ffcfa4bbeeba2fe57cc829, type: 3}
   m_Color: {r: 1, g: 0.9827324, b: 0.36320752, a: 1}
   m_FlipX: 0
   m_FlipY: 0

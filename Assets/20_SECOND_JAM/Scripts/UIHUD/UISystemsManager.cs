@@ -5,7 +5,12 @@ public class UISystemsManager : GenericSingleton<UISystemsManager>
 {
     private static readonly string[] NO_UI_SCENE_NAMES =
     {
-        "MainMenu",
+        GenericUIManagerBase.MAIN_MENU_SCENE_NAME
+    };
+    public static readonly string[] NO_RESET_SCREENS =
+    {
+        GenericUIManagerBase.MAIN_MENU_SCENE_NAME,
+        "OutroCG"
     };
 
     private void OnEnable()

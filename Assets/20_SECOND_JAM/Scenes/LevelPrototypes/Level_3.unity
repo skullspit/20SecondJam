@@ -5283,6 +5283,8 @@ MonoBehaviour:
   _nextLevel:
     m_SceneAsset: {fileID: 102900000, guid: 6819c0847dc222e40a01a993896b7694, type: 3}
     m_SceneName: OutroCG
+  _useDebugStartPos: 0
+  _debugStartPosition: {fileID: 1438053725}
 --- !u!1001 &565924222
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13589,6 +13591,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1666969316882335709, guid: 813257c890095a749883662a8c62f56b, type: 3}
   m_PrefabInstance: {fileID: 1432140786}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1438053724
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1438053725}
+  m_Layer: 0
+  m_Name: DebugStart
+  m_TagString: Untagged
+  m_Icon: {fileID: 3936346786652291628, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1438053725
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438053724}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 6.97, y: 0, z: 42.12}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 184553334}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1454980922
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19748,6 +19781,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8670170988001925821, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1313712866}
+    - targetCorrespondingSourceObject: {fileID: 7687903891213029698, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1438053725}
     - targetCorrespondingSourceObject: {fileID: 7687903891213029698, guid: 47e3673bc4a92614094aae71ca63793c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 133999086}
