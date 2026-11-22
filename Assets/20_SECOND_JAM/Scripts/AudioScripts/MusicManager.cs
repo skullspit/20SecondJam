@@ -14,18 +14,11 @@ public class MusicManager : MonoBehaviour
     [SerializeField] private StudioEventEmitter eventEmitter;
     [SerializeField] private SceneField[] levelMusicChangeList;
 
-    private void Start()
-    {
-        FMODUnity.RuntimeManager.StudioSystem.setParameterByName("MusicVolume", 1f);
-        FMODUnity.RuntimeManager.StudioSystem.setParameterByName("ApplauseVolume", 0f);
-        FMODUnity.RuntimeManager.StudioSystem.setParameterByName("SongType", 0);
-    }
-
     private void Update()
     {
         if (_applauseValueSet != _applauseValueCurrent)
         {
-            float nextCurrentValue = Mathf.MoveTowards(_applauseValueCurrent, _applauseValueSet, 0.05f);
+            float nextCurrentValue = Mathf.MoveTowards(_applauseValueCurrent, _applauseValueSet, 0.04f);
             FMODUnity.RuntimeManager.StudioSystem.setParameterByName("ApplauseVolume", nextCurrentValue);
             _applauseValueCurrent = nextCurrentValue;
         }
