@@ -12,7 +12,7 @@ public class MusicManager : MonoBehaviour
 
     [SerializeField] private StudioEventEmitter eventEmitter;
 
-    private void Awake()
+    private void Start()
     {
         FMODUnity.RuntimeManager.StudioSystem.setParameterByName("MusicVolume", 1f);
         FMODUnity.RuntimeManager.StudioSystem.setParameterByName("ApplauseVolume", 0f);
