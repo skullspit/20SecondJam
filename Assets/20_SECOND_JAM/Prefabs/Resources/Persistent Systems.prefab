@@ -365,6 +365,50 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameRoomManager
   _playerCam: {fileID: 600886119568738020}
+--- !u!1 &1845713395537760678
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 143039774775253665}
+  - component: {fileID: 1513359045742150652}
+  m_Layer: 0
+  m_Name: UnfocusManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &143039774775253665
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1845713395537760678}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7235899709753679544}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1513359045742150652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1845713395537760678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bac416b27a07a94eae1d3d298da9870, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnfocusAudioManager
 --- !u!1 &1848896975795560032
 GameObject:
   m_ObjectHideFlags: 0
@@ -1268,6 +1312,7 @@ Transform:
   - {fileID: 7415004631065760285}
   - {fileID: 3401206042652630220}
   - {fileID: 8209195249820704386}
+  - {fileID: 143039774775253665}
   - {fileID: 2653412770640090627}
   - {fileID: 1424958426037243640}
   m_Father: {fileID: 0}
