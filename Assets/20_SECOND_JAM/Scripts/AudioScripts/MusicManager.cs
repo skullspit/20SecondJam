@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using FMOD.Studio;
 using FMODUnity;
+using UnityEngine.SceneManagement;
 
 public class MusicManager : MonoBehaviour
 {
@@ -11,6 +12,7 @@ public class MusicManager : MonoBehaviour
     private float _applauseValueCurrent = 0;
 
     [SerializeField] private StudioEventEmitter eventEmitter;
+    [SerializeField] private SceneField[] levelMusicChangeList;
 
     private void Start()
     {
@@ -38,6 +40,28 @@ public class MusicManager : MonoBehaviour
         else
         {
             _applauseValueSet = 0;
+        }
+    }
+
+    public void NextLevelMusicChange()
+    {
+        string currentSceneName = SceneManager.GetActiveScene().name;
+        switch (currentSceneName)
+        {
+            case "Level_1C":
+                //Next level is 2
+                SceneMusicChange(2);
+                break;
+            case "Level_2B":
+                //Next level is 3
+                SceneMusicChange(3);
+                break;
+            case "Level_3":
+                //Next level is ending CG, main menu music returns
+                SceneMusicChange(0);
+                break;
+            default:
+                break;
         }
     }
 
