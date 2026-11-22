@@ -1649,8 +1649,32 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1535511642371895574, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4316738895340756938}
   m_SourcePrefab: {fileID: 100100000, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+--- !u!1 &4460010511575023038 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1535511642371895574, guid: 90b174ad455cc2743a5752556338ae40, type: 3}
+  m_PrefabInstance: {fileID: 2930181282734427304}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4316738895340756938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4460010511575023038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f30143c2389186448636e303dc48daf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelButton
+  _button: {fileID: 0}
+  _levelToLoad:
+    m_SceneAsset: {fileID: 102900000, guid: 620c103e90b7b6a43828bf2803e45cc5, type: 3}
+    m_SceneName: MainMenu
 --- !u!224 &6902247088029821076 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8602910419371140156, guid: 90b174ad455cc2743a5752556338ae40, type: 3}

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class WinCGCanvas : UIManager<WinCGCanvas>
+public class WinCGCanvas : MonoBehaviour
 {
     
 }

@@ -55,7 +55,7 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
         }
     }
     
-    public Task LoadSceneAsync(string sceneName, float speed = 1, bool immediate = false, bool includeIcon = true, bool fadeIn= true)
+    public Task LoadSceneAsync(string sceneName, float speed = 1, bool immediate = false, bool includeIcon = true, bool fadeIn= true, Action postLoadAction = null)
     {
         // make sure we are transitioning to a valid scene name
         if (sceneName.IsNullOrWhitespace())
@@ -74,7 +74,7 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
         }
 
         _sceneTransitionCts = new CancellationTokenSource();
-        return LoadSceneRoutine(sceneName, this, speed, immediate, includeIcon, fadeIn);
+        return LoadSceneRoutine(sceneName, this, speed, immediate, includeIcon, fadeIn, postLoadAction);
     }
 
     public async void QuitGame(float speed = 1, bool immediate = false)
@@ -90,7 +90,7 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
         }
     }
 
-    private async Task LoadSceneRoutine(string sceneName, Object owner, float speed, bool immediate, bool includeIcon, bool fadeIn)
+    private async Task LoadSceneRoutine(string sceneName, Object owner, float speed, bool immediate, bool includeIcon, bool fadeIn, Action postLoadAction)
     {
         try
         {
@@ -109,6 +109,8 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
             
             // after the scene is loaded, check it for any changes
             CheckScene(sceneName);
+            postLoadAction?.Invoke();
+            
             if (fadeIn)
                 await FadeIn(speed, immediate, includeIcon: includeIcon);
 

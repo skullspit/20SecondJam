@@ -29,6 +29,8 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private Sprite _hazardIcon;
     [BoxGroup("Setup")]
     [SerializeField] private Gradient _hazardColor;
+    [BoxGroup("Setup")]
+    [SerializeField] private SceneField _nextLevel;
     
     //runtime 
     private PlayerStateManager _player;
@@ -46,7 +48,7 @@ public class LevelManager : MonoBehaviour
         _hazard.InitializeHazardSpeed(_winZone.position, _levelDuration);
         _hazardInitPos = _hazard.transform.position;
         _maxDist = Vector3.Distance(_winZone.position, _hazardInitPos);
-        WinLoseUIManager.Instance.InitializeWinLose(_alienName);
+        WinLoseUIManager.Instance.InitializeWinLose(_alienName, _nextLevel);
     }
 
     private void Update() => HUDManager.Instance.SetSlider(distanceFromGoal(_hazard.gameObject), distanceFromGoal(_player.gameObject));

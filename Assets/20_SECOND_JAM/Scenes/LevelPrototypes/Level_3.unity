@@ -5280,6 +5280,9 @@ MonoBehaviour:
     m_ColorSpace: 0
     m_NumColorKeys: 2
     m_NumAlphaKeys: 2
+  _nextLevel:
+    m_SceneAsset: {fileID: 102900000, guid: 6819c0847dc222e40a01a993896b7694, type: 3}
+    m_SceneName: OutroCG
 --- !u!1001 &565924222
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -6927,6 +6927,9 @@ MonoBehaviour:
     m_ColorSpace: 0
     m_NumColorKeys: 2
     m_NumAlphaKeys: 2
+  _nextLevel:
+    m_SceneAsset: {fileID: 102900000, guid: f4050689f1c2412459d399c6a89ff90e, type: 3}
+    m_SceneName: Level_3
 --- !u!1 &564276922
 GameObject:
   m_ObjectHideFlags: 0

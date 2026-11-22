@@ -26,6 +26,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/20_SECOND_JAM/Scenes/Gyms/ProgrammingGym.unity
     guid: ba165d6bfde12cf40a5963c001400f5c
+  - enabled: 1
+    path: Assets/20_SECOND_JAM/Scenes/OutroCG.unity
+    guid: 6819c0847dc222e40a01a993896b7694
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

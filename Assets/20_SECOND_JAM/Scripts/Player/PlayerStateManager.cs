@@ -25,7 +25,7 @@ public class PlayerStateManager : MonoBehaviour
 
     public void WinPlayer()
     {
-        _pMovementCon.WinSound();
+        _pMovementCon?.WinSound();
         _pMovementCon?.SetCanMove(false);
     }
     public void KillPlayer()
