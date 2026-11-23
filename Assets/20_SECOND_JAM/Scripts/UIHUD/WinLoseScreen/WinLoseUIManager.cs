@@ -10,6 +10,7 @@ using UnityEngine.UI;
 public class WinLoseUIManager : UIManager<WinLoseUIManager>
 {
     private const string DEATH_COUNTER_PREFIX = "X ";
+    private const string NEXT_LEVEL_BUTTON_TEXT = "Next Level";
     
     [SerializeField] private SceneField _finalLevel;
     [SerializeField] private TextMeshProUGUI _nextLevelButtonText;
@@ -58,6 +59,8 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         };
         if (_finalLevel != null && currentSceneName == _finalLevel.SceneName)
             _nextLevelButtonText.text = _finishGameButtonText;
+        else
+            _nextLevelButtonText.text = NEXT_LEVEL_BUTTON_TEXT;
     }
     
     public void SetWinScreen()
