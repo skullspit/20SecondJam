@@ -382,7 +382,7 @@ MonoBehaviour:
         DebugActive: 0
         AnimatePositionTarget: {fileID: 4939064017335066234}
         Mode: 0
-        Space: 0
+        Space: 2
         RandomizeRemap: 0
         MovementMode: 0
         AnimatePositionDuration: 5.5
@@ -679,7 +679,7 @@ MonoBehaviour:
         DebugActive: 0
         AnimatePositionTarget: {fileID: 4939064017335066234}
         Mode: 0
-        Space: 3
+        Space: 2
         RandomizeRemap: 0
         MovementMode: 0
         AnimatePositionDuration: 2
@@ -1148,7 +1148,7 @@ MonoBehaviour:
         DebugActive: 0
         AnimatePositionTarget: {fileID: 2709670971150198720}
         Mode: 0
-        Space: 0
+        Space: 2
         RandomizeRemap: 0
         MovementMode: 0
         AnimatePositionDuration: 2.5
