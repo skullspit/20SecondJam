@@ -7,7 +7,7 @@ public class HazardObstacle : LiveObstacle
     protected LiveObstacleSettingSO _settings;
     
     protected override LiveObstacleSettingSO _liveData => _settings;
-    private void SetSpeed(float speed) => _movementSpeed = speed;
+    private void SetSpeed(float speed) => _moveSpeed = speed;
 
     public void InitializeHazardSpeed(Vector3 winPos, float levelDur)
     {

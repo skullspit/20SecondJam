@@ -7,7 +7,7 @@ public class ObstacleTriggerPoint : MonoBehaviour, IInteractable
     [SerializeField]
     private Obstacle[] _controlledObstacles;
 
-    private void Awake()
+    private void Start()
     {
         _controlledObstacles.ForEach(i => i.Lock());
     }

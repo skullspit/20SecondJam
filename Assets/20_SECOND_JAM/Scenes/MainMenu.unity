@@ -17566,7 +17566,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuPlayButton
   _button: {fileID: 0}
-  _sharedLevelButton: {fileID: 0}
+  _sharedLevelButton: {fileID: 81410865}
 --- !u!114 &1074982889
 MonoBehaviour:
   m_ObjectHideFlags: 0

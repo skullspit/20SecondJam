@@ -45,7 +45,7 @@ public class LiveObstacle : Obstacle
     }
     
     protected void InitializeMovement() => InitializeMovement(_moveDirection);
-    public void OverrideMoveDir(MoveDirection moveDir) => _moveDir = moveDir;
+    public void OverrideMoveDir(MoveDirection moveDir) => _moveDirection = moveDir;
 
     //collision events
     public override void CollisionWithPlayer()

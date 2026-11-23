@@ -18,10 +18,12 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
     
     protected virtual void Awake()
     {
-        _locked = _baseData.Locked;
+        bool initializeImmediately = _baseData && _baseData.InitializeImmediately;
+        
         _collider = GetComponent<Collider>();
-        _initializationObjects?.ForEach(i => i.SetActive(_baseData.InitializeImmediately));
-        _initialized = _baseData.InitializeImmediately;
+        _initializationObjects?.ForEach(i => i.SetActive(initializeImmediately));
+        _locked = _baseData && _baseData.Locked;
+        _initialized = initializeImmediately;
     }
 
     protected virtual void PlayAudio()

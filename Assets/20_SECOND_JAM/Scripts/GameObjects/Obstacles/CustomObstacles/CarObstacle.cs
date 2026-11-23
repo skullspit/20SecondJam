@@ -23,7 +23,7 @@ public class CarObstacle : LiveObstacle
     {
         base.InitializeObject();
         _feedbackPlayer.PlayFeedbacks();
-        _dirSpriteAnimator.SetDir(_moveDir.MoveDir);
+        _dirSpriteAnimator.SetDir(_moveDirection.MoveDir);
         PlayAudio();
     }
 }
