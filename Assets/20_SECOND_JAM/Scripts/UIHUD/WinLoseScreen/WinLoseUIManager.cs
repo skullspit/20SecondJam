@@ -62,7 +62,6 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
     
     public void SetWinScreen()
     {
-        _deathCount = 0;
         SetDeathCounter();
         _loseSetActiveObjs?.ForEach(i => i?.SetActive(false));
         _winSetActiveObjs?.ForEach(i => i?.SetActive(true));
@@ -73,6 +72,7 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
         
         ScreenBlurManager.Instance.BlurScreen();
         DOVirtual.DelayedCall(0.05f, Pause.PauseTime, ignoreTimeScale: true);
+        _deathCount = 0;
     }
 
     public void SetLoseScreen()
