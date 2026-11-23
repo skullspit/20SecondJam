@@ -84,6 +84,7 @@ MonoBehaviour:
   _initializeImmediately: 0
   _initializationObjects: []
   _locked: 0
+  _liveObstacleSetting: {fileID: 0}
 --- !u!1 &575511273577568616
 GameObject:
   m_ObjectHideFlags: 0
@@ -156,6 +157,7 @@ MonoBehaviour:
   _initializeImmediately: 0
   _initializationObjects: []
   _locked: 0
+  _liveObstacleSetting: {fileID: 0}
 --- !u!1 &2729894311430362390
 GameObject:
   m_ObjectHideFlags: 0
@@ -536,6 +538,7 @@ MonoBehaviour:
   _initializeImmediately: 0
   _initializationObjects: []
   _locked: 0
+  _liveObstacleSetting: {fileID: 0}
 --- !u!1 &9051431962798062865
 GameObject:
   m_ObjectHideFlags: 0
@@ -1039,6 +1042,7 @@ MonoBehaviour:
   _initializeImmediately: 0
   _initializationObjects: []
   _locked: 0
+  _meteorSettings: {fileID: 11400000, guid: 5f55114367520534d8c82ebd387b07cd, type: 2}
   _radius: 1
   _shadowFadeTime: 2.5
   _meteorDropTime: 1

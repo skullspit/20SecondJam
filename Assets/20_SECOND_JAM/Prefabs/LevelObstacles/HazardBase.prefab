@@ -215,8 +215,10 @@ MonoBehaviour:
   _initializationObjects: []
   _locked: 0
   _moveImmediately: 1
+  _useSOMovementSettings: 1
   _movementSpeed: 1
   _moveDir:
     IsSimpleDir: 1
     _simpleDir: 1
     CustomMoveDir: {x: 0, y: 0, z: 0}
+  _settings: {fileID: 11400000, guid: f045a83ba6bfe1046a7b8a32c0436309, type: 2}

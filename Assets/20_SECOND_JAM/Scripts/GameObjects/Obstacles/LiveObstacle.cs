@@ -20,12 +20,13 @@ public class LiveObstacle : Obstacle
     [SerializeField, FoldoutGroup("Movement"), HideLabel, HideIf(nameof(_useSOMovementSettings))]
     protected MoveDirection _moveDir;
 
-    protected float _moveSpeed => _useSOMovementSettings && _liveData != null ? _liveData.MovementSpeed : _movementSpeed;
-    protected MoveDirection _moveDirection => _useSOMovementSettings && _liveData != null && !_extenalOverride ? _liveData.MoveDir : _moveDir;
+    protected float _moveSpeed => _useSOMovementSettings && _liveData != null && !_externalSpeedOverride ? _liveData.MovementSpeed : _movementSpeed;
+    protected MoveDirection _moveDirection => _useSOMovementSettings && _liveData != null && !_externalDirectionOverride ? _liveData.MoveDir : _moveDir;
     
     //setup
     private Rigidbody _rb;
-    private bool _extenalOverride = false;
+    protected bool _externalDirectionOverride = false;
+    protected bool _externalSpeedOverride = false;
 
     protected override void Awake()
     {
@@ -49,7 +50,7 @@ public class LiveObstacle : Obstacle
     protected void InitializeMovement() => InitializeMovement(_moveDirection);
     public void OverrideMoveDir(MoveDirection moveDir)
     {
-        _extenalOverride = true;
+        _externalDirectionOverride = true;
         _moveDir = moveDir;
     }
 

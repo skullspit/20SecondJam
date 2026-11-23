@@ -1,17 +1,16 @@
 using System.Collections;
-using System.Collections.Generic;
-using FMODUnity;
 using DG.Tweening;
+using FMODUnity;
 using Sirenix.OdinInspector;
 using Sirenix.Utilities;
 using UnityEngine;
 
 public class MeteorObstacle : Obstacle
 {
-    private const float FULL_SHADOW_ALPHA = 0.8f;
-    private const float METEOR_PHASE_TRANSITION_TIME = 0.2f;
-
-    //shadow
+    [SerializeField, FoldoutGroup("Setup"), InlineEditor] 
+    protected MeteorSettingsSO _meteorSettings;
+    protected override ObstacleSettingsSO _baseData => _meteorSettings;
+    
     [SerializeField, FoldoutGroup("Settings")] 
     [Range(1f, 5)]
     private int _radius = 3;
@@ -35,9 +34,7 @@ public class MeteorObstacle : Obstacle
     [SerializeField, FoldoutGroup("Debug")] 
     private bool _drawDetectionRange = true;
 
-    private int _diameter =>  _radius * 2;
-    [SerializeField] protected LiveObstacleSettingSO _liveObstacleSetting;
-    protected override ObstacleSettingsSO _baseData => _liveObstacleSetting;
+    private int _diameter =>  _meteorSettings ? _meteorSettings.Radius * 2 : MeteorSettingsSO.DEFAULT_RADIUS;
     
     //audio
     [SerializeField]
@@ -71,7 +68,7 @@ public class MeteorObstacle : Obstacle
         _idleFrame.SetActive(false);
         _miniMeteorParts.SetActive(false);
         
-        Vector3 scale = new (_radius, _radius, _radius);
+        Vector3 scale = new (_meteorSettings.Radius, _meteorSettings.Radius, _meteorSettings.Radius);
         _meteor.transform.localScale = scale;
         _impactFrame.transform.localScale = scale;
         _idleFrame.transform.localScale = scale;
@@ -88,7 +85,6 @@ public class MeteorObstacle : Obstacle
     {
         yield return DropMeteorShadowRoutine();
         yield return DropMeteorOnGroundRoutine();
-        SFXManager.PlaySFX(_meteorSound);
         yield return CreateImpactRoutine();
         yield return SpawnMiniMeteorsRoutine();
     }
@@ -96,23 +92,24 @@ public class MeteorObstacle : Obstacle
     private IEnumerator DropMeteorShadowRoutine()
     {
         Sequence shadowFadeSequence = DOTween.Sequence();
-        shadowFadeSequence.Insert(0, _shadowSR.DOFade(FULL_SHADOW_ALPHA, _shadowFadeTime).SetEase(Ease.InQuad));
+        shadowFadeSequence.Insert(0, _shadowSR.DOFade(MeteorSettingsSO.FULL_SHADOW_ALPHA, _meteorSettings.ShadowFadeTime).SetEase(Ease.InQuad));
         yield return shadowFadeSequence.WaitForCompletion();
     }
 
     private IEnumerator DropMeteorOnGroundRoutine()
     {
         _meteor.gameObject.SetActive(true);
-        yield return _meteor.transform.DOMove(transform.position, _meteorDropTime).SetEase(Ease.InQuad);
-        yield return new WaitForSeconds(METEOR_PHASE_TRANSITION_TIME);
+        yield return _meteor.transform.DOMove(transform.position, _meteorSettings.MeteorDropTime).SetEase(Ease.InQuad);
+        yield return new WaitForSeconds(MeteorSettingsSO.METEOR_PHASE_TRANSITION_TIME);
     }
 
     private IEnumerator CreateImpactRoutine()
     {
+        PlayAudio();
         ToggleShadowTileCollider(true);
         _meteor.gameObject.SetActive(false);
         _impactFrame.SetActive(true);
-        yield return new WaitForSeconds(METEOR_PHASE_TRANSITION_TIME);
+        yield return new WaitForSeconds(MeteorSettingsSO.METEOR_PHASE_TRANSITION_TIME);
     }
 
     private IEnumerator SpawnMiniMeteorsRoutine()
@@ -139,6 +136,6 @@ public class MeteorObstacle : Obstacle
         if (!_drawDetectionRange)
             return;
         Gizmos.color = new Color(0f, 1f, 1f, 0.2f);
-        Gizmos.DrawSphere(transform.position, _radius);
+        Gizmos.DrawSphere(transform.position, _meteorSettings.Radius);
     }
 }

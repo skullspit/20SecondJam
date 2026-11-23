@@ -216,11 +216,13 @@ MonoBehaviour:
   - {fileID: 8336780648099253899}
   _locked: 0
   _moveImmediately: 1
+  _useSOMovementSettings: 0
   _movementSpeed: 7
   _moveDir:
     IsSimpleDir: 1
     _simpleDir: 0
     CustomMoveDir: {x: 0, y: 0, z: 0}
+  _settings: {fileID: 11400000, guid: 8f1de6e1b2048a04cb19d33a3e2d6e40, type: 2}
 --- !u!54 &7275273641731646347
 Rigidbody:
   m_ObjectHideFlags: 0

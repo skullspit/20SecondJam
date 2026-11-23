@@ -5842,6 +5842,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1070236668}
     m_Modifications:
     - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: _meteorSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 2614b811983fd9841972baabda786bfd, type: 2}
+    - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
       propertyPath: _shadowFadeTime
       value: 1.5
       objectReference: {fileID: 0}
@@ -9366,6 +9370,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1070236668}
     m_Modifications:
     - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: _meteorSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 2608e895a50be974baa023e4ac4847e8, type: 2}
+    - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
       propertyPath: _shadowFadeTime
       value: 1.5
       objectReference: {fileID: 0}
@@ -10200,6 +10208,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1070236668}
     m_Modifications:
+    - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: _meteorSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 2614b811983fd9841972baabda786bfd, type: 2}
     - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
       propertyPath: _shadowFadeTime
       value: 1.5
@@ -15141,6 +15153,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1070236668}
     m_Modifications:
     - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: _meteorSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 2614b811983fd9841972baabda786bfd, type: 2}
+    - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
       propertyPath: _shadowFadeTime
       value: 1.5
       objectReference: {fileID: 0}
@@ -17704,6 +17720,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1070236668}
     m_Modifications:
+    - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
+      propertyPath: _meteorSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 451772ede6ad85e49b04b382783de7e6, type: 2}
     - target: {fileID: 2811730813762705620, guid: 8d855d968eb6a4541b3accd71841a8c6, type: 3}
       propertyPath: _shadowFadeTime
       value: 2
