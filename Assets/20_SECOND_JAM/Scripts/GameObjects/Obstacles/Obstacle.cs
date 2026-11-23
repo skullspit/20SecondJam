@@ -4,6 +4,10 @@ using UnityEngine;
 
 public abstract class Obstacle : MonoBehaviour , IInteractable
 {
+    private static readonly Vector3 AUDIO_DETECTION_OFFSET = new Vector3(0, 0, 2);
+
+    protected abstract ObstacleSettingsSO _baseData { get; }
+    
     [SerializeField, FoldoutGroup("Initialization")]
     protected bool _initializeImmediately;
     [SerializeField, FoldoutGroup("Initialization")]
@@ -23,6 +27,15 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
         _initialized = _initializeImmediately;
     }
 
+    protected virtual void PlayAudio()
+    {
+        GameObject player = GameObject.FindWithTag("Player");
+        if (player == null)
+            return;
+        if (Vector3.Distance(player.transform.position + AUDIO_DETECTION_OFFSET, transform.position) <= _baseData.AudioSetting.MaxAudioPlayerDistance)
+            SFXManager.PlaySFX(_baseData.AudioSetting.AudioRef);
+    }
+    
     public virtual void InitializeObject()
     {
         if (_locked)

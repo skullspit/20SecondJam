@@ -458,21 +458,14 @@ MonoBehaviour:
   - {fileID: 2911769241390011351}
   _locked: 0
   _moveImmediately: 0
+  _useSOMovementSettings: 1
   _movementSpeed: 9
   _moveDir:
     IsSimpleDir: 1
     _simpleDir: 0
     CustomMoveDir: {x: 0, y: 0, z: 0}
-  _dirSpriteAnimator: {fileID: 0}
   _feedbackPlayer: {fileID: 2059766062177889601}
-  _carSound:
-    Guid:
-      Data1: -1213840524
-      Data2: 1160311947
-      Data3: -1883286895
-      Data4: 9746290
-    Path: event:/SFX/CarSound
-  _maxAudioPlayerDistance: 15
+  _carSettings: {fileID: 11400000, guid: 79da47d9f6b24d945a3c742e68a3d506, type: 2}
 --- !u!114 &3089346492472291840
 MonoBehaviour:
   m_ObjectHideFlags: 0

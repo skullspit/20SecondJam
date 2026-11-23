@@ -5,15 +5,19 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class LiveObstacle : Obstacle
 {
+    protected LiveObstacleSettingSO _liveObstacleSetting;
+    protected virtual LiveObstacleSettingSO _liveData => _liveObstacleSetting;
+    protected override ObstacleSettingsSO _baseData => _liveData;
+    
     [SerializeField]
     [FoldoutGroup("Initialization")]
     protected bool _moveImmediately = true;
-    
-    [SerializeField]
-    [FoldoutGroup("Movement")]
+
+    [SerializeField, FoldoutGroup("Initialization")]
+    private bool _useSOMovementSettings = true;
+    [SerializeField, FoldoutGroup("Movement"), HideIf(nameof(_useSOMovementSettings))]
     protected float _movementSpeed = 1;
-    [SerializeField, HideLabel] 
-    [FoldoutGroup("Movement")]
+    [SerializeField, FoldoutGroup("Movement"), HideLabel, HideIf(nameof(_useSOMovementSettings))]
     protected MoveDirection _moveDir;
     
     //setup

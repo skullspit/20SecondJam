@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 399a14280317b454bacc8be5c2692326, type: 3}
+  m_Name: LiveWire - city 2
+  m_EditorClassIdentifier: Assembly-CSharp::LiveWireAndPuddleSettingsSO
+  <InitializeImmediately>k__BackingField: 0
+  <Locked>k__BackingField: 0
+  AudioSetting: {fileID: 11400000, guid: f298dafde84af8b41951fc96b0c3924c, type: 2}
+  <_flickerPattern>k__BackingField:
+  - Live: 0
+    Duration: 2
+  - Live: 1
+    Duration: 0.1
+  - Live: 0
+    Duration: 0.1
+  - Live: 1
+    Duration: 0.1
+  - Live: 0
+    Duration: 0.1
+  - Live: 1
+    Duration: 0.1
+  <LivePuddleMat>k__BackingField: {fileID: 2100000, guid: 5b71828086da73246afdc653c31c8f26, type: 2}

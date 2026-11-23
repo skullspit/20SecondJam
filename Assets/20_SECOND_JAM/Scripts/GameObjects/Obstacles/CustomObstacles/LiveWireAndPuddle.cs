@@ -1,4 +1,3 @@
-using System;
 using System.Collections;
 using System.Collections.Generic;
 using FMODUnity;
@@ -15,19 +14,11 @@ public class LiveWireAndPuddle : Obstacle
     private GameObject _liveWireGO;
 
     [SerializeField, FoldoutGroup("Setup")]
-    private Material _livePuddleMat;
-
-    [SerializeField, FoldoutGroup("Setup")]
     private Obstacle _puddle;
     
     [SerializeField, FoldoutGroup("Setup")]
     private SpriteRenderer _puddleSR;
     
-    //settings
-    [SerializeField, FoldoutGroup("Settings")]
-    [TableList]
-    private FlickerPattern[] _flickerPattern;
-
     //audio
     [SerializeField]
     [FoldoutGroup("Audio")]
@@ -35,6 +26,10 @@ public class LiveWireAndPuddle : Obstacle
     [SerializeField]
     [FoldoutGroup("Audio")]
     private float _maxAudioPlayerDistance = 10f;
+    
+    [SerializeField, FoldoutGroup("Setup"), InlineEditor] 
+    protected LiveWireAndPuddleSettingsSO _liveWireSettings;
+    protected override ObstacleSettingsSO _baseData => _liveWireSettings;
     
     //runtime 
     private readonly List<BasicDamageStaticObstacle> _obstacleColliders = new();
@@ -56,7 +51,7 @@ public class LiveWireAndPuddle : Obstacle
 
     private void SetLivePuddle(bool enable)
     {
-        _puddleSR.material = enable ? _livePuddleMat : _baseMat;
+        _puddleSR.material = enable ? _liveWireSettings.LivePuddleMat : _baseMat;
         _puddle.SetDamagingState(enable);
     }
     
@@ -64,18 +59,12 @@ public class LiveWireAndPuddle : Obstacle
     {
         while (true)
         {
-            bool live = _flickerPattern[_currentWaitTimeIndex].Live;
+            bool live = _liveWireSettings._flickerPattern[_currentWaitTimeIndex].Live;
             SetLiveWire(live);
-            if (GameObject.FindWithTag("Player") != null)
-            {
-                if (Vector3.Distance(GameObject.FindWithTag("Player").transform.position + new Vector3(0, 0, 2f), transform.position) <= _maxAudioPlayerDistance)
-                {
-                    SFXManager.PlaySFX(_livewireSound);
-                }
-            }
+            PlayAudio();
             SetLivePuddle(live);
-            yield return new WaitForSeconds(_flickerPattern[_currentWaitTimeIndex].Duration);
-            _currentWaitTimeIndex = (++_currentWaitTimeIndex % _flickerPattern.Length + _flickerPattern.Length) % _flickerPattern.Length;
+            yield return new WaitForSeconds(_liveWireSettings._flickerPattern[_currentWaitTimeIndex].Duration);
+            _currentWaitTimeIndex = (++_currentWaitTimeIndex % _liveWireSettings._flickerPattern.Length + _liveWireSettings._flickerPattern.Length) % _liveWireSettings._flickerPattern.Length;
         }
     }
     
@@ -92,10 +81,5 @@ public class LiveWireAndPuddle : Obstacle
         StartFlicker();
     }
 
-    [Serializable]
-    private struct FlickerPattern
-    {
-        public bool Live;
-        public float Duration;
-    }
+
 }

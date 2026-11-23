@@ -4111,6 +4111,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
+      propertyPath: _liveWireSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 78b79c41bb9404f4d95562f7afb28120, type: 2}
+    - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
+      propertyPath: _liveObstacleSetting
+      value: 
+      objectReference: {fileID: 11400000, guid: 78b79c41bb9404f4d95562f7afb28120, type: 2}
+    - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
       propertyPath: _flickerPattern.Array.data[1].Duration
       value: 0.1
       objectReference: {fileID: 0}
@@ -4553,6 +4561,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
+      propertyPath: _liveWireSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 78b79c41bb9404f4d95562f7afb28120, type: 2}
+    - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
+      propertyPath: _liveObstacleSetting
+      value: 
+      objectReference: {fileID: 11400000, guid: 78b79c41bb9404f4d95562f7afb28120, type: 2}
     - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
       propertyPath: _flickerPattern.Array.data[0].Live
       value: 1
@@ -14806,6 +14822,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
+      propertyPath: _liveWireSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 8c9e1c63617a74a43a01b390e96323bd, type: 2}
+    - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
+      propertyPath: _liveObstacleSetting
+      value: 
+      objectReference: {fileID: 11400000, guid: 8c9e1c63617a74a43a01b390e96323bd, type: 2}
+    - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
       propertyPath: _flickerPattern.Array.data[0].Live
       value: 0
       objectReference: {fileID: 0}
@@ -20019,6 +20043,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
+      propertyPath: _liveWireSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 8c9e1c63617a74a43a01b390e96323bd, type: 2}
+    - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
+      propertyPath: _liveObstacleSetting
+      value: 
+      objectReference: {fileID: 11400000, guid: 8c9e1c63617a74a43a01b390e96323bd, type: 2}
     - target: {fileID: 6385182519284366730, guid: aad991c09c469f248886e1f794059ccb, type: 3}
       propertyPath: _flickerPattern.Array.data[0].Live
       value: 0

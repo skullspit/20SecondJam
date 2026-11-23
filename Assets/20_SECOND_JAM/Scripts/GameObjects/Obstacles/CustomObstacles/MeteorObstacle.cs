@@ -36,7 +36,9 @@ public class MeteorObstacle : Obstacle
     private bool _drawDetectionRange = true;
 
     private int _diameter =>  _radius * 2;
-
+    [SerializeField] protected LiveObstacleSettingSO _liveObstacleSetting;
+    protected override ObstacleSettingsSO _baseData => _liveObstacleSetting;
+    
     //audio
     [SerializeField]
     [FoldoutGroup("Audio")]

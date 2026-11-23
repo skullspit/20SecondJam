@@ -33,6 +33,8 @@ public class ObstacleSpawner : Obstacle
     [HideLabel]
     private LiveObstacle.MoveDirection _dirOverride;
     
+    [SerializeField] protected LiveObstacleSettingSO _liveObstacleSetting;
+    protected override ObstacleSettingsSO _baseData => _liveObstacleSetting;
     //runtime 
     private Coroutine _spawnRoutine;
     private MMObjectPooler _pool;

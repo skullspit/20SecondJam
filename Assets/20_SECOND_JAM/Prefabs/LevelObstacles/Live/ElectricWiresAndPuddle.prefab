@@ -141,6 +141,7 @@ MonoBehaviour:
   _initializeImmediately: 0
   _initializationObjects: []
   _locked: 0
+  _liveObstacleSetting: {fileID: 0}
 --- !u!136 &4135689582302871716
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -610,6 +611,7 @@ MonoBehaviour:
   _initializeImmediately: 0
   _initializationObjects: []
   _locked: 0
+  _liveObstacleSetting: {fileID: 0}
 --- !u!1 &5966561350786096766
 GameObject:
   m_ObjectHideFlags: 0
@@ -918,22 +920,8 @@ MonoBehaviour:
   _locked: 0
   _lineColliderSetup: {fileID: 3480977605388610941}
   _liveWireGO: {fileID: 8723912075666206804}
-  _livePuddleMat: {fileID: 2100000, guid: 5b71828086da73246afdc653c31c8f26, type: 2}
   _puddle: {fileID: 1424879404638734759}
   _puddleSR: {fileID: 3236609998493484290}
-  _flickerPattern:
-  - Live: 1
-    Duration: 0.1
-  - Live: 0
-    Duration: 0.2
-  - Live: 1
-    Duration: 0.1
-  - Live: 0
-    Duration: 0.1
-  - Live: 1
-    Duration: 0.1
-  - Live: 0
-    Duration: 2
   _livewireSound:
     Guid:
       Data1: -280008498
@@ -941,3 +929,5 @@ MonoBehaviour:
       Data3: -301551985
       Data4: -595942529
     Path: event:/SFX/ElectricitySound
+  _maxAudioPlayerDistance: 10
+  _liveWireSettings: {fileID: 11400000, guid: 500477b4fee14ea40986e873191c0a2f, type: 2}
