@@ -2,7 +2,7 @@ using UnityEngine;
 
 public interface IDirectionSpriteSwappable
 {
-    DirectionSpriteSettings DirSpriteSettings { get; }
+    DirectionSpriteAnimator DirSpriteAnimator { get; }
     Vector3 LastPos { get; }
     void SetDir();
 }

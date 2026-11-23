@@ -52,6 +52,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Level2Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2091684061870141928, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_ActionEvents.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2091684061870141928, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionId
+      value: 8dc19c36-c75b-4c90-a939-d6cde2b60a60
+      objectReference: {fileID: 0}
+    - target: {fileID: 2091684061870141928, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionName
+      value: 'Player/Retry[/Keyboard/space]'
+      objectReference: {fileID: 0}
     - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_Size.x
       value: 4.961191
@@ -112,6 +124,10 @@ PrefabInstance:
       propertyPath: _nSprite
       value: 
       objectReference: {fileID: 1073002761, guid: af384de93b25ce54387cf369288a52a4, type: 3}
+    - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: _settings
+      value: 
+      objectReference: {fileID: 11400000, guid: 7ef68fa86786a3249ac97866ec89d29d, type: 2}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: _eSprites.Array.size
       value: 2

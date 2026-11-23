@@ -105,6 +105,10 @@ PrefabInstance:
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: _settings
+      value: 
+      objectReference: {fileID: 11400000, guid: 5215771dd291d0043984c6ecab18ced2, type: 2}
+    - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: _eSprites.Array.size
       value: 2
       objectReference: {fileID: 0}

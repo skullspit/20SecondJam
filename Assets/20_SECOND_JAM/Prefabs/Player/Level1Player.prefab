@@ -52,6 +52,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Level1Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2091684061870141928, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_ActionEvents.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2091684061870141928, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionId
+      value: 8dc19c36-c75b-4c90-a939-d6cde2b60a60
+      objectReference: {fileID: 0}
+    - target: {fileID: 2091684061870141928, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionName
+      value: 'Player/Retry[/Keyboard/space]'
+      objectReference: {fileID: 0}
     - target: {fileID: 3381420868245126945, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: m_Size.x
       value: 5.2
@@ -117,12 +129,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1227438773, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: _settings
+      value: 
+      objectReference: {fileID: 11400000, guid: cc94d58b415322b4fbb0c4a86148e9aa, type: 2}
+    - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: _eSprites.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: _nSprites.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: _sSprites.Array.size
@@ -138,6 +154,10 @@ PrefabInstance:
       objectReference: {fileID: -659042539, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
       propertyPath: '_nSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2072419064, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
+    - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}
+      propertyPath: '_nSprites.Array.data[1]'
       value: 
       objectReference: {fileID: 2072419064, guid: 59aa9333753573543b9ff1e2d7dea2b5, type: 3}
     - target: {fileID: 7576255540515193168, guid: 84a2fff1675c54f48b07ee19cfa1d246, type: 3}

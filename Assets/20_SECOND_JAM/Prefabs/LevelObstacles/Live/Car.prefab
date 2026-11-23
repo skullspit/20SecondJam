@@ -463,7 +463,7 @@ MonoBehaviour:
     IsSimpleDir: 1
     _simpleDir: 0
     CustomMoveDir: {x: 0, y: 0, z: 0}
-  _dirSpriteSettings: {fileID: 0}
+  _dirSpriteAnimator: {fileID: 0}
   _carSound:
     Guid:
       Data1: -1213840524
@@ -486,10 +486,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DirectionSpriteSettings
   _sr: {fileID: 4504108951928692872}
   _go: {fileID: 4504108951928692872}
+  _settings: {fileID: 11400000, guid: ab4eb60b1469da8499f6964e2513253a, type: 2}
+  _configureWithSpriteSheet: 0
   _flipXOnDirChange: 0
   _flipObject: 1
   _fps: 6
-  _configureWithSpriteSheet: 0
   _nSprites: []
   _eSprites: []
   _sSprites: []

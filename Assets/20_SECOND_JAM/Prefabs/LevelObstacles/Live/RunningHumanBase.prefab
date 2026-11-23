@@ -263,7 +263,7 @@ MonoBehaviour:
     IsSimpleDir: 1
     _simpleDir: 3
     CustomMoveDir: {x: 0, y: 0, z: 0}
-  _dirSpriteSettings: {fileID: 0}
+  _dirSpriteAnimator: {fileID: 0}
   _loopTileCount: 5
 --- !u!114 &3089346492472291840
 MonoBehaviour:
@@ -279,16 +279,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DirectionSpriteSettings
   _sr: {fileID: 4504108951928692872}
   _go: {fileID: 0}
+  _settings: {fileID: 11400000, guid: 093706b2d813bdf41b937e3e29deb362, type: 2}
   _flipXOnDirChange: 0
   _flipObject: 0
   _fps: 6
-  _configureWithSpriteSheet: 1
   _nSprites: []
   _eSprites: []
   _sSprites: []
   _wSprites: []
   _spriteSheet: {fileID: 2800000, guid: 515468de8a08b254cb3ae7ef3c46aada, type: 3}
-  _rowAndColToCutSheetBy: {x: 1, y: 8}
   _nSpriteIndexes: 0300000004000000
   _eSpriteIndexes: 0500000006000000
   _sSpriteIndexes: 0000000007000000

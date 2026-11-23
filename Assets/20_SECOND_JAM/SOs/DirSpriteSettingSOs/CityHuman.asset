@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ef8a459ccbf1bd478acefc34250101e, type: 3}
+  m_Name: CityHuman
+  m_EditorClassIdentifier: Assembly-CSharp::DirectionSpriteSettingsSO
+  <FlipXOnDirChange>k__BackingField: 0
+  <FlipObject>k__BackingField: 0
+  <FPS>k__BackingField: 6
+  NSprites:
+  - {fileID: 865309408, guid: 30ddc291b75f8744285a00c40b0994fd, type: 3}
+  - {fileID: 468067456, guid: 30ddc291b75f8744285a00c40b0994fd, type: 3}
+  ESprites:
+  - {fileID: 1780726709, guid: 30ddc291b75f8744285a00c40b0994fd, type: 3}
+  - {fileID: 386825441, guid: 30ddc291b75f8744285a00c40b0994fd, type: 3}
+  SSprites:
+  - {fileID: 1605578070, guid: 30ddc291b75f8744285a00c40b0994fd, type: 3}
+  - {fileID: -996500333, guid: 30ddc291b75f8744285a00c40b0994fd, type: 3}
+  WSprites:
+  - {fileID: -335073492, guid: 30ddc291b75f8744285a00c40b0994fd, type: 3}
+  - {fileID: 864276157, guid: 30ddc291b75f8744285a00c40b0994fd, type: 3}

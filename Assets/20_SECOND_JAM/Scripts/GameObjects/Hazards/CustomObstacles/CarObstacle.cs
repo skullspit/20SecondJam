@@ -5,15 +5,15 @@ using System.Collections.Generic;
 using UnityEngine;
 using FMODUnity;
 
-[RequireComponent(typeof(DirectionSpriteSettings))]
+[RequireComponent(typeof(DirectionSpriteAnimator))]
 public class CarObstacle : LiveObstacle , IDirectionSpriteSwappable
 {
     [SerializeField] 
     [FoldoutGroup("Setup")]
-    private DirectionSpriteSettings _dirSpriteSettings;
+    private DirectionSpriteAnimator _dirSpriteAnimator;
     
     public Vector3 LastPos => _lastPos;
-    public DirectionSpriteSettings DirSpriteSettings => _dirSpriteSettings;
+    public DirectionSpriteAnimator DirSpriteAnimator => _dirSpriteAnimator;
 
     //audio
     [SerializeField]
@@ -29,7 +29,7 @@ public class CarObstacle : LiveObstacle , IDirectionSpriteSwappable
     protected override void Awake()
     {
         base.Awake();
-        _dirSpriteSettings = GetComponent<DirectionSpriteSettings>();
+        _dirSpriteAnimator = GetComponent<DirectionSpriteAnimator>();
     }
 
     private void Start()
@@ -53,7 +53,7 @@ public class CarObstacle : LiveObstacle , IDirectionSpriteSwappable
     {
         Vector3 delta = transform.position - _lastPos;
         Vector2 direction = new Vector2(delta.x, delta.z).normalized;
-        _dirSpriteSettings.SetDir(direction);
+        _dirSpriteAnimator.SetDir(direction);
         _lastPos = transform.position;
     }
 }

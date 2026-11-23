@@ -4,7 +4,7 @@ using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-[RequireComponent(typeof(DirectionSpriteSettings))]
+[RequireComponent(typeof(DirectionSpriteAnimator))]
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(Collider))]
 public class PlayerMovementController : MonoBehaviour , IDirectionSpriteSwappable
@@ -58,11 +58,11 @@ public class PlayerMovementController : MonoBehaviour , IDirectionSpriteSwappabl
     //setup
     private Rigidbody _rb;
     private Collider[] _results;
-    private DirectionSpriteSettings _dirSpriteSettings;
+    private DirectionSpriteAnimator _dirSpriteAnimator;
 
     private float _actualAcc => _acceleration * ACCELERATION_MULTIPLIER;
     private float _actualDec => _deceleration * ACCELERATION_MULTIPLIER;
-    public DirectionSpriteSettings DirSpriteSettings => _dirSpriteSettings;
+    public DirectionSpriteAnimator DirSpriteAnimator => _dirSpriteAnimator;
     public Vector3 LastPos => _lastPos;
 
     
@@ -78,7 +78,7 @@ public class PlayerMovementController : MonoBehaviour , IDirectionSpriteSwappabl
         _canMove = true;
         _rb = GetComponent<Rigidbody>();
         _results = new Collider[_maxResults];
-        _dirSpriteSettings = GetComponent<DirectionSpriteSettings>();
+        _dirSpriteAnimator = GetComponent<DirectionSpriteAnimator>();
     }
 
     private void Start()
@@ -133,7 +133,7 @@ public class PlayerMovementController : MonoBehaviour , IDirectionSpriteSwappabl
     {
         Vector3 delta = transform.position - _lastPos;
         Vector2 direction = new Vector2(delta.x, delta.z).normalized;
-        _dirSpriteSettings.SetDir(direction);
+        _dirSpriteAnimator.SetDir(direction);
         _lastPos = transform.position;
     }
     
