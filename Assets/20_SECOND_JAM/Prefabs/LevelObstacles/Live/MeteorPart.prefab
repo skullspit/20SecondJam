@@ -211,11 +211,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 96f744025ff405349a2ceac0c1c4ca5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MeteorPartObstacle
-  _initializeImmediately: 1
   _initializationObjects:
   - {fileID: 8336780648099253899}
-  _locked: 0
-  _moveImmediately: 1
   _useSOMovementSettings: 0
   _movementSpeed: 7
   _moveDir:

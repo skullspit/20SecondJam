@@ -3,8 +3,6 @@ using UnityEngine;
 
 public class MeteorPartObstacle : LiveObstacle
 {
-    [SerializeField, FoldoutGroup("Setup"), InlineEditor] 
+    [SerializeField, FoldoutGroup("Initialization"), InlineEditor] 
     protected LiveObstacleSettingSO _settings;
-
-    protected override ObstacleSettingsSO _baseData { get; }
 }

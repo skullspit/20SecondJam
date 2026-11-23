@@ -453,19 +453,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b24384c9a0d081f49859a3bdd63d80c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarObstacle
-  _initializeImmediately: 1
   _initializationObjects:
   - {fileID: 2911769241390011351}
-  _locked: 0
-  _moveImmediately: 0
   _useSOMovementSettings: 1
   _movementSpeed: 9
   _moveDir:
     IsSimpleDir: 1
     _simpleDir: 0
     CustomMoveDir: {x: 0, y: 0, z: 0}
-  _feedbackPlayer: {fileID: 2059766062177889601}
   _carSettings: {fileID: 11400000, guid: 79da47d9f6b24d945a3c742e68a3d506, type: 2}
+  _feedbackPlayer: {fileID: 2059766062177889601}
 --- !u!114 &3089346492472291840
 MonoBehaviour:
   m_ObjectHideFlags: 0

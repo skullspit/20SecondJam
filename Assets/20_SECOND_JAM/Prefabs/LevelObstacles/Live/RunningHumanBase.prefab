@@ -253,11 +253,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d02b88c434f70d948bbff127e3e899cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RunningHumanObstacle
-  _initializeImmediately: 0
   _initializationObjects:
   - {fileID: 2911769241390011351}
-  _locked: 0
-  _moveImmediately: 1
   _useSOMovementSettings: 0
   _movementSpeed: 10
   _moveDir:

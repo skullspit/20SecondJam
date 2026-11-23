@@ -9,10 +9,6 @@ public class LiveObstacle : Obstacle
     protected virtual LiveObstacleSettingSO _liveData => _liveObstacleSetting;
     protected override ObstacleSettingsSO _baseData => _liveData;
     
-    [SerializeField]
-    [FoldoutGroup("Initialization")]
-    protected bool _moveImmediately = true;
-
     [SerializeField, FoldoutGroup("Initialization")]
     protected bool _useSOMovementSettings = true;
     [SerializeField, FoldoutGroup("Movement"), HideIf(nameof(_useSOMovementSettings))]
@@ -20,23 +16,24 @@ public class LiveObstacle : Obstacle
     [SerializeField, FoldoutGroup("Movement"), HideLabel, HideIf(nameof(_useSOMovementSettings))]
     protected MoveDirection _moveDir;
 
-    protected float _moveSpeed => _useSOMovementSettings && _liveData != null && !_externalSpeedOverride ? _liveData.MovementSpeed : _movementSpeed;
-    protected MoveDirection _moveDirection => _useSOMovementSettings && _liveData != null && !_externalDirectionOverride ? _liveData.MoveDir : _moveDir;
+    //runtime
+    protected float _moveSpeed;
+    protected MoveDirection _moveDirection;
     
     //setup
     private Rigidbody _rb;
-    protected bool _externalDirectionOverride = false;
-    protected bool _externalSpeedOverride = false;
 
     protected override void Awake()
     {
+        _moveSpeed = _useSOMovementSettings && _liveData != null ? _liveData.MovementSpeed : _movementSpeed;
+        _moveDirection = _useSOMovementSettings && _liveData != null ?  _liveData.MoveDir : _moveDir;
         base.Awake();
         _rb = GetComponent<Rigidbody>();
     }
 
     protected virtual void Start()
     {
-        if (!_moveImmediately || !_initializeImmediately)
+        if (!_liveData.MoveImmediately || !_baseData.InitializeImmediately)
             return;
         _initialized = true;
         InitializeMovement();
@@ -48,11 +45,7 @@ public class LiveObstacle : Obstacle
     }
     
     protected void InitializeMovement() => InitializeMovement(_moveDirection);
-    public void OverrideMoveDir(MoveDirection moveDir)
-    {
-        _externalDirectionOverride = true;
-        _moveDir = moveDir;
-    }
+    public void OverrideMoveDir(MoveDirection moveDir) => _moveDir = moveDir;
 
     //collision events
     public override void CollisionWithPlayer()

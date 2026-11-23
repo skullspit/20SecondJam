@@ -3,15 +3,11 @@ using UnityEngine;
 
 public class HazardObstacle : LiveObstacle
 {
-    [SerializeField, FoldoutGroup("Setup"), InlineEditor] 
+    [SerializeField, FoldoutGroup("Initialization"), InlineEditor] 
     protected LiveObstacleSettingSO _settings;
     
     protected override LiveObstacleSettingSO _liveData => _settings;
-    private void SetSpeed(float speed)
-    {
-        _externalSpeedOverride = true;
-        _movementSpeed = speed;
-    }
+    private void SetSpeed(float speed) => _movementSpeed = speed;
 
     public void InitializeHazardSpeed(Vector3 winPos, float levelDur)
     {

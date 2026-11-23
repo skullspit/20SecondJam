@@ -1,11 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
-using FMODUnity;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
 public class LiveWireAndPuddle : Obstacle
 {
+    [SerializeField, FoldoutGroup("Initialization"), InlineEditor] 
+    protected LiveWireAndPuddleSettingsSO _liveWireSettings;
+    
     //setup
     [SerializeField, FoldoutGroup("Setup")]
     private LineCollision _lineColliderSetup;
@@ -19,16 +21,6 @@ public class LiveWireAndPuddle : Obstacle
     [SerializeField, FoldoutGroup("Setup")]
     private SpriteRenderer _puddleSR;
     
-    //audio
-    [SerializeField]
-    [FoldoutGroup("Audio")]
-    private EventReference _livewireSound;
-    [SerializeField]
-    [FoldoutGroup("Audio")]
-    private float _maxAudioPlayerDistance = 10f;
-    
-    [SerializeField, FoldoutGroup("Setup"), InlineEditor] 
-    protected LiveWireAndPuddleSettingsSO _liveWireSettings;
     protected override ObstacleSettingsSO _baseData => _liveWireSettings;
     
     //runtime 

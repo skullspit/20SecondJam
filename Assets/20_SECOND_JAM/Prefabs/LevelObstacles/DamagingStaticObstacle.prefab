@@ -81,3 +81,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a4ddd28c92b66f42a27fa6a05cd2086, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasicDamageStaticObstacle
+  _initializeImmediately: 0
+  _initializationObjects: []
+  _locked: 0
+  _settings: {fileID: 11400000, guid: 321e46d6f3de47445b1c88a5fedaa820, type: 2}

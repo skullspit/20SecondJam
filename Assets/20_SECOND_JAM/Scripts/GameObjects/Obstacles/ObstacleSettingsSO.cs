@@ -1,7 +1,8 @@
 using Sirenix.OdinInspector;
 using UnityEngine;
 
-public abstract class ObstacleSettingsSO : ScriptableObject
+[CreateAssetMenu(fileName = nameof(ObstacleSettingsSO), menuName = "[LRP SOs]/Obstacle Settings/" + nameof(ObstacleSettingsSO))]
+public class ObstacleSettingsSO : ScriptableObject
 {
     [field: SerializeField, TitleGroup("Initialization")]
     public bool InitializeImmediately { get; private set; }

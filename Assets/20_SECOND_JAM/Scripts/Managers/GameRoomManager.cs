@@ -10,7 +10,6 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
     //runtime
     private LevelManager _currentLevelManager;
     private PlayerStateManager _player;
-    private bool _levelStateSet = false;
     
     //time 
     private float _gameLength = 0;
@@ -48,7 +47,6 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
         _player?.WinPlayer();
         WinLoseUIManager.Instance.SetWinScreen();
         CalculateGameTime();
-        _levelStateSet = true;
     }
 
     public void LoseGame()
@@ -56,7 +54,6 @@ public class GameRoomManager : GenericSingleton<GameRoomManager>
         _player?.KillPlayer();
         WinLoseUIManager.Instance.SetLoseScreen();
         CalculateGameTime();
-        _levelStateSet = true;
     }
 
     private void CalculateGameTime()

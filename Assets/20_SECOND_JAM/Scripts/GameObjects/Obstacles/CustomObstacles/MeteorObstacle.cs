@@ -11,14 +11,6 @@ public class MeteorObstacle : Obstacle
     protected MeteorSettingsSO _meteorSettings;
     protected override ObstacleSettingsSO _baseData => _meteorSettings;
     
-    [SerializeField, FoldoutGroup("Settings")] 
-    [Range(1f, 5)]
-    private int _radius = 3;
-    [SerializeField, FoldoutGroup("Settings")] 
-    private float _shadowFadeTime = 2f;
-    [SerializeField, FoldoutGroup("Settings")] 
-    private float _meteorDropTime = 2f;
-    
     //meteor parts
     [SerializeField, FoldoutGroup("Meteor Parts")] 
     private BasicDamageStaticObstacle _shadow;   
@@ -35,11 +27,6 @@ public class MeteorObstacle : Obstacle
     private bool _drawDetectionRange = true;
 
     private int _diameter =>  _meteorSettings ? _meteorSettings.Radius * 2 : MeteorSettingsSO.DEFAULT_RADIUS;
-    
-    //audio
-    [SerializeField]
-    [FoldoutGroup("Audio")]
-    private EventReference _meteorSound;
     
     //runtime
     private SpriteRenderer _shadowSR;

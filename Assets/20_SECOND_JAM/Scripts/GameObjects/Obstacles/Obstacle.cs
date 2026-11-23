@@ -9,22 +9,19 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
     protected abstract ObstacleSettingsSO _baseData { get; }
     
     [SerializeField, FoldoutGroup("Initialization")]
-    protected bool _initializeImmediately;
-    [SerializeField, FoldoutGroup("Initialization")]
     protected GameObject[] _initializationObjects;
 
-    [SerializeField, FoldoutGroup("Initialization")]
     private bool _locked = false;
-    
     protected bool _damagingState = true;
     protected Collider _collider;
     protected bool _initialized = false;
     
     protected virtual void Awake()
     {
+        _locked = _baseData.Locked;
         _collider = GetComponent<Collider>();
-        _initializationObjects?.ForEach(i => i.SetActive(_initializeImmediately));
-        _initialized = _initializeImmediately;
+        _initializationObjects?.ForEach(i => i.SetActive(_baseData.InitializeImmediately));
+        _initialized = _baseData.InitializeImmediately;
     }
 
     protected virtual void PlayAudio()

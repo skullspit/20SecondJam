@@ -5,7 +5,7 @@ using UnityEngine;
 [RequireComponent(typeof(DirectionSpriteAnimator))]
 public class RunningHumanObstacle : LiveObstacle , IDirectionSpriteSwappable
 {
-    [SerializeField, FoldoutGroup("Setup"), InlineEditor] 
+    [SerializeField, FoldoutGroup("Initialization"), InlineEditor] 
     protected RunningHumanSettingsSO _runningHumanSettings;
 
     [SerializeField, FoldoutGroup("Movement"), HideIf(nameof(_useSOMovementSettings))]

@@ -5,7 +5,7 @@ using UnityEngine;
 public class LiveObstacleSettingSO : ObstacleSettingsSO
 {
     [field: SerializeField, TitleGroup("Initialization")]
-    protected bool MoveImmediately { get; private set; } = true;
+    public bool MoveImmediately { get; private set; } = true;
     
     [field: SerializeField, TitleGroup("Movement")]
     public float MovementSpeed { get; private set; } = 1;
