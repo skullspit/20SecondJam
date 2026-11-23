@@ -30,7 +30,7 @@ public abstract class Obstacle : MonoBehaviour , IInteractable
     protected virtual void PlayAudio()
     {
         GameObject player = GameObject.FindWithTag("Player");
-        if (player == null)
+        if (player == null || _baseData == null || _baseData.AudioSetting == null) 
             return;
         if (Vector3.Distance(player.transform.position + AUDIO_DETECTION_OFFSET, transform.position) <= _baseData.AudioSetting.MaxAudioPlayerDistance)
             SFXManager.PlaySFX(_baseData.AudioSetting.AudioRef);

@@ -14,14 +14,18 @@ public class LiveObstacle : Obstacle
     protected bool _moveImmediately = true;
 
     [SerializeField, FoldoutGroup("Initialization")]
-    private bool _useSOMovementSettings = true;
+    protected bool _useSOMovementSettings = true;
     [SerializeField, FoldoutGroup("Movement"), HideIf(nameof(_useSOMovementSettings))]
     protected float _movementSpeed = 1;
     [SerializeField, FoldoutGroup("Movement"), HideLabel, HideIf(nameof(_useSOMovementSettings))]
     protected MoveDirection _moveDir;
+
+    protected float _moveSpeed => _useSOMovementSettings && _liveData != null ? _liveData.MovementSpeed : _movementSpeed;
+    protected MoveDirection _moveDirection => _useSOMovementSettings && _liveData != null && !_extenalOverride ? _liveData.MoveDir : _moveDir;
     
     //setup
     private Rigidbody _rb;
+    private bool _extenalOverride = false;
 
     protected override void Awake()
     {
@@ -39,12 +43,16 @@ public class LiveObstacle : Obstacle
 
     public void InitializeMovement(MoveDirection dir)
     {
-        _rb.linearVelocity = dir.MoveDir * _movementSpeed; 
+        _rb.linearVelocity = dir.MoveDir * _moveSpeed; 
     }
     
-    protected void InitializeMovement() => InitializeMovement(_moveDir);
-    public void OverrideMoveDir(MoveDirection moveDir) => _moveDir = moveDir;
-    
+    protected void InitializeMovement() => InitializeMovement(_moveDirection);
+    public void OverrideMoveDir(MoveDirection moveDir)
+    {
+        _extenalOverride = true;
+        _moveDir = moveDir;
+    }
+
     //collision events
     public override void CollisionWithPlayer()
     {

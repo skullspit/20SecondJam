@@ -5,18 +5,19 @@ using UnityEngine;
 [RequireComponent(typeof(DirectionSpriteAnimator))]
 public class RunningHumanObstacle : LiveObstacle , IDirectionSpriteSwappable
 {
-    [SerializeField] 
-    [FoldoutGroup("Setup")]
-    private DirectionSpriteAnimator _dirSpriteAnimator;
+    [SerializeField, FoldoutGroup("Setup"), InlineEditor] 
+    protected RunningHumanSettingsSO _runningHumanSettings;
 
-    [SerializeField]
-    [FoldoutGroup("Movement")]
+    [SerializeField, FoldoutGroup("Movement"), HideIf(nameof(_useSOMovementSettings))]
     private int _loopTileCount = 5;
-
+    
+    protected override ObstacleSettingsSO _baseData => _runningHumanSettings;
+    private int _loop => _useSOMovementSettings && _runningHumanSettings != null ? _runningHumanSettings.LoopTileCount : _loopTileCount;
     public DirectionSpriteAnimator DirSpriteAnimator => _dirSpriteAnimator;
     public Vector3 LastPos => _lastPos;
     
     //runtime
+    private DirectionSpriteAnimator _dirSpriteAnimator;
     private Vector3 _lastPos;
     private MoveDirection _reverseDir;
     private Vector3 _initialPos;
@@ -47,7 +48,7 @@ public class RunningHumanObstacle : LiveObstacle , IDirectionSpriteSwappable
         {
             float distance = CalculateTileDelta();
         
-            if (distance >= _loopTileCount - 1)
+            if (distance >= _loop - 1)
                 InitializeMovement(_reverseDir);
             else if (distance <= 0.1f)
                 InitializeMovement(_moveDir);
