@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4284405250118108911}
   - component: {fileID: 4289649811296057493}
   - component: {fileID: 5307919453672228060}
+  - component: {fileID: 6741694221012994116}
   m_Layer: 7
   m_Name: ObstacleSpawner
   m_TagString: Untagged
@@ -47,8 +48,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
   _initializeImmediately: 0
   _initializationObjects: []
-  _obstacleToSpawn:
-  - {fileID: 2061162955490431403, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
+  _locked: 0
   _randomizedTiming: 0
   _minMaxRandomWaitTime: {x: 0.1, y: 2}
   _waitTimeBetweenSpawns: 1
@@ -78,3 +78,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6741694221012994116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1091700388408969767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b7277539b95c0d45895792ecc99ce66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MoreMountains.Tools::MoreMountains.Tools.MMSimpleObjectPooler
+  MutualizeWaitingPools: 0
+  NestWaitingPool: 1
+  NestUnderThis: 1
+  GameObjectToPool: {fileID: 4571944927198671342, guid: 83852c3e19b1dc8429029d0c77d77dfe, type: 3}
+  PoolSize: 10
+  PoolCanExpand: 0

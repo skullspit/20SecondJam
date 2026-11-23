@@ -1,13 +1,12 @@
 using System.Collections;
+using System.Collections.Generic;
+using MoreMountains.Tools;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
+[RequireComponent(typeof(MMSimpleObjectPooler))]
 public class ObstacleSpawner : Obstacle
 {
-    [SerializeField]
-    [FoldoutGroup("Setup")]
-    private LiveObstacle[] _obstacleToSpawn;
-
     //spawn settings
     [SerializeField]
     [FoldoutGroup("Spawn Settings")]
@@ -35,31 +34,42 @@ public class ObstacleSpawner : Obstacle
     private LiveObstacle.MoveDirection _dirOverride;
     
     //runtime 
-    private int _currentSpawnIndex = 0;
     private Coroutine _spawnRoutine;
+    private MMObjectPooler _pool;
+    private readonly Dictionary<GameObject, LiveObstacle> _obstacleCache = new Dictionary<GameObject, LiveObstacle>();
 
+    protected override void Awake()
+    {
+        base.Awake();
+        _pool = GetComponent<MMSimpleObjectPooler>();
+    }
 
     private IEnumerator SpawnRoutine()
     {
         while (true)
         {
-            SpawnObject(_obstacleToSpawn[_currentSpawnIndex]);
-            _currentSpawnIndex = (++_currentSpawnIndex % _obstacleToSpawn.Length + _obstacleToSpawn.Length) % _obstacleToSpawn.Length;
-            
+            SpawnObject();
             yield return new WaitForSeconds(GetWaitTime());
         }
     }
 
     private float GetWaitTime() => _randomizedTiming ? Random.Range(_minMaxRandomWaitTime.x, _minMaxRandomWaitTime.y) : _waitTimeBetweenSpawns;
     
-    private void SpawnObject(LiveObstacle obstacle)
+    private void SpawnObject()
     {
-        LiveObstacle newObstacle = Instantiate(obstacle);
-        newObstacle.transform.position = transform.position;
-        if (_overrideDirection)
-            newObstacle.OverrideMoveDir(_dirOverride);
-        newObstacle.InitializeObject();
+        GameObject newObstacleObj = _pool.GetPooledGameObject();
+        if (newObstacleObj == null) return;
 
+        if (!_obstacleCache.TryGetValue(newObstacleObj, out LiveObstacle obstacle))
+        {
+            obstacle = newObstacleObj.GetComponent<LiveObstacle>();
+            _obstacleCache.Add(newObstacleObj, obstacle);
+        }
+        obstacle.transform.position = transform.position;
+        obstacle.gameObject.SetActive(true);
+        if (_overrideDirection)
+            obstacle.OverrideMoveDir(_dirOverride);
+        obstacle.InitializeObject();
     }
     
     private void StartSpawn()
