@@ -464,6 +464,7 @@ MonoBehaviour:
     _simpleDir: 0
     CustomMoveDir: {x: 0, y: 0, z: 0}
   _dirSpriteAnimator: {fileID: 0}
+  _feedbackPlayer: {fileID: 2059766062177889601}
   _carSound:
     Guid:
       Data1: -1213840524
@@ -487,20 +488,6 @@ MonoBehaviour:
   _sr: {fileID: 4504108951928692872}
   _go: {fileID: 4504108951928692872}
   _settings: {fileID: 11400000, guid: ab4eb60b1469da8499f6964e2513253a, type: 2}
-  _configureWithSpriteSheet: 0
-  _flipXOnDirChange: 0
-  _flipObject: 1
-  _fps: 6
-  _nSprites: []
-  _eSprites: []
-  _sSprites: []
-  _wSprites: []
-  _spriteSheet: {fileID: 0}
-  _rowAndColToCutSheetBy: {x: 1, y: 6}
-  _nSpriteIndexes: 
-  _eSpriteIndexes: 
-  _sSpriteIndexes: 
-  _wSpriteIndexes: 
 --- !u!136 &2331775774418329030
 CapsuleCollider:
   m_ObjectHideFlags: 0
