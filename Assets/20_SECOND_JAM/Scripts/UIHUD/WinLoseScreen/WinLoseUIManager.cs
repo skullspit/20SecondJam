@@ -32,15 +32,12 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
     //runtime
     private (AlienFeedback, AlienFeedback) _activeAlien;
     private int _deathCount = 0;
-    private string _levelName;
-    
     
     public void InitializeWinLose(AlienName player, SceneField level)
     {
         string currentSceneName = SceneManager.GetActiveScene().name;
-        if (currentSceneName == _levelName)
+        if (currentSceneName == SceneTransitionManager.PreviousSceneName)
             return;
-        _levelName = currentSceneName;
         _deathCount = 0;
         _nextLevelButton?.SetLevelToLoad(level);
         _activeAlien = player switch
@@ -65,6 +62,7 @@ public class WinLoseUIManager : UIManager<WinLoseUIManager>
     
     public void SetWinScreen()
     {
+        _deathCount = 0;
         SetDeathCounter();
         _loseSetActiveObjs?.ForEach(i => i?.SetActive(false));
         _winSetActiveObjs?.ForEach(i => i?.SetActive(true));

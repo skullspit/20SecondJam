@@ -33,11 +33,15 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
     //status
     [ShowInInspector, ReadOnly] public bool IsFading => _fadeCts != null;
     [ShowInInspector, ReadOnly] public bool IsTransitioning => _sceneTransitionCts != null;
+    private static string _previousSceneName = "";
 
     // public actions
     public static event Action<string> SceneLoadedFinished;
     public static event Action<string> SceneLoadedStart;
 
+    //public 
+    public static string PreviousSceneName => _previousSceneName;
+    
     private async void Start()
     {
         try
@@ -94,6 +98,8 @@ public class SceneTransitionManager : GenericSingleton<SceneTransitionManager>
     {
         try
         {
+            _previousSceneName = SceneManager.GetActiveScene().name;
+            
             SceneLoadedStart?.Invoke(sceneName);
 
             // fade out the scene and load the given scene
